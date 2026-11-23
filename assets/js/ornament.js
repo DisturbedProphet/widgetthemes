@@ -125,6 +125,13 @@ window.Ornament = (() => {
 
   const rgba = (c, alpha = 1) => `rgba(${Math.round(c[0] * 255)},${Math.round(c[1] * 255)},${Math.round(c[2] * 255)},${(c[3] ?? 1) * alpha})`;
   const WHITE = [1, 1, 1, 1], BLACK = [0, 0, 0, 1];
+  /** "#rrggbb" as [r, g, b, 1], or null. */
+  const hexColor = (hex) => {
+    const m = /^#?([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i.exec(hex || "");
+    return m ? [...m.slice(1).map((h) => parseInt(h, 16) / 255), 1] : null;
+  };
+  /** `c` taken `f` of the way to black, as NSColor's blended(withFraction:of: .black). */
+  const darker = (c, f) => [c[0] * (1 - f), c[1] * (1 - f), c[2] * (1 - f), c[3] ?? 1];
   const canFilter = (() => { try { return typeof document.createElement("canvas").getContext("2d").filter === "string"; } catch { return false; } })();
 
   /** One painting pass: the canvas, its scale (device pixels per point) and the theme's colours and labels. */
@@ -542,7 +549,7 @@ window.Ornament = (() => {
       for (const f of items) {
         for (const corner of [{ x: f.x + 2, y: f.y + 2 }, { x: maxX(f) - 2, y: maxY(f) - 2 }]) p.dot(corner, 1.8, "#fff", 5);
       }
-      samples(points, 90).forEach((s, index) => index % 2 === 1 && p.dot(s, 1.4, rgba([0.6, 1, 0.85]), 4));
+      samples(points, 90).forEach((s, index) => index % 2 === 1 && p.dot(s, 1.4, rgba(p.accent || [0.6, 1, 0.85]), 4));
     },
 
     blueprint(p, items) {
@@ -645,7 +652,7 @@ window.Ornament = (() => {
         ctx.beginPath();
         ctx.moveTo(maxX(b) - 40, maxY(b) - 10);
         ctx.bezierCurveTo(maxX(b) - 30, maxY(b) + 30, maxX(b) - 10, maxY(b) + 40, end.x, end.y);
-        p.stroke("rgb(115, 26, 26)", 9);
+        p.stroke(p.accent ? rgba(darker(p.accent, 0.3)) : "rgb(115, 26, 26)", 9);
       }, 0, 3);
       p.sprite("seal", end.x, end.y);
     },
@@ -660,6 +667,57 @@ window.Ornament = (() => {
       p.roundRect(groove.x - 2, groove.y - 2, groove.w, groove.h, 5); p.stroke(rgba(c.light), 4);
       ctx.restore();
       p.ellipse(midX(b) - 11, maxY(b) + 12, 22, 22); p.fill(rgba(c.accent));
+    },
+
+    // Pipes between related panes, the banner above them, the status bar and the log under them.
+    crt(p, items) {
+      const b = union(items), ctx = p.ctx, c = rgba(p.colors.phosphor), glass = rgba(p.colors.glass);
+      const NAMES = { clock: "date", calendar: "cal", cpu: "load", memory: "free", disk: "df", battery: "pmset", network: "net", downloads: "wget", processes: "top", weather: "wttr", events: "at", nowPlaying: "mpv", photo: "feh", focus: "focus", reminders: "todo", countdown: "wait", sky: "sky", activity: "w", quote: "fortune", devices: "lsusb" };
+      const PIPES = [["processes", "cpu", "sort -rn"], ["network", "downloads", "tee"], ["calendar", "events", "at"], ["cpu", "memory", "vmstat"], ["weather", "calendar", "cal"], ["downloads", "nowPlaying", "cat"], ["memory", "disk", "swap"], ["memory", "focus", "dnd"]];
+      const font = (s) => `${s}px VT323, Menlo, Consolas, monospace`;
+      ctx.textBaseline = "alphabetic";
+      for (const [from, to, label] of PIPES) {
+        const a = items.find((i) => i.kind === from), z = items.find((i) => i.kind === to);
+        if (!a || !z) continue;
+        const inset = 3;
+        let points;
+        if (maxX(a) + 12 < z.x || maxX(z) + 12 < a.x) {
+          const forward = maxX(a) < z.x, s = { x: forward ? maxX(a) - inset : a.x + inset, y: midY(a) }, e = { x: forward ? z.x + inset : maxX(z) - inset, y: midY(z) }, mid = (s.x + e.x) / 2;
+          points = [s, { x: mid, y: s.y }, { x: mid, y: e.y }, e];
+        } else if (maxY(a) + 12 < z.y || maxY(z) + 12 < a.y) {
+          const forward = maxY(a) < z.y, s = { x: midX(a), y: forward ? maxY(a) - inset : a.y + inset }, e = { x: midX(z), y: forward ? z.y + inset : maxY(z) - inset }, mid = (s.y + e.y) / 2;
+          points = [s, { x: s.x, y: mid }, { x: e.x, y: mid }, e];
+        } else continue;
+        polyline(ctx, points);
+        p.stroke(rgba(p.colors.phosphor, 0.75), 2, { dash: [7, 5] });
+        ctx.setLineDash([]);
+        const s = points[0], e = points[points.length - 1];
+        p.rect(s.x - 4, s.y - 4, 8, 8, glass);
+        ctx.strokeStyle = c; ctx.lineWidth = 1; ctx.strokeRect(s.x - 4, s.y - 4, 8, 8);
+        p.rect(e.x - 5, e.y - 5, 10, 10, c);
+        // The label sits on the longest run, and only where it clears every pane.
+        let run = 0, longest = -1;
+        points.slice(1).forEach((q, i) => { const l = dist(points[i], q); if (l > longest) { longest = l; run = i; } });
+        const q0 = points[run], q1 = points[run + 1], vertical = q0.x === q1.x, text = `| ${label}`, width = text.length * 6.2, height = 15;
+        const at = vertical ? { x: q0.x + 6, y: (q0.y + q1.y) / 2 } : { x: (q0.x + q1.x) / 2, y: q0.y - 3 };
+        const area = vertical ? { x: at.x, y: at.y - height / 2, w: width, h: height } : { x: at.x - width / 2, y: at.y - height, w: width, h: height };
+        if (!items.some((f) => f.x < maxX(area) && maxX(f) > area.x && f.y < maxY(area) && maxY(f) > area.y)) {
+          ctx.font = font(15); ctx.fillStyle = c; ctx.textAlign = vertical ? "left" : "center";
+          ctx.fillText(text, at.x, vertical ? at.y + 4 : at.y);
+        }
+      }
+      p.sprite("banner", b.x + 2, b.y - 6);
+      const bar = { x: b.x, y: maxY(b) + 10, w: b.w, h: 21 };
+      p.shadowed(rgba(p.colors.phosphor, 0.6), 7, () => p.rect(bar.x, bar.y, bar.w, bar.h, c));
+      ctx.font = font(17); ctx.textAlign = "left";
+      p.rect(bar.x + 6, bar.y + 1, 62, bar.h - 2, glass);
+      ctx.fillStyle = c; ctx.fillText("[0] tty1", bar.x + 11, bar.y + 15);
+      ctx.fillStyle = glass;
+      ctx.save(); ctx.beginPath(); ctx.rect(bar.x + 76, bar.y, bar.w - 82, bar.h); ctx.clip();
+      ctx.fillText(items.map((f, i) => `${i + 1}:${NAMES[f.kind] || f.kind}`).join(" "), bar.x + 80, bar.y + 15);
+      ctx.restore();
+      ctx.font = font(16); ctx.fillStyle = rgba(p.colors.phosphor, 0.6);
+      ["kernel: tty1 ready, phosphor warm", "widgetd: panes restored", "widgetd: listening"].forEach((line, i) => ctx.fillText(line, b.x, maxY(b) + 52 + i * 15));
     },
 
     pocketLCD(p, items) {
@@ -678,11 +736,11 @@ window.Ornament = (() => {
       p.rect(b.x, y, b.w, 1, rgba(WHITE, 0.6));
       p.sprite("date", b.x, y + 8);
       p.ellipse(maxX(b) - 6, y + 9, 6, 6);
-      p.fill(rgba([1, 0.26, 0.2]));
+      p.fill(rgba(p.accent || [1, 0.26, 0.2]));
     },
 
     field(p, items, theme) {
-      const orange = theme === "fieldDark" ? rgba([1, 0.42, 0.12]) : rgba([1, 0.36, 0.08]);
+      const orange = rgba(p.accent || (theme === "fieldDark" ? [1, 0.42, 0.12] : [1, 0.36, 0.08]));
       for (const f of items) {
         for (const c of [{ x: f.x, y: f.y }, { x: maxX(f), y: maxY(f) }]) {
           p.line({ x: c.x - 7, y: c.y }, { x: c.x + 7, y: c.y });
@@ -804,8 +862,8 @@ window.Ornament = (() => {
     },
 
     velvet(p, items) {
-      const b = union(items), railY = b.y - 46, gold = [0.92, 0.78, 0.5];
-      p.rect(b.x - 30, railY - 3, b.w + 60, 6, p.linear({ x: 0, y: railY - 3 }, { x: 0, y: railY + 3 }, [rgba(gold, 0.95), rgba([0.55, 0.4, 0.2])]));
+      const b = union(items), railY = b.y - 46, gold = p.accent || [0.92, 0.78, 0.5], dark = p.accent ? darker(p.accent, 0.42) : [0.55, 0.4, 0.2];
+      p.rect(b.x - 30, railY - 3, b.w + 60, 6, p.linear({ x: 0, y: railY - 3 }, { x: 0, y: railY + 3 }, [rgba(gold, 0.95), rgba(dark)]));
       for (const f of items.filter((i) => i.y < b.y + 70)) {
         const hook = { x: midX(f), y: railY + 3 };
         p.line(hook, { x: f.x + f.w * 0.22, y: f.y + 6 });
@@ -816,8 +874,117 @@ window.Ornament = (() => {
         p.fill(rgba(gold));
       }
     },
+
+    // Stepping stones from stone to stone, with moss in the gaps between them.
+    moss(p, items) {
+      p.excludeWidgets(items, 12, 12);
+      const frames = snake(items), ctx = p.ctx, moss = p.accent || [0.6, 0.76, 0.29];
+      for (let i = 0; i < frames.length - 1; i++) {
+        const a = center(frames[i]), b = center(frames[i + 1]), length = dist(a, b), count = Math.floor(length / 19);
+        const random = seeded(i + 211), unit = random.unit;
+        const nx = -(b.y - a.y) / Math.max(length, 1), ny = (b.x - a.x) / Math.max(length, 1);
+        for (let k = 0; k <= Math.max(count, 1); k++) {
+          const t = k / Math.max(count, 1), off = (unit() - 0.5) * 10;
+          const c = { x: a.x + (b.x - a.x) * t + nx * off, y: a.y + (b.y - a.y) * t + ny * off };
+          const w = 9 + unit() * 8, h = w * (0.6 + unit() * 0.25), r = { x: c.x - w / 2, y: c.y - h / 2, w, h };
+          const stone = pebble(r, i * 50 + k, 2.4);
+          ctx.save(); ctx.translate(1, 2); ctx.fillStyle = rgba(BLACK, 0.45); ctx.fill(stone); ctx.restore();
+          const grey = 0.3 + unit() * 0.12;
+          ctx.fillStyle = rgba([grey, grey, grey]); ctx.fill(stone);
+          ctx.fillStyle = p.linear({ x: r.x, y: r.y }, { x: maxX(r), y: maxY(r) }, [rgba(WHITE, 0.25), rgba(BLACK, 0.35)]); ctx.fill(stone);
+          if (unit() < 0.55) {
+            for (let j = 0; j < 3; j++) {
+              const rr = 2 + unit() * 3, q = { x: c.x + (unit() - 0.5) * w * 1.3, y: c.y + h * 0.4 + unit() * 3 };
+              p.ellipse(q.x - rr, q.y - rr * 0.8, rr * 2, rr * 1.6);
+              p.fill(rgba(moss, 0.85));
+            }
+          }
+        }
+      }
+    },
+
+    // A brushed line in the glaze's mark from piece to piece, loading, pressing and lifting.
+    kiln(p, items, theme) {
+      p.excludeWidgets(items, 8, 12);
+      const frames = snake(items), mark = rgba(p.accent || (theme === "kilnDark" ? [0.88, 0.66, 0.32] : [0.64, 0.22, 0.12]), 0.55);
+      for (let i = 0; i < frames.length - 1; i++) {
+        const a = center(frames[i]), b = center(frames[i + 1]), bow = i % 2 === 0 ? 0.18 : -0.18;
+        const control = { x: (a.x + b.x) / 2 - (b.y - a.y) * bow, y: (a.y + b.y) / 2 + (b.x - a.x) * bow };
+        const at = (t) => ({ x: (1 - t) * (1 - t) * a.x + 2 * (1 - t) * t * control.x + t * t * b.x, y: (1 - t) * (1 - t) * a.y + 2 * (1 - t) * t * control.y + t * t * b.y });
+        for (let k = 0; k < 60; k++) {
+          const t0 = k / 60;
+          p.line(at(t0), at((k + 1) / 60));
+          p.stroke(mark, 0.8 + 3.2 * Math.sin(t0 * Math.PI) * (0.75 + 0.25 * Math.sin(t0 * 23)), { cap: "round" });
+        }
+      }
+    },
+
+    // Buses routed from chip to chip: three copper traces, the middle one lit, and a via on each.
+    circuit(p, items) {
+      p.excludeWidgets(items, 2, 12);
+      const frames = snake(items), led = p.accent || [0.25, 0.95, 0.65], ctx = p.ctx;
+      const copper = rgba([0.16, 0.55, 0.36]), gold = rgba([0.84, 0.69, 0.36]), round = { cap: "round", join: "round" };
+      for (let i = 0; i < frames.length - 1; i++) {
+        const a = frames[i], b = frames[i + 1], horizontal = Math.abs(midX(b) - midX(a)) > Math.abs(midY(b) - midY(a));
+        for (let lane = -1; lane <= 1; lane++) {
+          const o = lane * 9;
+          let points;
+          if (horizontal) {
+            const start = { x: midX(b) > midX(a) ? maxX(a) - 4 : a.x + 4, y: midY(a) + o }, end = { x: midX(b) > midX(a) ? b.x + 4 : maxX(b) - 4, y: midY(b) + o };
+            const mid = (start.x + end.x) / 2 + o * (end.y > start.y ? -1 : 1) * (end.x > start.x ? 1 : -1);
+            const d = Math.min(Math.abs(end.y - start.y) / 2, 14) * (end.y > start.y ? 1 : -1), s = end.x > start.x ? 1 : -1;
+            points = [start, { x: mid - Math.abs(d) * s, y: start.y }, { x: mid, y: start.y + d }, { x: mid, y: end.y - d }, { x: mid + Math.abs(d) * s, y: end.y }, end];
+          } else {
+            const start = { x: midX(a) + o, y: midY(b) > midY(a) ? maxY(a) - 4 : a.y + 4 }, end = { x: midX(b) + o, y: midY(b) > midY(a) ? b.y + 4 : maxY(b) - 4 };
+            const mid = (start.y + end.y) / 2 + o * (end.x > start.x ? -1 : 1) * (end.y > start.y ? 1 : -1);
+            const d = Math.min(Math.abs(end.x - start.x) / 2, 14) * (end.x > start.x ? 1 : -1), s = end.y > start.y ? 1 : -1;
+            points = [start, { x: start.x, y: mid - Math.abs(d) * s }, { x: start.x + d, y: mid }, { x: end.x - d, y: mid }, { x: end.x, y: mid + Math.abs(d) * s }, end];
+          }
+          polyline(ctx, points);
+          p.stroke(rgba(BLACK, 0.35), 5, round);
+          p.stroke(copper, 3, round);
+          if (lane === 0) p.shadowed(rgba(led), 4, () => p.stroke(rgba(led, 0.7), 1, round));
+          const via = points[2];
+          p.ellipse(via.x - 4, via.y - 4, 8, 8); p.fill(gold);
+          p.ellipse(via.x - 1.6, via.y - 1.6, 3.2, 3.2); p.fill(rgba(BLACK, 0.85));
+        }
+      }
+    },
   };
   themes.fieldDark = themes.field;
+  themes.kilnDark = themes.kiln;
+
+  /** The Mac app's SeededRandom (SplitMix64); `unit()` is `CGFloat(next() % 1000) / 1000`. */
+  function seeded(seed) {
+    const M = (1n << 64n) - 1n;
+    let state = BigInt(seed) & M;
+    return {
+      unit() {
+        state = (state + 0x9E3779B97F4A7C15n) & M;
+        let z = state;
+        z = ((z ^ (z >> 30n)) * 0xBF58476D1CE4E5B9n) & M;
+        z = ((z ^ (z >> 27n)) * 0x94D049BB133111EBn) & M;
+        return Number((z ^ (z >> 31n)) % 1000n) / 1000;
+      },
+    };
+  }
+
+  /** Moss's river stone in frame `r` (MossSkin.Pebble): a rounded oblong nudged by `seed`, as a Path2D. */
+  function pebble(r, seed, squareness) {
+    const random = seeded(seed + 5), count = 14, e = 2 / squareness, points = [];
+    for (let k = 0; k < count; k++) {
+      const a = (k / count) * 2 * Math.PI, c = Math.cos(a), s = Math.sin(a), wobble = 1 - random.unit() * 0.045;
+      points.push({ x: midX(r) + (r.w / 2) * wobble * (c < 0 ? -1 : 1) * Math.abs(c) ** e, y: midY(r) + (r.h / 2) * wobble * (s < 0 ? -1 : 1) * Math.abs(s) ** e });
+    }
+    const path = new Path2D();
+    path.moveTo(points[0].x, points[0].y);
+    for (let i = 0; i < count; i++) {
+      const p0 = points[(i - 1 + count) % count], p1 = points[i], p2 = points[(i + 1) % count], p3 = points[(i + 2) % count];
+      path.bezierCurveTo(p1.x + (p2.x - p0.x) / 6, p1.y + (p2.y - p0.y) / 6, p2.x - (p3.x - p1.x) / 6, p2.y - (p3.y - p1.y) / 6, p2.x, p2.y);
+    }
+    path.closePath();
+    return path;
+  }
 
   /** Midnight's dot grid, under its cards. */
   function dotGrid(p, items) {
@@ -839,12 +1006,18 @@ window.Ornament = (() => {
 
   /**
    * Paints `theme`'s ornament for `items` ({kind, x, y, w, h} in canvas points) onto `ctx`,
-   * which is already scaled to points; `k` is device pixels per point.
+   * which is already scaled to points; `k` is device pixels per point. `accent` ("#rrggbb") is the colour the
+   * user picked for the theme, if any: every colour that is the theme's own accent follows it, as on the Mac.
    */
-  function draw(ctx, k, theme, items, images) {
+  function draw(ctx, k, theme, items, images, accent) {
     const spec = theme.ornament || {}, paint = themes[theme.id];
     if (!paint || !items.length) return;
-    const p = painter(ctx, k, spec.colors || {}, spec.sprites || {}, images);
+    const picked = hexColor(accent), original = hexColor(theme.accent);
+    const same = (c) => original && Array.isArray(c) && typeof c[0] === "number" && c.slice(0, 3).every((v, i) => Math.abs(v - original[i]) < 0.02);
+    const changed = picked && !same(picked);
+    const colors = changed ? Object.fromEntries(Object.entries(spec.colors || {}).map(([key, c]) => [key, same(c) ? [...picked.slice(0, 3), c[3] ?? 1] : c])) : spec.colors || {};
+    const p = painter(ctx, k, colors, spec.sprites || {}, images);
+    p.accent = changed ? picked : null;
     ctx.save();
     if (theme.id === "midnight") dotGrid(p, items);
     if (night.includes(theme.id)) p.excludeWidgets(items, 5, 16);

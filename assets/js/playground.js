@@ -170,7 +170,7 @@
       pen.setTransform(1, 0, 0, 1, 0, 0);
       pen.clearRect(0, 0, width, height);
       pen.setTransform(k, 0, 0, k, 0, 0);
-      Ornament.draw(pen, k, theme, [...placed.values()], sprites);
+      Ornament.draw(pen, k, theme, [...placed.values()], sprites, look.accent);
     }
     const scheduleRedraw = () => { if (!frame) frame = requestAnimationFrame(redraw); };
 
@@ -1096,9 +1096,11 @@
       glideRun++;
       // The still is a picture of the layout on the website's desk, so a real display draws its own.
       still.src = img(theme.id, "ornament.webp");
-      still.hidden = Boolean(canvas.real);
-      live.hidden = !canvas.real;
-      drawing = false;
+      // A picked accent recolours the decoration, so it's drawn live rather than shown as the still.
+      const drawLive = Boolean(canvas.real || look.accent);
+      still.hidden = drawLive;
+      live.hidden = !drawLive;
+      drawing = Boolean(look.accent);
       sprites = Ornament.load(theme, (name) => img(theme.id, `sprites/${name}.webp`), scheduleRedraw);
       for (const frame of items || ownLayout()) {
         const base = theme.sizes[frame.kind];
