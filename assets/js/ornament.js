@@ -182,9 +182,9 @@ window.Ornament = (() => {
         const draw = () => { p.ellipse(point.x - radius, point.y - radius, radius * 2, radius * 2); p.fill(color); };
         glow > 0 ? p.shadowed(color, glow, draw) : draw();
       },
-      linear(from, to, colors) {
+      linear(from, to, colors, locations) {
         const gradient = ctx.createLinearGradient(from.x, from.y, to.x, to.y);
-        colors.forEach((c, i) => gradient.addColorStop(colors.length > 1 ? i / (colors.length - 1) : 0, c));
+        colors.forEach((c, i) => gradient.addColorStop(Math.min(Math.max(locations ? locations[i] : colors.length > 1 ? i / (colors.length - 1) : 0, 0), 1), c));
         return gradient;
       },
       /** A label image, placed so its anchor point sits on (x, y). */
@@ -193,10 +193,19 @@ window.Ornament = (() => {
         if (info && image && image.complete && image.naturalWidth) ctx.drawImage(image, x - info.x, y - info.y, info.w, info.h);
       },
       /** Keeps further drawing off the widgets themselves (their panels are often translucent). */
-      excludeWidgets(items, by, radius) {
+      excludeWidgets(items, by, radius, circleInset) {
         ctx.beginPath();
         ctx.rect(-1e4, -1e4, 2e4, 2e4);
         for (const item of items) {
+          const disc = circleInset?.(item);
+          if (disc != null) {
+            // A circle, also counter-clockwise.
+            const f = inset(item, disc, disc);
+            ctx.moveTo(f.x + f.w, f.y + f.h / 2);
+            ctx.ellipse(f.x + f.w / 2, f.y + f.h / 2, f.w / 2, f.h / 2, 0, 0, -Math.PI * 2, true);
+            ctx.closePath();
+            continue;
+          }
           const f = inset(item, by, by), r = Math.min(radius, f.w / 2, f.h / 2);
           // Counter-clockwise, so the non-zero rule cuts each widget out of the big rectangle.
           ctx.moveTo(f.x + r, f.y);
@@ -311,11 +320,7 @@ window.Ornament = (() => {
 
     aero(p, items) {
       const points = snake(items).map(center), ctx = p.ctx, round = { cap: "round", join: "round" };
-      if (points.length > 1) {
-        p.blurred(10, rgba(WHITE, 0.28), () => { smooth(ctx, points); p.stroke(rgba(WHITE, 0.28), 46, round); });
-        smooth(ctx, points);
-        p.stroke(rgba(WHITE, 0.7), 1.5, round);
-      }
+      if (points.length > 1) p.blurred(10, rgba(WHITE, 0.28), () => { smooth(ctx, points); p.stroke(rgba(WHITE, 0.28), 46, round); });
       const random = seeded(42);
       for (const f of items) {
         for (let n = 0; n < 3; n++) {
@@ -789,7 +794,7 @@ window.Ornament = (() => {
     },
 
     pulse(p, items) {
-      const circular = ["cpu", "memory", "disk", "battery", "downloads"];
+      const circular = ["cpu", "memory", "disk", "battery", "downloads", "focus"];
       const rings = items.filter((i) => circular.includes(i.kind)).sort((a, z) => midX(a) - midX(z));
       if (rings.length < 2) return;
       const c = p.colors, ctx = p.ctx, first = rings[0], last = rings[rings.length - 1];
@@ -805,7 +810,14 @@ window.Ornament = (() => {
         });
         ctx.lineTo(maxX(last) + 70, midY(last));
       };
-      const shading = p.linear({ x: first.x, y: 0 }, { x: maxX(last), y: 0 }, [rgba(c.accent), rgba(c.accent2), rgba(c.accent3)]);
+      // The trace takes each gauge's own ring colour as it passes through it.
+      const ringColor = (kind) => (["memory", "battery"].includes(kind) ? c.accent2 : ["disk", "downloads"].includes(kind) ? c.accent3 : c.accent);
+      const start = first.x - 70, span = Math.max(maxX(last) + 70 - start, 1);
+      // The lead-outs fade in from nothing at either end, like a trace entering and leaving the screen.
+      const firstColor = ringColor(first.kind), lastColor = ringColor(last.kind);
+      const shading = p.linear({ x: start, y: 0 }, { x: start + span, y: 0 },
+        [rgba(firstColor, 0), ...rings.map((ring) => rgba(ringColor(ring.kind))), rgba(lastColor, 0)],
+        [0, ...rings.map((ring) => (midX(ring) - start) / span), 1]);
       p.blurred(4, rgba(c.accent2), () => { trace(); p.stroke(shading, 4); });
       trace();
       p.stroke(shading, 1.8, { cap: "round", join: "round" });
@@ -881,7 +893,7 @@ window.Ornament = (() => {
       const frames = snake(items), ctx = p.ctx, moss = p.accent || [0.6, 0.76, 0.29];
       for (let i = 0; i < frames.length - 1; i++) {
         const a = center(frames[i]), b = center(frames[i + 1]), length = dist(a, b), count = Math.floor(length / 19);
-        const random = seeded(i + 211), unit = random.unit;
+        const random = seededUnit(i + 211), unit = random.unit;
         const nx = -(b.y - a.y) / Math.max(length, 1), ny = (b.x - a.x) / Math.max(length, 1);
         for (let k = 0; k <= Math.max(count, 1); k++) {
           const t = k / Math.max(count, 1), off = (unit() - 0.5) * 10;
@@ -955,7 +967,7 @@ window.Ornament = (() => {
   themes.kilnDark = themes.kiln;
 
   /** The Mac app's SeededRandom (SplitMix64); `unit()` is `CGFloat(next() % 1000) / 1000`. */
-  function seeded(seed) {
+  function seededUnit(seed) {
     const M = (1n << 64n) - 1n;
     let state = BigInt(seed) & M;
     return {
@@ -971,7 +983,7 @@ window.Ornament = (() => {
 
   /** Moss's river stone in frame `r` (MossSkin.Pebble): a rounded oblong nudged by `seed`, as a Path2D. */
   function pebble(r, seed, squareness) {
-    const random = seeded(seed + 5), count = 14, e = 2 / squareness, points = [];
+    const random = seededUnit(seed + 5), count = 14, e = 2 / squareness, points = [];
     for (let k = 0; k < count; k++) {
       const a = (k / count) * 2 * Math.PI, c = Math.cos(a), s = Math.sin(a), wobble = 1 - random.unit() * 0.045;
       points.push({ x: midX(r) + (r.w / 2) * wobble * (c < 0 ? -1 : 1) * Math.abs(c) ** e, y: midY(r) + (r.h / 2) * wobble * (s < 0 ? -1 : 1) * Math.abs(s) ** e });
@@ -1020,7 +1032,9 @@ window.Ornament = (() => {
     p.accent = changed ? picked : null;
     ctx.save();
     if (theme.id === "midnight") dotGrid(p, items);
-    if (night.includes(theme.id)) p.excludeWidgets(items, 5, 16);
+    // Pulse's gauges are discs (inset 4 in their frames): cut them out as circles, so its trace stops at the rim.
+    if (theme.id === "pulse") p.excludeWidgets(items, 5, 16, (item) => ["cpu", "memory", "disk", "battery", "downloads", "focus"].includes(item.kind) ? 4 : null);
+    else if (night.includes(theme.id)) p.excludeWidgets(items, 5, 16);
     else if (clipped[theme.id]) p.excludeWidgets(items, ...clipped[theme.id]);
     paint(p, items, theme.id);
     ctx.restore();

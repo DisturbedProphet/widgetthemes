@@ -29,7 +29,7 @@
       }
     ]
   },
-  "build" : 1794649518,
+  "build" : 1797978647,
   "canvas" : {
     "height" : 900,
     "width" : 1440
@@ -372,6 +372,76 @@
       "light" : "circuit",
       "tagline" : "Black epoxy chips soldered to a live board, with OLED readouts and status LEDs",
       "title" : "Circuit"
+    },
+    {
+      "group" : "crafted",
+      "id" : "darkroom",
+      "light" : "darkroom",
+      "tagline" : "Fibre prints drying under the safelight, a timer and trays on the wet bench",
+      "title" : "Darkroom"
+    },
+    {
+      "group" : "sleek",
+      "id" : "atelier",
+      "light" : "atelier",
+      "tagline" : "Watch movement: guilloché dial, moon phase, sapphire subdials and blued screws",
+      "title" : "Atelier"
+    },
+    {
+      "group" : "crafted",
+      "id" : "bento",
+      "light" : "bento",
+      "tagline" : "Lacquered bento on tatami: washi, celadon and vermilion trays with gold leaf",
+      "title" : "Bento"
+    },
+    {
+      "group" : "retro",
+      "id" : "patchbay",
+      "light" : "patchbay",
+      "tagline" : "Modular synth rack: knobs, faders, scope and amber displays patched on a bus",
+      "title" : "Patchbay"
+    },
+    {
+      "group" : "nature",
+      "id" : "stillwater",
+      "light" : "stillwater",
+      "tagline" : "Dark glass on a moonlit lake, glowing widgets mirrored in the ripples",
+      "title" : "Stillwater"
+    },
+    {
+      "group" : "nature",
+      "id" : "lantern",
+      "light" : "lantern",
+      "tagline" : "Paper lanterns adrift on a dusk river, lit by candles shining on the water",
+      "title" : "Lantern"
+    },
+    {
+      "group" : "sleek",
+      "id" : "monsoon",
+      "light" : "monsoon",
+      "tagline" : "Wet glossy panes over a rainy night city, lit by street lamps and rain drops",
+      "title" : "Monsoon"
+    },
+    {
+      "group" : "sleek",
+      "id" : "eclipse",
+      "light" : "eclipse",
+      "tagline" : "Black moon discs before the sun: coronas, crescents and beads of totality",
+      "title" : "Eclipse"
+    },
+    {
+      "group" : "nature",
+      "id" : "saltFlat",
+      "light" : "saltFlat",
+      "tagline" : "Still water pans walled in salt crystal at dawn, on crisp mirror reflections",
+      "title" : "Salt Flat"
+    },
+    {
+      "group" : "sleek",
+      "id" : "moonstone",
+      "light" : "moonstone",
+      "tagline" : "Milky stones in silver on dark satin, a blue sheen sliding under the polish",
+      "title" : "Moonstone"
     }
   ],
   "heroThemes" : [
@@ -534,42 +604,42 @@
           "h" : 170,
           "kind" : "clock",
           "w" : 350,
-          "x" : 70,
+          "x" : 75,
           "y" : 150
         },
         {
           "h" : 170,
           "kind" : "weather",
           "w" : 350,
-          "x" : 440,
+          "x" : 445,
           "y" : 150
         },
         {
           "h" : 170,
           "kind" : "calendar",
           "w" : 170,
-          "x" : 810,
+          "x" : 815,
           "y" : 150
         },
         {
           "h" : 170,
           "kind" : "events",
           "w" : 170,
-          "x" : 1000,
+          "x" : 1005,
           "y" : 150
         },
         {
           "h" : 170,
           "kind" : "processes",
           "w" : 170,
-          "x" : 1190,
+          "x" : 1195,
           "y" : 150
         },
         {
           "h" : 170,
           "kind" : "cpu",
           "w" : 170,
-          "x" : 70,
+          "x" : 75,
           "y" : 340
         },
         {
@@ -583,49 +653,56 @@
           "h" : 170,
           "kind" : "disk",
           "w" : 170,
-          "x" : 450,
+          "x" : 445,
           "y" : 340
         },
         {
           "h" : 170,
           "kind" : "battery",
           "w" : 170,
-          "x" : 640,
+          "x" : 630,
           "y" : 340
         },
         {
           "h" : 170,
           "kind" : "network",
           "w" : 350,
-          "x" : 830,
+          "x" : 815,
           "y" : 340
         },
         {
           "h" : 170,
           "kind" : "photo",
           "w" : 170,
-          "x" : 1200,
+          "x" : 1195,
           "y" : 340
         },
         {
           "h" : 170,
           "kind" : "nowPlaying",
           "w" : 350,
-          "x" : 70,
+          "x" : 75,
           "y" : 530
         },
         {
           "h" : 170,
           "kind" : "downloads",
           "w" : 350,
-          "x" : 440,
+          "x" : 445,
           "y" : 530
         },
         {
           "h" : 170,
           "kind" : "quote",
           "w" : 350,
-          "x" : 810,
+          "x" : 815,
+          "y" : 530
+        },
+        {
+          "h" : 170,
+          "kind" : "sky",
+          "w" : 170,
+          "x" : 1195,
           "y" : 530
         }
       ],
@@ -642,8 +719,8 @@
         "sprites" : {
           "date" : {
             "h" : 21,
-            "w" : 218.5,
-            "x" : 109.25,
+            "w" : 209,
+            "x" : 104.5,
             "y" : 4
           },
           "edition" : {
@@ -654,7 +731,7 @@
           },
           "issue" : {
             "h" : 21,
-            "w" : 113,
+            "w" : 114.5,
             "x" : 4,
             "y" : 4
           },
@@ -1616,21 +1693,21 @@
           "h" : 170,
           "kind" : "nowPlaying",
           "w" : 350,
-          "x" : 160,
+          "x" : 100,
           "y" : 577
         },
         {
           "h" : 170,
           "kind" : "downloads",
           "w" : 170,
-          "x" : 550,
+          "x" : 485,
           "y" : 597
         },
         {
           "h" : 170,
           "kind" : "quote",
           "w" : 350,
-          "x" : 750,
+          "x" : 680,
           "y" : 587
         },
         {
@@ -2921,10 +2998,10 @@
             "y" : 14.5
           },
           "heading" : {
-            "h" : 29,
-            "w" : 287.5,
+            "h" : 33,
+            "w" : 272.5,
             "x" : 4,
-            "y" : 25
+            "y" : 29
           }
         }
       },
@@ -3170,8 +3247,8 @@
         "sprites" : {
           "banner" : {
             "h" : 28,
-            "w" : 240.5,
-            "x" : 120.25,
+            "w" : 228.5,
+            "x" : 114.25,
             "y" : 24
           },
           "hand" : {
@@ -4968,7 +5045,7 @@
         }
       },
       "tagline" : "Sticky notes, polaroids and red string",
-      "tintsWallpaper" : true,
+      "tintsWallpaper" : false,
       "title" : "Corkboard"
     },
     {
@@ -5431,14 +5508,14 @@
         "sprites" : {
           "date" : {
             "h" : 21,
-            "w" : 232.5,
+            "w" : 223,
             "x" : 4,
             "y" : 4
           }
         }
       },
       "tagline" : "Pure black, thin numerals, hairline rules",
-      "tintsWallpaper" : false,
+      "tintsWallpaper" : true,
       "title" : "Mono"
     },
     {
@@ -7046,70 +7123,70 @@
           "kind" : "clock",
           "w" : 350,
           "x" : 545,
-          "y" : 70
+          "y" : 85
         },
         {
           "h" : 170,
           "kind" : "cpu",
           "w" : 170,
-          "x" : 155,
-          "y" : 357
+          "x" : 125,
+          "y" : 372
         },
         {
           "h" : 170,
           "kind" : "memory",
           "w" : 170,
-          "x" : 345,
-          "y" : 299
+          "x" : 327,
+          "y" : 314
         },
         {
           "h" : 170,
           "kind" : "disk",
           "w" : 170,
-          "x" : 540,
-          "y" : 269
+          "x" : 534,
+          "y" : 284
         },
         {
           "h" : 170,
           "kind" : "downloads",
           "w" : 170,
-          "x" : 730,
-          "y" : 269
+          "x" : 736,
+          "y" : 284
         },
         {
           "h" : 170,
           "kind" : "battery",
           "w" : 170,
-          "x" : 925,
-          "y" : 299
+          "x" : 943,
+          "y" : 314
         },
         {
           "h" : 170,
           "kind" : "focus",
           "w" : 170,
-          "x" : 1115,
-          "y" : 357
+          "x" : 1145,
+          "y" : 372
         },
         {
           "h" : 170,
           "kind" : "weather",
           "w" : 350,
           "x" : 150,
-          "y" : 580
+          "y" : 595
         },
         {
           "h" : 170,
           "kind" : "nowPlaying",
           "w" : 350,
           "x" : 545,
-          "y" : 610
+          "y" : 595
         },
         {
           "h" : 170,
           "kind" : "network",
           "w" : 350,
           "x" : 940,
-          "y" : 580
+          "y" : 595
         }
       ],
       "light" : false,
@@ -7153,7 +7230,7 @@
         }
       },
       "tagline" : "Activity rings and a heartbeat in red, green and cyan",
-      "tintsWallpaper" : false,
+      "tintsWallpaper" : true,
       "title" : "Pulse"
     },
     {
@@ -7872,15 +7949,15 @@
           "h" : 170,
           "kind" : "battery",
           "w" : 170,
-          "x" : 765,
+          "x" : 775,
           "y" : 485
         },
         {
           "h" : 170,
           "kind" : "cpu",
           "w" : 170,
-          "x" : 955,
-          "y" : 495
+          "x" : 965,
+          "y" : 485
         },
         {
           "h" : 170,
@@ -9235,91 +9312,91 @@
           "kind" : "clock",
           "w" : 350,
           "x" : 455,
-          "y" : 55
+          "y" : 91
         },
         {
           "h" : 170,
           "kind" : "cpu",
           "w" : 170,
           "x" : 365,
-          "y" : 245
+          "y" : 257
         },
         {
           "h" : 170,
           "kind" : "weather",
           "w" : 350,
           "x" : 555,
-          "y" : 245
+          "y" : 257
         },
         {
           "h" : 170,
           "kind" : "battery",
           "w" : 170,
           "x" : 925,
-          "y" : 245
+          "y" : 257
         },
         {
           "h" : 170,
           "kind" : "calendar",
           "w" : 170,
-          "x" : 176,
-          "y" : 434
+          "x" : 175,
+          "y" : 423
         },
         {
           "h" : 170,
           "kind" : "memory",
           "w" : 170,
           "x" : 365,
-          "y" : 434
+          "y" : 423
         },
         {
           "h" : 170,
           "kind" : "network",
           "w" : 350,
           "x" : 555,
-          "y" : 434
+          "y" : 423
         },
         {
           "h" : 170,
           "kind" : "disk",
           "w" : 170,
           "x" : 925,
-          "y" : 434
+          "y" : 423
         },
         {
           "h" : 170,
           "kind" : "processes",
           "w" : 170,
-          "x" : 1114,
-          "y" : 434
+          "x" : 1115,
+          "y" : 423
         },
         {
           "h" : 170,
           "kind" : "events",
           "w" : 350,
-          "x" : 81,
-          "y" : 624
+          "x" : 80,
+          "y" : 589
         },
         {
           "h" : 170,
           "kind" : "nowPlaying",
           "w" : 350,
           "x" : 450,
-          "y" : 624
+          "y" : 589
         },
         {
           "h" : 170,
           "kind" : "downloads",
           "w" : 350,
           "x" : 820,
-          "y" : 624
+          "y" : 589
         },
         {
           "h" : 170,
           "kind" : "photo",
           "w" : 170,
-          "x" : 1189,
-          "y" : 624
+          "x" : 1190,
+          "y" : 589
         }
       ],
       "light" : true,
@@ -10449,7 +10526,7 @@
         "sprites" : {
           "footer" : {
             "h" : 23,
-            "w" : 204.5,
+            "w" : 197.5,
             "x" : 4,
             "y" : 4
           }
@@ -11367,7 +11444,7 @@
         "sprites" : {
           "footer" : {
             "h" : 23,
-            "w" : 204.5,
+            "w" : 197.5,
             "x" : 4,
             "y" : 4
           }
@@ -12854,8 +12931,8 @@
           "h" : 213,
           "kind" : "calendar",
           "w" : 213,
-          "x" : 419,
-          "y" : 196
+          "x" : 423,
+          "y" : 199
         },
         {
           "h" : 213,
@@ -12889,7 +12966,7 @@
         }
       },
       "tagline" : "Hexagonal basalt columns with lava glowing in the joints and molten readings",
-      "tintsWallpaper" : false,
+      "tintsWallpaper" : true,
       "title" : "Basalt"
     },
     {
@@ -13754,9 +13831,2135 @@
       "tagline" : "Black epoxy chips soldered to a live board, with OLED readouts and status LEDs",
       "tintsWallpaper" : false,
       "title" : "Circuit"
+    },
+    {
+      "accent" : "#FF5233",
+      "accents" : [
+        {
+          "color" : "#FF5233",
+          "name" : "Original"
+        },
+        {
+          "color" : "#FF9E33",
+          "name" : "Amber"
+        },
+        {
+          "color" : "#FF7A19",
+          "name" : "Sodium"
+        },
+        {
+          "color" : "#DB1F24",
+          "name" : "Deep red"
+        },
+        {
+          "color" : "#59D966",
+          "name" : "Green"
+        }
+      ],
+      "family" : "darkroom",
+      "group" : "crafted",
+      "id" : "darkroom",
+      "kinds" : [
+        {
+          "h" : 170,
+          "kind" : "clock",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "downloads",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "processes",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "photo",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "focus",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "reminders",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "countdown",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "sky",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "activity",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "quote",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "devices",
+          "w" : 170
+        }
+      ],
+      "layout" : [
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350,
+          "x" : 122,
+          "y" : 202
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170,
+          "x" : 514,
+          "y" : 190
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350,
+          "x" : 726,
+          "y" : 206
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 170,
+          "x" : 1118,
+          "y" : 194
+        },
+        {
+          "h" : 170,
+          "kind" : "clock",
+          "w" : 350,
+          "x" : 82,
+          "y" : 490
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350,
+          "x" : 462,
+          "y" : 490
+        },
+        {
+          "h" : 128,
+          "kind" : "cpu",
+          "w" : 128,
+          "x" : 846,
+          "y" : 532
+        },
+        {
+          "h" : 128,
+          "kind" : "memory",
+          "w" : 128,
+          "x" : 974,
+          "y" : 532
+        },
+        {
+          "h" : 128,
+          "kind" : "disk",
+          "w" : 128,
+          "x" : 1102,
+          "y" : 532
+        },
+        {
+          "h" : 128,
+          "kind" : "battery",
+          "w" : 128,
+          "x" : 1230,
+          "y" : 532
+        }
+      ],
+      "light" : false,
+      "ornament" : {
+        "colors" : {
+
+        },
+        "sprites" : {
+
+        }
+      },
+      "tagline" : "Fibre prints drying under the safelight, a timer and trays on the wet bench",
+      "tintsWallpaper" : true,
+      "title" : "Darkroom"
+    },
+    {
+      "accent" : "#DEBD80",
+      "accents" : [
+        {
+          "color" : "#DEBD80",
+          "name" : "Original"
+        },
+        {
+          "color" : "#E59E85",
+          "name" : "Rose gold"
+        },
+        {
+          "color" : "#D1D6E0",
+          "name" : "Silver"
+        },
+        {
+          "color" : "#739EFF",
+          "name" : "Blued"
+        },
+        {
+          "color" : "#F2DBAD",
+          "name" : "Champagne"
+        }
+      ],
+      "family" : "atelier",
+      "group" : "sleek",
+      "id" : "atelier",
+      "kinds" : [
+        {
+          "h" : 170,
+          "kind" : "clock",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "downloads",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "processes",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "photo",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "focus",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "reminders",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "countdown",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "sky",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "activity",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "quote",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "devices",
+          "w" : 170
+        }
+      ],
+      "layout" : [
+        {
+          "h" : 350,
+          "kind" : "clock",
+          "w" : 350,
+          "x" : 260,
+          "y" : 147
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170,
+          "x" : 635,
+          "y" : 147
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170,
+          "x" : 635,
+          "y" : 327
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350,
+          "x" : 830,
+          "y" : 147
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350,
+          "x" : 830,
+          "y" : 327
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170,
+          "x" : 260,
+          "y" : 532
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170,
+          "x" : 450,
+          "y" : 532
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170,
+          "x" : 640,
+          "y" : 532
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 350,
+          "x" : 830,
+          "y" : 532
+        }
+      ],
+      "light" : false,
+      "ornament" : {
+        "colors" : {
+
+        },
+        "sprites" : {
+
+        }
+      },
+      "tagline" : "Watch movement: guilloché dial, moon phase, sapphire subdials and blued screws",
+      "tintsWallpaper" : false,
+      "title" : "Atelier"
+    },
+    {
+      "accent" : "#DEB56E",
+      "accents" : [
+        {
+          "color" : "#DEB56E",
+          "name" : "Original"
+        },
+        {
+          "color" : "#CCCCC7",
+          "name" : "Silver"
+        },
+        {
+          "color" : "#EB5C42",
+          "name" : "Vermilion"
+        },
+        {
+          "color" : "#9ED1B8",
+          "name" : "Celadon"
+        },
+        {
+          "color" : "#DB85A8",
+          "name" : "Plum"
+        }
+      ],
+      "family" : "bento",
+      "group" : "crafted",
+      "id" : "bento",
+      "kinds" : [
+        {
+          "h" : 170,
+          "kind" : "clock",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "downloads",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "processes",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "photo",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "focus",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "reminders",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "countdown",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "sky",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "activity",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "quote",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "devices",
+          "w" : 170
+        }
+      ],
+      "layout" : [
+        {
+          "h" : 350,
+          "kind" : "calendar",
+          "w" : 350,
+          "x" : 185,
+          "y" : 160
+        },
+        {
+          "h" : 170,
+          "kind" : "clock",
+          "w" : 350,
+          "x" : 545,
+          "y" : 160
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 170,
+          "x" : 905,
+          "y" : 160
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170,
+          "x" : 1085,
+          "y" : 160
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350,
+          "x" : 545,
+          "y" : 340
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170,
+          "x" : 905,
+          "y" : 340
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170,
+          "x" : 1085,
+          "y" : 340
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 350,
+          "x" : 185,
+          "y" : 520
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350,
+          "x" : 545,
+          "y" : 520
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170,
+          "x" : 905,
+          "y" : 520
+        },
+        {
+          "h" : 170,
+          "kind" : "processes",
+          "w" : 170,
+          "x" : 1085,
+          "y" : 520
+        }
+      ],
+      "light" : false,
+      "ornament" : {
+        "colors" : {
+
+        },
+        "sprites" : {
+
+        }
+      },
+      "tagline" : "Lacquered bento on tatami: washi, celadon and vermilion trays with gold leaf",
+      "tintsWallpaper" : false,
+      "title" : "Bento"
+    },
+    {
+      "accent" : "#FF9E38",
+      "accents" : [
+        {
+          "color" : "#FF9E38",
+          "name" : "Original"
+        },
+        {
+          "color" : "#5CEBCC",
+          "name" : "Teal"
+        },
+        {
+          "color" : "#FF4C40",
+          "name" : "Red LED"
+        },
+        {
+          "color" : "#66FF73",
+          "name" : "Green"
+        },
+        {
+          "color" : "#EBF0F5",
+          "name" : "White"
+        }
+      ],
+      "family" : "patchbay",
+      "group" : "retro",
+      "id" : "patchbay",
+      "kinds" : [
+        {
+          "h" : 170,
+          "kind" : "clock",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "downloads",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "processes",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "photo",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "focus",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "reminders",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "countdown",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "sky",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "activity",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "quote",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "devices",
+          "w" : 170
+        }
+      ],
+      "layout" : [
+        {
+          "h" : 170,
+          "kind" : "clock",
+          "w" : 350,
+          "x" : 99,
+          "y" : 231
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170,
+          "x" : 457,
+          "y" : 231
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170,
+          "x" : 635,
+          "y" : 231
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350,
+          "x" : 813,
+          "y" : 231
+        },
+        {
+          "h" : 170,
+          "kind" : "processes",
+          "w" : 170,
+          "x" : 1171,
+          "y" : 231
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350,
+          "x" : 99,
+          "y" : 449
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170,
+          "x" : 457,
+          "y" : 449
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350,
+          "x" : 635,
+          "y" : 449
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170,
+          "x" : 993,
+          "y" : 449
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170,
+          "x" : 1171,
+          "y" : 449
+        }
+      ],
+      "light" : false,
+      "ornament" : {
+        "colors" : {
+
+        },
+        "sprites" : {
+
+        }
+      },
+      "tagline" : "Modular synth rack: knobs, faders, scope and amber displays patched on a bus",
+      "tintsWallpaper" : false,
+      "title" : "Patchbay"
+    },
+    {
+      "accent" : "#73DBFF",
+      "accents" : [
+        {
+          "color" : "#73DBFF",
+          "name" : "Original"
+        },
+        {
+          "color" : "#CCE0FF",
+          "name" : "Silver"
+        },
+        {
+          "color" : "#61F2C7",
+          "name" : "Jade"
+        },
+        {
+          "color" : "#B29EFF",
+          "name" : "Violet"
+        },
+        {
+          "color" : "#FFC780",
+          "name" : "Harvest"
+        }
+      ],
+      "family" : "stillwater",
+      "group" : "nature",
+      "id" : "stillwater",
+      "kinds" : [
+        {
+          "h" : 170,
+          "kind" : "clock",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "downloads",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "processes",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "photo",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "focus",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "reminders",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "countdown",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "sky",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "activity",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "quote",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "devices",
+          "w" : 170
+        }
+      ],
+      "layout" : [
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170,
+          "x" : 67,
+          "y" : 199
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350,
+          "x" : 255,
+          "y" : 199
+        },
+        {
+          "h" : 170,
+          "kind" : "sky",
+          "w" : 170,
+          "x" : 827,
+          "y" : 199
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170,
+          "x" : 1015,
+          "y" : 199
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170,
+          "x" : 1203,
+          "y" : 199
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350,
+          "x" : 113,
+          "y" : 480
+        },
+        {
+          "h" : 213,
+          "kind" : "clock",
+          "w" : 438,
+          "x" : 501,
+          "y" : 436
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170,
+          "x" : 977,
+          "y" : 480
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 170,
+          "x" : 1165,
+          "y" : 480
+        }
+      ],
+      "light" : false,
+      "ornament" : {
+        "colors" : {
+
+        },
+        "sprites" : {
+
+        }
+      },
+      "tagline" : "Dark glass on a moonlit lake, glowing widgets mirrored in the ripples",
+      "tintsWallpaper" : true,
+      "title" : "Stillwater"
+    },
+    {
+      "accent" : "#FF9E3D",
+      "accents" : [
+        {
+          "color" : "#FF9E3D",
+          "name" : "Original"
+        },
+        {
+          "color" : "#FF6B42",
+          "name" : "Vermilion"
+        },
+        {
+          "color" : "#FFC752",
+          "name" : "Honey"
+        },
+        {
+          "color" : "#FF809E",
+          "name" : "Peony"
+        },
+        {
+          "color" : "#8CE59E",
+          "name" : "Jade"
+        }
+      ],
+      "family" : "lantern",
+      "group" : "nature",
+      "id" : "lantern",
+      "kinds" : [
+        {
+          "h" : 170,
+          "kind" : "clock",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "downloads",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "processes",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "photo",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "focus",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "reminders",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "countdown",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "sky",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "activity",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "quote",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "devices",
+          "w" : 170
+        }
+      ],
+      "layout" : [
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170,
+          "x" : 117,
+          "y" : 210
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 350,
+          "x" : 325,
+          "y" : 184
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170,
+          "x" : 719,
+          "y" : 218
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 170,
+          "x" : 925,
+          "y" : 188
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170,
+          "x" : 1131,
+          "y" : 224
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350,
+          "x" : 79,
+          "y" : 468
+        },
+        {
+          "h" : 213,
+          "kind" : "clock",
+          "w" : 438,
+          "x" : 487,
+          "y" : 452
+        },
+        {
+          "h" : 170,
+          "kind" : "countdown",
+          "w" : 170,
+          "x" : 983,
+          "y" : 476
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170,
+          "x" : 1191,
+          "y" : 452
+        }
+      ],
+      "light" : false,
+      "ornament" : {
+        "colors" : {
+
+        },
+        "sprites" : {
+
+        }
+      },
+      "tagline" : "Paper lanterns adrift on a dusk river, lit by candles shining on the water",
+      "tintsWallpaper" : true,
+      "title" : "Lantern"
+    },
+    {
+      "accent" : "#57E5F2",
+      "accents" : [
+        {
+          "color" : "#57E5F2",
+          "name" : "Original"
+        },
+        {
+          "color" : "#59F29E",
+          "name" : "Go green"
+        },
+        {
+          "color" : "#61A8FF",
+          "name" : "Neon blue"
+        },
+        {
+          "color" : "#FF6BC7",
+          "name" : "Magenta"
+        },
+        {
+          "color" : "#E5F2FF",
+          "name" : "Headlight"
+        }
+      ],
+      "family" : "monsoon",
+      "group" : "sleek",
+      "id" : "monsoon",
+      "kinds" : [
+        {
+          "h" : 170,
+          "kind" : "clock",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "downloads",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "processes",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "photo",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "focus",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "reminders",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "countdown",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "sky",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "activity",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "quote",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "devices",
+          "w" : 170
+        }
+      ],
+      "layout" : [
+        {
+          "h" : 170,
+          "kind" : "clock",
+          "w" : 350,
+          "x" : 137,
+          "y" : 105
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170,
+          "x" : 137,
+          "y" : 331
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170,
+          "x" : 317,
+          "y" : 331
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350,
+          "x" : 137,
+          "y" : 557
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170,
+          "x" : 529,
+          "y" : 167
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 170,
+          "x" : 529,
+          "y" : 393
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350,
+          "x" : 741,
+          "y" : 123
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350,
+          "x" : 741,
+          "y" : 349
+        },
+        {
+          "h" : 170,
+          "kind" : "processes",
+          "w" : 170,
+          "x" : 741,
+          "y" : 575
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170,
+          "x" : 921,
+          "y" : 575
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170,
+          "x" : 1133,
+          "y" : 189
+        },
+        {
+          "h" : 170,
+          "kind" : "activity",
+          "w" : 170,
+          "x" : 1133,
+          "y" : 415
+        }
+      ],
+      "light" : false,
+      "ornament" : {
+        "colors" : {
+
+        },
+        "sprites" : {
+
+        }
+      },
+      "tagline" : "Wet glossy panes over a rainy night city, lit by street lamps and rain drops",
+      "tintsWallpaper" : false,
+      "title" : "Monsoon"
+    },
+    {
+      "accent" : "#FFC970",
+      "accents" : [
+        {
+          "color" : "#FFC970",
+          "name" : "Original"
+        },
+        {
+          "color" : "#E0EBFF",
+          "name" : "White light"
+        },
+        {
+          "color" : "#FF7A61",
+          "name" : "Prominence"
+        },
+        {
+          "color" : "#F29E66",
+          "name" : "Copper"
+        },
+        {
+          "color" : "#8CD9FF",
+          "name" : "Ice"
+        }
+      ],
+      "family" : "eclipse",
+      "group" : "sleek",
+      "id" : "eclipse",
+      "kinds" : [
+        {
+          "h" : 170,
+          "kind" : "clock",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "downloads",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "processes",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "photo",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "focus",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "reminders",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "countdown",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "sky",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "activity",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "quote",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "devices",
+          "w" : 170
+        }
+      ],
+      "layout" : [
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350,
+          "x" : 91,
+          "y" : 129
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350,
+          "x" : 999,
+          "y" : 129
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170,
+          "x" : 115,
+          "y" : 340
+        },
+        {
+          "h" : 213,
+          "kind" : "memory",
+          "w" : 213,
+          "x" : 305,
+          "y" : 319
+        },
+        {
+          "h" : 350,
+          "kind" : "clock",
+          "w" : 350,
+          "x" : 545,
+          "y" : 250
+        },
+        {
+          "h" : 213,
+          "kind" : "battery",
+          "w" : 213,
+          "x" : 922,
+          "y" : 319
+        },
+        {
+          "h" : 170,
+          "kind" : "sky",
+          "w" : 170,
+          "x" : 1155,
+          "y" : 340
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350,
+          "x" : 91,
+          "y" : 551
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 350,
+          "x" : 999,
+          "y" : 551
+        }
+      ],
+      "light" : false,
+      "ornament" : {
+        "colors" : {
+
+        },
+        "sprites" : {
+
+        }
+      },
+      "tagline" : "Black moon discs before the sun: coronas, crescents and beads of totality",
+      "tintsWallpaper" : true,
+      "title" : "Eclipse"
+    },
+    {
+      "accent" : "#B83033",
+      "accents" : [
+        {
+          "color" : "#B83033",
+          "name" : "Original"
+        },
+        {
+          "color" : "#B82163",
+          "name" : "Flamingo"
+        },
+        {
+          "color" : "#215CBD",
+          "name" : "Lithium"
+        },
+        {
+          "color" : "#056B6B",
+          "name" : "Brine"
+        },
+        {
+          "color" : "#8A5408",
+          "name" : "Sulphur"
+        }
+      ],
+      "family" : "saltFlat",
+      "group" : "nature",
+      "id" : "saltFlat",
+      "kinds" : [
+        {
+          "h" : 170,
+          "kind" : "clock",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "downloads",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "processes",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "photo",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "focus",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "reminders",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "countdown",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "sky",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "activity",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "quote",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "devices",
+          "w" : 170
+        }
+      ],
+      "layout" : [
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170,
+          "x" : 96,
+          "y" : 196
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170,
+          "x" : 286,
+          "y" : 196
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170,
+          "x" : 476,
+          "y" : 196
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170,
+          "x" : 794,
+          "y" : 196
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170,
+          "x" : 984,
+          "y" : 196
+        },
+        {
+          "h" : 170,
+          "kind" : "sky",
+          "w" : 170,
+          "x" : 1174,
+          "y" : 196
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350,
+          "x" : 108,
+          "y" : 478
+        },
+        {
+          "h" : 213,
+          "kind" : "clock",
+          "w" : 438,
+          "x" : 501,
+          "y" : 440
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350,
+          "x" : 982,
+          "y" : 478
+        }
+      ],
+      "light" : true,
+      "ornament" : {
+        "colors" : {
+
+        },
+        "sprites" : {
+
+        }
+      },
+      "tagline" : "Still water pans walled in salt crystal at dawn, on crisp mirror reflections",
+      "tintsWallpaper" : false,
+      "title" : "Salt Flat"
+    },
+    {
+      "accent" : "#5C9EFF",
+      "accents" : [
+        {
+          "color" : "#5C9EFF",
+          "name" : "Original"
+        },
+        {
+          "color" : "#FF9E70",
+          "name" : "Peach"
+        },
+        {
+          "color" : "#B28AFF",
+          "name" : "Lilac"
+        },
+        {
+          "color" : "#5CD6AD",
+          "name" : "Seafoam"
+        },
+        {
+          "color" : "#C7D9F2",
+          "name" : "Silver"
+        }
+      ],
+      "family" : "moonstone",
+      "group" : "sleek",
+      "id" : "moonstone",
+      "kinds" : [
+        {
+          "h" : 170,
+          "kind" : "clock",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "downloads",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "processes",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "photo",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "focus",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "reminders",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "countdown",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "sky",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "activity",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "quote",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "devices",
+          "w" : 170
+        }
+      ],
+      "layout" : [
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170,
+          "x" : 345,
+          "y" : 119
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350,
+          "x" : 545,
+          "y" : 119
+        },
+        {
+          "h" : 170,
+          "kind" : "sky",
+          "w" : 170,
+          "x" : 925,
+          "y" : 119
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350,
+          "x" : 102,
+          "y" : 340
+        },
+        {
+          "h" : 213,
+          "kind" : "clock",
+          "w" : 438,
+          "x" : 501,
+          "y" : 319
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 350,
+          "x" : 988,
+          "y" : 340
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170,
+          "x" : 335,
+          "y" : 561
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170,
+          "x" : 535,
+          "y" : 561
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170,
+          "x" : 735,
+          "y" : 561
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170,
+          "x" : 935,
+          "y" : 561
+        }
+      ],
+      "light" : true,
+      "ornament" : {
+        "colors" : {
+
+        },
+        "sprites" : {
+
+        }
+      },
+      "tagline" : "Milky stones in silver on dark satin, a blue sheen sliding under the polish",
+      "tintsWallpaper" : false,
+      "title" : "Moonstone"
     }
   ],
-  "version" : "1.12.0",
+  "version" : "1.13.0",
   "widgets" : [
     {
       "blurb" : "Time and date, or another city's time",

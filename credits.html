@@ -3,30 +3,30 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Credits — WidgetThemes</title>
+  <title>Credits | WidgetThemes</title>
   <meta name="description" content="Credits and licences for the fonts, photographs, images and data used in WidgetThemes.">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="canonical" href="https://widgetthemes.com/credits.html">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/site.css?v=12">
+  <link rel="preload" href="assets/fonts/truculenta.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/rosario.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css?v=45">
 </head>
-<body>
+<body class="wears" style="--ground:#251b14;--ground-ink:#efe8e3;--accent:#dc9c70;--material:url('../../assets/img/themes/scholar/wallpaper.webp')">
+  <div class="material" aria-hidden="true"></div>
   <header class="nav">
     <a class="brand" href="index.html"><img src="assets/img/icon.png" alt="" width="28" height="28"> WidgetThemes</a>
-    <nav><a href="index.html#themes">Themes</a><a href="index.html#features">Features</a><a href="privacy.html">Privacy</a></nav>
+    <details class="mobile-sections"><summary>Sections</summary><div><a href="index.html#themes">Themes</a><a href="index.html#playground">Playground</a><a href="index.html#widgets">Widgets</a><a href="index.html#features">Features</a><a href="index.html#download">Pricing</a></div></details>
+    <nav aria-label="Main"><a href="index.html#themes">Themes</a><a href="index.html#playground">Playground</a><a href="index.html#widgets">Widgets</a><a href="index.html#features">Features</a><a href="index.html#download">Pricing</a></nav>
     <a class="button small" href="index.html#download">Download</a>
   </header>
 
   <main class="page">
-    <p class="eyebrow">Credits</p>
-    <h1>Thanks <em>and licences.</em></h1>
+    <h1>Thanks and licences</h1>
     <p>WidgetThemes is built in Swift and SwiftUI on Mac, and with <a href="https://tauri.app/">Tauri</a> and Rust on Windows and Linux. Its themes, widgets, decorations and drawn wallpapers are original designs made for the app. These are the outside sources it uses.</p>
 
     <h2>Weather data</h2>
-    <p>Weather forecasts are provided by <a href="https://open-meteo.com/">Open-Meteo.com</a> under the <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0</a> licence. WidgetThemes is free and uses Open-Meteo's free, non-commercial API.</p>
+    <p>Weather forecasts are provided by <a href="https://open-meteo.com/">Open-Meteo.com</a> under the <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0</a> licence.</p>
 
     <h2>Photographs</h2>
     <ul>
@@ -39,7 +39,7 @@
 
     <h2>Fonts</h2>
     <p><b>Mac.</b> Most text uses fonts that come with macOS. These open-licensed fonts are bundled with the app, and their licence texts are included in the app at <code>Contents/Resources/Fonts</code>:</p>
-    <ul id="font-list">
+    <ul id="font-list" class="columns">
       <li><b>Bangers</b> by the Bangers Project Authors, SIL Open Font License 1.1.</li>
       <li><b>Bebas Neue</b> by Dharma Type, SIL Open Font License 1.1.</li>
       <li><b>IM FELL English</b> by Igino Marini, SIL Open Font License 1.1.</li>
@@ -51,7 +51,7 @@
     </ul>
 
     <p><b>Windows and Linux.</b> The Mac's own fonts aren't available there, so the app bundles open-licensed stand-ins, from <a href="https://fontsource.org/">Fontsource</a>. Their licence texts are in the app's <code>fonts</code> folder:</p>
-    <ul>
+    <ul class="columns">
       <li><b>Archivo Black</b>, SIL Open Font License 1.1.</li>
       <li><b>Bangers</b>, SIL Open Font License 1.1.</li>
       <li><b>Barlow and Barlow Condensed</b>, SIL Open Font License 1.1.</li>
@@ -87,6 +87,8 @@
       <li><b>Yellowtail</b>, Apache License 2.0.</li>
       <li><b>Zen Kaku Gothic New</b>, SIL Open Font License 1.1.</li>
     </ul>
+
+    <p><b>This website.</b> <b>Truculenta</b> and <b>Rosario</b> by Omnibus-Type, both SIL Open Font License 1.1.</p>
 
     <h2>Icons</h2>
     <p>The Windows and Linux app draws its icons from <a href="https://lucide.dev/">Lucide</a>, under the ISC licence.</p>

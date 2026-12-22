@@ -45,6 +45,46 @@
     return /Win/i.test(platform) ? "windows" : /Linux|X11/i.test(platform) && !/Android/i.test(platform) ? "linux" : null;
   }
 
+  // MARK: Dissolving from one look to another
+
+  /**
+   * Makes a change to an element and fades from how it looked to how it looks now: a copy of the
+   * old look stays on top until the new pictures are ready, then fades away. The change itself
+   * happens straight away, so anything that reads the element finds the new state.
+   */
+  function dissolve(node, change, { ready = null, duration = 520 } = {}) {
+    const box = node.getBoundingClientRect();
+    if (reduceMotion || !box.width || box.bottom < 0 || box.top > innerHeight || document.hidden) return change();
+    const copy = node.cloneNode(true);
+    copy.removeAttribute("id");
+    for (const part of copy.querySelectorAll("[id]")) part.removeAttribute("id");
+    for (const part of copy.querySelectorAll("[name]")) part.removeAttribute("name");
+    for (const picture of [copy, ...copy.querySelectorAll("img")]) if (picture.tagName === "IMG") { picture.decoding = "sync"; picture.loading = "eager"; }
+    copy.classList.add("leaving");
+    // The copy is only a picture of what was there: its widgets mustn't be found, or counted, as real ones.
+    for (const widget of copy.querySelectorAll(".pg-widget")) widget.classList.replace("pg-widget", "pg-was");
+    copy.setAttribute("aria-hidden", "true");
+    copy.inert = true;
+    Object.assign(copy.style, { left: `${node.offsetLeft}px`, top: `${node.offsetTop}px`, width: `${node.offsetWidth}px`, height: `${node.offsetHeight}px`, maxWidth: "none", maxHeight: "none" });
+    // Directly above the element and below any copy still fading from an earlier change.
+    node.after(copy);
+    copy.scrollLeft = node.scrollLeft;
+    const drawings = copy.querySelectorAll("canvas");
+    node.querySelectorAll("canvas").forEach((canvas, i) => { if (canvas.width && canvas.height) drawings[i].getContext("2d").drawImage(canvas, 0, 0); });
+    const result = change();
+    const pictures = [node, ...node.querySelectorAll("img")].filter((picture) => {
+      if (picture.tagName !== "IMG" || !picture.getAttribute("src")) return false;
+      const at = picture.getBoundingClientRect();
+      return at.bottom > 0 && at.top < innerHeight && at.right > 0 && at.left < innerWidth;
+    });
+    Promise.race([
+      Promise.allSettled([ready, result, ...pictures.map((picture) => picture.decode())]),
+      new Promise((resolve) => setTimeout(resolve, 1800)),
+    ]).then(() => copy.animate([{ opacity: 1 }, { opacity: 0 }], { duration, easing: "cubic-bezier(0.4, 0, 0.3, 1)", fill: "forwards" }).finished)
+      .finally(() => copy.remove());
+    return result;
+  }
+
   // MARK: Theme picker: each theme's own wordmark on its wallpaper, as in the app
 
   /** Stands in for a hidden theme <select>, which keeps the value. Returns a call to show a changed value. */
@@ -324,7 +364,16 @@
     const expand = $("#pg-expand");
     let previewInert = [];
     expand?.addEventListener("click", () => {
-      const expanded = panel.classList.toggle("expanded");
+      const expanded = !panel.classList.contains("expanded");
+      // The page keeps the room the playground takes up, and the two sizes fade into each other.
+      if (expanded) {
+        panel.parentElement.style.minHeight = `${panel.parentElement.offsetHeight}px`;
+        panel.classList.add("expanded");
+        if (!reduceMotion) panel.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 380, easing: "cubic-bezier(0.4, 0, 0.3, 1)" });
+      } else {
+        dissolve(panel, () => panel.classList.remove("expanded"), { duration: 380 });
+        panel.parentElement.style.minHeight = "";
+      }
       expand.setAttribute("aria-expanded", String(expanded)); expand.textContent = expanded ? "Close larger" : "Larger";
       document.body.style.overflow = expanded ? "hidden" : "";
       if (expanded) {
@@ -598,6 +647,8 @@
 
     /** Resizes about the widget's centre, or from its top-left corner while a corner is being dragged, staying on the desktop. */
     function setSize(item, ratio, fromCorner = false) {
+      // The picture fills the widget, so it's where the widget appears to be, even part way through a resize.
+      const before = item.node.querySelector("img").getBoundingClientRect();
       const base = baseOf(item);
       const w = Math.round(base.w * ratio), h = Math.round(base.h * ratio);
       const midX = item.x + item.w / 2, midY = item.y + item.h / 2;
@@ -609,6 +660,16 @@
       position(item);
       layoutChanged();
       showInspector();
+      if (fromCorner || reduceMotion) return;
+      const after = item.node.getBoundingClientRect();
+      if (!after.width || !before.width) return;
+      // The widget has its new size at once; everything in it grows or shrinks into place together.
+      const glide = (node, origin, pseudoElement) => node.animate([
+        { transformOrigin: origin, transform: `translate(${before.left - after.left}px, ${before.top - after.top}px) scale(${before.width / after.width})` },
+        { transformOrigin: origin, transform: "none" },
+      ], { duration: 320, easing: "cubic-bezier(0.22, 0.8, 0.24, 1)", pseudoElement });
+      for (const part of item.node.children) glide(part, `${-part.offsetLeft}px ${-part.offsetTop}px`);
+      glide(item.node, "calc(4px - var(--p, 0px)) calc(4px - var(--p, 0px))", "::after");
     }
 
     /** Dragging the corner scales smoothly, sticking at the app's sizes and the theme's own. Option/Alt doesn't stick. */
@@ -750,7 +811,7 @@
       const title = widgetInfo[item.kind]?.title || item.kind;
       const hadFocus = item.node.contains(document.activeElement);
       if (selected === uid) choose(null);
-      item.node.remove();
+      dissolve(item.node, () => item.node.remove(), { duration: 260 });
       placed.delete(uid);
       renderTray();
       layoutChanged();
@@ -771,6 +832,7 @@
         : { x: canvas.width / 2, y: canvas.height / 2 };
       const item = place(kind, { ...own, x: (canvas.width - size.w) / 2, y: (canvas.height - size.h) / 2, w: size.w, h: size.h });
       if (look.accent) tint(item);
+      if (!reduceMotion) item.node.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 300, easing: "ease-out" });
       const spot = Tidy.place(size, target, others, desk);
       renderTray();
       layoutChanged();
@@ -856,6 +918,39 @@
       event.stopPropagation();
     }, true);
 
+    /** Dragging a widget off the shelf with a mouse carries it to the desk; let go there to place it. */
+    function pull(event, kind, skin) {
+      if (event.button !== 0 || event.pointerType !== "mouse") return;
+      const startX = event.clientX, startY = event.clientY;
+      let pulled = false;
+      const over = (e) => { const box = wrap.getBoundingClientRect(); return e.clientX >= box.left && e.clientX <= box.right && e.clientY >= box.top && e.clientY <= box.bottom; };
+      const move = (e) => {
+        if (pulled || Math.hypot(e.clientX - startX, e.clientY - startY) < 8) return;
+        pulled = carry(kind, skin);
+        if (!pulled) return stop();
+        say(`Let go where ${widgetInfo[kind]?.title || kind} should go.`, { stay: true });
+        follow(e);
+      };
+      const lift = (e) => {
+        stop();
+        if (!pulled || !carrying) return;
+        dropCarried(over(e));
+        // The drag may end back on the shelf, which would otherwise count as pressing it.
+        const swallow = (click) => { click.preventDefault(); click.stopPropagation(); };
+        window.addEventListener("click", swallow, { capture: true, once: true });
+        setTimeout(() => window.removeEventListener("click", swallow, { capture: true }));
+      };
+      const cancel = () => { stop(); if (pulled) dropCarried(false); };
+      const stop = () => {
+        window.removeEventListener("pointermove", move);
+        window.removeEventListener("pointerup", lift);
+        window.removeEventListener("pointercancel", cancel);
+      };
+      window.addEventListener("pointermove", move);
+      window.addEventListener("pointerup", lift);
+      window.addEventListener("pointercancel", cancel);
+    }
+
     // MARK: The widget tray
 
     const trayTheme = $("#pg-tray-theme");
@@ -868,17 +963,25 @@
       const focusedKind = tray.contains(document.activeElement) ? document.activeElement.dataset.kind : null;
       const source = byId[trayTheme.value] || theme;
       tray.replaceChildren();
+      // The shelf shows the widgets themselves, with nothing behind them. Themes that draw in bare dark
+      // ink are shown in the light ink of their dark look, so they can be read there.
+      const bare = ["paper", "marble"].includes(source.id) && data.families.find((f) => f.light === source.id)?.dark;
+      const drawn = byId[bare] || source, pad = data.pad || 0;
       for (const kind of Object.keys(source.sizes)) {
         const count = [...placed.values()].filter((item) => item.kind === kind && skinOf(item) === source && item !== carrying).length;
         const title = widgetInfo[kind]?.title || kind;
         const chip = el("button", { className: `pg-add${count ? " on" : ""}`, type: "button" }, [
-          el("img", { src: img(source.id, `widgets/${kind}.webp`), alt: "", loading: "lazy", width: 28, height: 28 }),
+          el("img", { src: img(drawn.id, `widgets/${kind}.webp`), alt: "", loading: "lazy", draggable: false }),
           el("span", { className: "pg-add-mark", textContent: count ? `×${count} +` : "+", ariaHidden: "true" }),
           el("span", { className: "pg-add-name", textContent: title }),
         ]);
         chip.dataset.kind = kind;
+        // The picture has room around it for shadows; the shelf measures by the widget alone.
+        const { w, h } = drawn.sizes[kind] || source.sizes[kind];
+        chip.style.cssText = `--w:${w};--h:${h};--pad:${pad}`;
         chip.title = count ? `Add another ${title} (${count} on the desk)` : `Add ${title}`;
         chip.addEventListener("click", () => add(kind, source.id));
+        chip.addEventListener("pointerdown", (event) => pull(event, kind, source.id));
         tray.append(chip);
       }
       const total = [...placed.values()].filter((item) => item !== carrying).length;
@@ -913,17 +1016,19 @@
       image.src = URL.createObjectURL(blob);
       image.dataset.tinted = "1";
     }
-    const tintAll = () => { tintRun++; for (const item of placed.values()) tint(item).catch(() => {}); };
+    const tintAll = () => { tintRun++; return Promise.allSettled([...placed.values()].map((item) => tint(item))); };
 
     function setAccent(color) {
       if (color && color.toUpperCase() === theme.accent.toUpperCase()) color = null;
       if (color) look = { ...look, accent: color.toUpperCase() };
       else { const { accent, ...rest } = look; look = rest; }
-      tintAll();
-      showWallpaper();
+      dissolve(stage, () => {
+        const drawn = [tintAll(), showWallpaper()];
+        // The chosen colour has to reach the file, so the layout counts as the visitor's own now.
+        layoutChanged();
+        return Promise.all(drawn);
+      });
       showAccents();
-      // The chosen colour has to reach the file, so the layout counts as the visitor's own now.
-      layoutChanged();
       commit();
     }
 
@@ -956,7 +1061,7 @@
     function chooseWallpaper(next) {
       const { wallpaper, custom, ...rest } = look;
       look = { ...rest, ...next };
-      showWallpaper();
+      dissolve(stage, showWallpaper);
       layoutChanged();
       commit();
       showWallpaperPanel(false, true);
@@ -1045,15 +1150,20 @@
       wallpaperFace.src = wallTinted;
     }
 
+    /** Resolves once the wallpaper is ready to be seen. */
     function showWallpaper() {
       const url = look.custom?.url || img(look.wallpaper || theme.id, "wallpaper.webp");
       stage.style.backgroundImage = `url("${url}")`;
       wallpaperFace.src = url;
       const run = ++wallTintRun;
+      let tinted = null;
       if (!look.custom && !look.wallpaper && look.accent && theme.tintsWallpaper && AccentTint.previewable(theme.accent)) {
-        tintWallpaper(url, run).catch(() => {});
+        tinted = tintWallpaper(url, run).catch(() => {});
       }
       wallpaperName.textContent = look.custom?.title || (look.wallpaper ? byId[look.wallpaper]?.title : "Theme's own");
+      const picture = new Image();
+      picture.src = url;
+      return Promise.allSettled([picture.decode(), tinted]);
     }
 
     /**
@@ -1076,7 +1186,12 @@
       });
     }
 
-    function load(id, requestedMode = "auto", items = null, chosenLook = {}) {
+    /** Puts a theme, and a layout if there is one, on the desk. What was there fades into it. */
+    function load(...wanted) {
+      if (placed.size) dissolve(stage, () => setOut(...wanted));
+      else setOut(...wanted);
+    }
+    function setOut(id, requestedMode = "auto", items = null, chosenLook = {}) {
       mode = ["auto", "light", "dark"].includes(requestedMode) ? requestedMode : "auto";
       const requested = byId[id] || themes[0], family = data.families.find((f) => f.id === requested.family);
       const selectedTheme = family.dark ? mode === "auto" ? autoVariant(family) : family[mode] : family.light;
@@ -1114,10 +1229,11 @@
       }
       if (items) layoutChanged();
       else if (canvas.real) scheduleRedraw();
-      showWallpaper();
+      const drawn = [showWallpaper()];
       showAccents();
-      if (look.accent) tintAll();
+      if (look.accent) drawn.push(tintAll());
       renderTray();
+      return Promise.all(drawn);
     }
 
     new ResizeObserver(() => {
@@ -1130,7 +1246,9 @@
       : "Drag widgets to move them. Click one for its size and layer.";
     const wallpaperHost = options.wallpapers || null;
     const onDrop = options.placedMessage || null;
-    const initial = LayoutShare.read(location.search, data);
+    const asked = new URLSearchParams(location.search);
+    // With nothing asked for in the address, the page can say which theme to start on.
+    const initial = options.start && !asked.has("theme") && !asked.has("layout") ? { theme: options.start, mode: "auto" } : LayoutShare.read(location.search, data);
     const { accent, wallpaper } = initial;
     load(initial.theme, initial.mode, initial.items, { ...(accent ? { accent } : {}), ...(wallpaper ? { wallpaper } : {}) });
     history.push(snapshot());
@@ -1147,5 +1265,5 @@
     };
   }
 
-  window.Playground = { catalog, create: createPlayground, themePicker, img, autoVariant, desktopSystem, systemDark, reduceMotion };
+  window.Playground = { catalog, create: createPlayground, themePicker, img, autoVariant, desktopSystem, systemDark, reduceMotion, dissolve };
 })();

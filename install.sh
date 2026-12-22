@@ -1,7 +1,7 @@
 #!/bin/bash
 # WidgetThemes installer.
 #
-# This script downloads WidgetThemes 1.12.0, checks it against the checksum below,
+# This script downloads WidgetThemes 1.13.0, checks it against the checksum below,
 # moves it into your Applications folder and opens it. That's all it does: it doesn't
 # need your password, change any settings, or install anything else.
 #
@@ -10,13 +10,13 @@
 # To uninstall, quit WidgetThemes from its menu bar icon and move it to the Trash.
 set -euo pipefail
 
-VERSION="1.12.0"
-URL="https://widgetthemes.com/downloads/WidgetThemes-1.12.0.zip"
-SHA256="fdcf089f15bc35747a504b7948e79d5c86df42294355e14a5a47ab91bc346b85"
+VERSION="1.13.0"
+URL="https://widgetthemes.com/downloads/WidgetThemes-1.13.0.zip"
+SHA256="7341c4cda8f967b39358d2ee58cdd284564a360cdeb3f1eef708d4c410d4159a"
 
 fail() { printf '\n\033[31mError:\033[0m %s\n' "$1" >&2; exit 1; }
 
-[ "$(uname -s)" = "Darwin" ] || fail "WidgetThemes is a Mac app."
+[ "$(uname -s)" = "Darwin" ] || fail "This installer is for macOS. Download Windows or Linux builds at https://widgetthemes.com/#download"
 MAJOR=$(sw_vers -productVersion | cut -d. -f1)
 [ "$MAJOR" -ge 14 ] || fail "WidgetThemes needs macOS 14 Sonoma or later (this Mac has $(sw_vers -productVersion))."
 
@@ -24,7 +24,7 @@ WORK=$(mktemp -d)
 trap '/bin/rm -rf "$WORK"' EXIT
 
 printf 'Downloading WidgetThemes %s…\n' "$VERSION"
-curl -fL --progress-bar "$URL" -o "$WORK/WidgetThemes.zip" || fail "Couldn't download $URL"
+curl --proto '=https' --tlsv1.2 -fL --progress-bar "$URL" -o "$WORK/WidgetThemes.zip" || fail "Couldn't download $URL"
 
 printf 'Checking the download… '
 ACTUAL=$(shasum -a 256 "$WORK/WidgetThemes.zip" | awk '{print $1}')
@@ -44,12 +44,30 @@ fi
 if pgrep -xq WidgetThemes; then
     echo "Quitting the running copy…"
     osascript -e 'quit app "WidgetThemes"' >/dev/null 2>&1 || true
-    sleep 1
+    for _ in 1 2 3 4 5; do
+        pgrep -xq WidgetThemes || break
+        sleep 0.4
+    done
     pkill -x WidgetThemes >/dev/null 2>&1 || true
+    for _ in 1 2 3 4 5; do
+        pgrep -xq WidgetThemes || break
+        sleep 0.2
+    done
 fi
 
-/bin/rm -rf "$DEST/WidgetThemes.app"
-/usr/bin/ditto "$WORK/unpacked/WidgetThemes.app" "$DEST/WidgetThemes.app"
+STAGING="$DEST/.WidgetThemes.app.new.$$"
+BACKUP="$DEST/.WidgetThemes.app.old.$$"
+/bin/rm -rf "$STAGING" "$BACKUP"
+/usr/bin/ditto "$WORK/unpacked/WidgetThemes.app" "$STAGING" || { /bin/rm -rf "$STAGING"; fail "Couldn't unpack into $DEST."; }
+if [ -e "$DEST/WidgetThemes.app" ]; then
+    mv "$DEST/WidgetThemes.app" "$BACKUP" || { /bin/rm -rf "$STAGING"; fail "Couldn't replace existing $DEST/WidgetThemes.app."; }
+fi
+if ! mv "$STAGING" "$DEST/WidgetThemes.app"; then
+    [ -e "$BACKUP" ] && mv "$BACKUP" "$DEST/WidgetThemes.app" || true
+    /bin/rm -rf "$STAGING"
+    fail "Couldn't move new WidgetThemes.app into $DEST."
+fi
+/bin/rm -rf "$BACKUP"
 echo "Installed in $DEST."
 
 open "$DEST/WidgetThemes.app"
