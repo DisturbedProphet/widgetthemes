@@ -29,140 +29,278 @@
       }
     ]
   },
-  "build" : 1797978647,
+  "build" : 1798078596,
   "canvas" : {
     "height" : 900,
     "width" : 1440
   },
+  "categories" : [
+    {
+      "id" : "minimal",
+      "summary" : "Crisp type, clear space and nothing extra",
+      "title" : "Minimal"
+    },
+    {
+      "id" : "calm",
+      "summary" : "Quiet colour and plenty of air",
+      "title" : "Calm"
+    },
+    {
+      "id" : "handmade",
+      "summary" : "Sewn, thrown, folded, pinned and painted",
+      "title" : "Handmade"
+    },
+    {
+      "id" : "print",
+      "summary" : "Presses, maps, manuscripts and reading screens",
+      "title" : "Paper & Ink"
+    },
+    {
+      "id" : "stoneAndGlass",
+      "summary" : "Cut, carved, polished and lit from within",
+      "title" : "Stone & Glass"
+    },
+    {
+      "id" : "instruments",
+      "summary" : "Gauges, dials, racks and laboratory benches",
+      "title" : "Instruments"
+    },
+    {
+      "id" : "outdoors",
+      "summary" : "Forests, water, weather and open country",
+      "title" : "Outdoors"
+    },
+    {
+      "id" : "afterDark",
+      "summary" : "Night skies, neon and lamplight",
+      "title" : "After Dark"
+    },
+    {
+      "id" : "throwback",
+      "summary" : "The sixties to the nineties, kept in working order",
+      "title" : "Throwback"
+    },
+    {
+      "id" : "vivid",
+      "summary" : "Saturated colour at full volume",
+      "title" : "Vivid"
+    },
+    {
+      "id" : "playful",
+      "summary" : "Games, toys, doodles and comics",
+      "title" : "Playful"
+    }
+  ],
   "families" : [
     {
+      "categories" : [
+        "print",
+        "minimal",
+        "calm"
+      ],
       "dark" : "mono",
-      "group" : "crafted",
+      "group" : "print",
       "id" : "paper",
       "light" : "paper",
       "tagline" : "A light, editorial front page",
       "title" : "Paper"
     },
     {
-      "group" : "futuristic",
+      "categories" : [
+        "afterDark",
+        "throwback",
+        "vivid"
+      ],
+      "group" : "afterDark",
       "id" : "neon",
       "light" : "neon",
       "tagline" : "Synthwave script, chrome numerals and neon tubes",
       "title" : "Neon"
     },
     {
-      "group" : "bold",
+      "categories" : [
+        "vivid",
+        "print"
+      ],
+      "group" : "vivid",
       "id" : "bauhaus",
       "light" : "bauhaus",
       "tagline" : "Primary colours and pure geometry on cream",
       "title" : "Bauhaus"
     },
     {
-      "group" : "nature",
+      "categories" : [
+        "outdoors",
+        "calm"
+      ],
+      "group" : "outdoors",
       "id" : "grove",
       "light" : "grove",
       "tagline" : "Didot, italics and sprigs on forest green",
       "title" : "Grove"
     },
     {
-      "group" : "sleek",
+      "categories" : [
+        "throwback",
+        "stoneAndGlass"
+      ],
+      "group" : "throwback",
       "id" : "aero",
       "light" : "aero",
       "tagline" : "Glossy glass, gel bars and bubbles",
       "title" : "Aero"
     },
     {
-      "group" : "retro",
+      "categories" : [
+        "throwback",
+        "playful"
+      ],
+      "group" : "throwback",
       "id" : "classic",
       "light" : "classic",
       "tagline" : "One-bit windows on a dithered desktop",
       "title" : "Classic"
     },
     {
-      "group" : "futuristic",
+      "categories" : [
+        "vivid",
+        "afterDark"
+      ],
+      "group" : "vivid",
       "id" : "overdrive",
       "light" : "overdrive",
       "tagline" : "Hazard-yellow cyberpunk with a glitch",
       "title" : "Overdrive"
     },
     {
-      "group" : "retro",
+      "categories" : [
+        "instruments",
+        "throwback"
+      ],
+      "group" : "instruments",
       "id" : "hifi",
       "light" : "hifi",
       "tagline" : "Nixie tubes, VU needles and a tuner dial",
       "title" : "Hi-Fi"
     },
     {
-      "group" : "retro",
+      "categories" : [
+        "throwback",
+        "vivid"
+      ],
+      "group" : "throwback",
       "id" : "groove",
       "light" : "groove",
       "tagline" : "Seventies stripes in orange and mustard",
       "title" : "Groove"
     },
     {
-      "group" : "crafted",
+      "categories" : [
+        "handmade",
+        "playful"
+      ],
+      "group" : "handmade",
       "id" : "chalk",
       "light" : "chalk",
       "tagline" : "Hand-drawn lessons on a chalkboard",
       "title" : "Chalk"
     },
     {
-      "group" : "retro",
+      "categories" : [
+        "playful",
+        "throwback"
+      ],
+      "group" : "playful",
       "id" : "quest",
       "light" : "quest",
       "tagline" : "A 16-bit adventure: hearts, HP and a quest log",
       "title" : "Quest"
     },
     {
-      "group" : "sleek",
+      "categories" : [
+        "minimal",
+        "stoneAndGlass",
+        "calm"
+      ],
+      "group" : "minimal",
       "id" : "glass",
       "light" : "glass",
       "tagline" : "System-style widgets on rounded frosted glass",
       "title" : "Glass"
     },
     {
-      "group" : "retro",
+      "categories" : [
+        "instruments"
+      ],
+      "group" : "instruments",
       "id" : "cockpit",
       "light" : "cockpit",
       "tagline" : "Aircraft gauges, annunciators and radar above the clouds",
       "title" : "Cockpit"
     },
     {
-      "group" : "retro",
+      "categories" : [
+        "instruments",
+        "throwback",
+        "afterDark"
+      ],
+      "group" : "instruments",
       "id" : "apollo",
       "light" : "apollo",
       "tagline" : "Mission-control registers, strip charts and teletype",
       "title" : "Apollo"
     },
     {
-      "group" : "nature",
+      "categories" : [
+        "instruments",
+        "outdoors"
+      ],
+      "group" : "instruments",
       "id" : "abyss",
       "light" : "abyss",
       "tagline" : "Brass submarine gauges and sonar in the deep",
       "title" : "Abyss"
     },
     {
-      "group" : "crafted",
+      "categories" : [
+        "print",
+        "outdoors"
+      ],
+      "group" : "print",
       "id" : "atlas",
       "light" : "atlas",
       "tagline" : "Legend boxes and scale bars on a topographic map",
       "title" : "Atlas"
     },
     {
-      "group" : "crafted",
+      "categories" : [
+        "print",
+        "handmade",
+        "calm"
+      ],
+      "group" : "print",
       "id" : "kyoto",
       "light" : "kyoto",
       "tagline" : "Ink ensō, kanji and hanging scrolls",
       "title" : "Kyoto"
     },
     {
-      "group" : "crafted",
+      "categories" : [
+        "handmade",
+        "playful"
+      ],
+      "group" : "handmade",
       "id" : "cork",
       "light" : "cork",
       "tagline" : "Sticky notes, polaroids and red string",
       "title" : "Corkboard"
     },
     {
+      "categories" : [
+        "minimal",
+        "outdoors",
+        "afterDark"
+      ],
       "group" : "minimal",
       "id" : "polar",
       "light" : "polar",
@@ -170,14 +308,23 @@
       "title" : "Polar"
     },
     {
+      "categories" : [
+        "calm",
+        "stoneAndGlass"
+      ],
       "dark" : "slate",
-      "group" : "minimal",
+      "group" : "calm",
       "id" : "lumen",
       "light" : "lumen",
-      "tagline" : "Soft white cards on a bright, airy desk",
+      "tagline" : "Openings cut in a white plaster wall, each filled with the colours of dawn",
       "title" : "Lumen"
     },
     {
+      "categories" : [
+        "minimal",
+        "instruments",
+        "calm"
+      ],
       "dark" : "fieldDark",
       "group" : "minimal",
       "id" : "field",
@@ -186,119 +333,192 @@
       "title" : "Field"
     },
     {
-      "group" : "sleek",
+      "categories" : [
+        "stoneAndGlass",
+        "afterDark"
+      ],
+      "group" : "stoneAndGlass",
       "id" : "obsidian",
       "light" : "obsidian",
-      "tagline" : "Black glass with iridescent edges and hairline numerals",
+      "tagline" : "Slabs of struck volcanic glass, rippled and razor-edged, with a gold sheen",
       "title" : "Obsidian"
     },
     {
-      "group" : "futuristic",
+      "categories" : [
+        "afterDark",
+        "instruments"
+      ],
+      "group" : "afterDark",
       "id" : "midnight",
       "light" : "midnight",
-      "tagline" : "A deep-navy dashboard with glowing gradient charts",
+      "tagline" : "A celestial atlas in midnight enamel and gilt, joined star to star",
       "title" : "Midnight"
     },
     {
-      "group" : "sleek",
+      "categories" : [
+        "vivid",
+        "afterDark"
+      ],
+      "group" : "vivid",
       "id" : "pulse",
       "light" : "pulse",
-      "tagline" : "Activity rings and a heartbeat in red, green and cyan",
+      "tagline" : "Living cells under a fluorescence microscope, joined by coursing blood vessels",
       "title" : "Pulse"
     },
     {
-      "group" : "sleek",
+      "categories" : [
+        "stoneAndGlass",
+        "instruments",
+        "vivid"
+      ],
+      "group" : "stoneAndGlass",
       "id" : "prism",
       "light" : "prism",
-      "tagline" : "Dark frosted glass that splits the light into colour",
+      "tagline" : "Blocks of optical glass on a laser bench, splitting one white beam into colour",
       "title" : "Prism"
     },
     {
-      "group" : "futuristic",
+      "categories" : [
+        "instruments",
+        "afterDark"
+      ],
+      "group" : "instruments",
       "id" : "carbon",
       "light" : "carbon",
       "tagline" : "Carbon fibre, bold italic figures and shift lights",
       "title" : "Carbon"
     },
     {
-      "group" : "sleek",
+      "categories" : [
+        "afterDark",
+        "calm"
+      ],
+      "group" : "afterDark",
       "id" : "velvet",
       "light" : "velvet",
       "tagline" : "Plum velvet, champagne glow and fine italic type",
       "title" : "Velvet"
     },
     {
-      "group" : "crafted",
+      "categories" : [
+        "print",
+        "instruments"
+      ],
+      "group" : "print",
       "id" : "blueprint",
       "light" : "blueprint",
       "tagline" : "White linework, protractors and red pencil on drafting blue",
       "title" : "Blueprint"
     },
     {
-      "group" : "retro",
+      "categories" : [
+        "playful",
+        "throwback"
+      ],
+      "group" : "playful",
       "id" : "pocketLCD",
       "light" : "pocketLCD",
       "tagline" : "A handheld's four-shade green dot-matrix screen in grey plastic, pixel type",
       "title" : "Pocket LCD"
     },
     {
-      "group" : "retro",
+      "categories" : [
+        "throwback",
+        "afterDark"
+      ],
+      "group" : "throwback",
       "id" : "crt",
       "light" : "crt",
       "tagline" : "Amber phosphor and scanlines: panes joined by pipes over the system's log",
       "title" : "CRT Terminal"
     },
     {
+      "categories" : [
+        "handmade",
+        "calm"
+      ],
       "dark" : "softDark",
-      "group" : "minimal",
+      "group" : "handmade",
       "id" : "soft",
       "light" : "soft",
-      "tagline" : "Soft UI: panels pressed out of one pale surface, inset dials, one periwinkle accent",
+      "tagline" : "Felt patches on a hand-knitted blanket, with embroidered figures and yarn gauges",
       "title" : "Soft"
     },
     {
-      "group" : "crafted",
+      "categories" : [
+        "print",
+        "handmade"
+      ],
+      "group" : "print",
       "id" : "scholar",
       "light" : "scholar",
       "tagline" : "Dark academia: candlelit leather desk, parchment, ink and a wax seal",
       "title" : "Scholar"
     },
     {
-      "group" : "bold",
+      "categories" : [
+        "playful",
+        "vivid"
+      ],
+      "group" : "playful",
       "id" : "bricks",
       "light" : "bricks",
       "tagline" : "Glossy toy bricks with studs on top, primary colours and chunky rounded type",
       "title" : "Bricks"
     },
     {
-      "group" : "bold",
+      "categories" : [
+        "playful",
+        "print",
+        "vivid"
+      ],
+      "group" : "playful",
       "id" : "comic",
       "light" : "comic",
       "tagline" : "Comic-book panels: halftone dots, ink outlines, speech bubbles and sound effects",
       "title" : "Comic"
     },
     {
-      "group" : "retro",
+      "categories" : [
+        "throwback",
+        "playful"
+      ],
+      "group" : "throwback",
       "id" : "atomic",
       "light" : "atomic",
       "tagline" : "Mid-century modern: starburst clock, boomerang cards, mustard, teal and tangerine",
       "title" : "Atomic"
     },
     {
-      "group" : "bold",
+      "categories" : [
+        "minimal",
+        "print",
+        "vivid"
+      ],
+      "group" : "minimal",
       "id" : "swiss",
       "light" : "swiss",
       "tagline" : "International Typographic Style: strict grid, flush-left grotesque, one red",
       "title" : "Swiss"
     },
     {
-      "group" : "crafted",
+      "categories" : [
+        "stoneAndGlass",
+        "handmade",
+        "vivid"
+      ],
+      "group" : "stoneAndGlass",
       "id" : "stainedGlass",
       "light" : "stainedGlass",
       "tagline" : "Leaded jewel-tone panes lit from behind; the clock is a rose window",
       "title" : "Stained Glass"
     },
     {
+      "categories" : [
+        "minimal",
+        "print",
+        "calm"
+      ],
       "dark" : "einkDark",
       "group" : "minimal",
       "id" : "eink",
@@ -307,141 +527,310 @@
       "title" : "E-Ink"
     },
     {
+      "categories" : [
+        "stoneAndGlass"
+      ],
       "dark" : "brutalistDark",
-      "group" : "bold",
+      "group" : "stoneAndGlass",
       "id" : "brutalist",
       "light" : "brutalist",
       "tagline" : "Raw concrete, white slabs, hard shadows and enormous type",
       "title" : "Brutalist"
     },
     {
-      "group" : "nature",
+      "categories" : [
+        "outdoors",
+        "print",
+        "handmade"
+      ],
+      "group" : "outdoors",
       "id" : "botanical",
       "light" : "botanical",
       "tagline" : "Herbarium sheets: pressed leaves, tape and specimen labels",
       "title" : "Botanical"
     },
     {
+      "categories" : [
+        "print",
+        "vivid"
+      ],
       "dark" : "risoDark",
-      "group" : "crafted",
+      "group" : "print",
       "id" : "riso",
       "light" : "riso",
       "tagline" : "Fluoro pink and teal overprinting, a little off-register",
       "title" : "Risograph"
     },
     {
+      "categories" : [
+        "stoneAndGlass",
+        "minimal",
+        "calm"
+      ],
       "dark" : "marbleDark",
-      "group" : "crafted",
+      "group" : "stoneAndGlass",
       "id" : "marble",
       "light" : "marble",
       "tagline" : "Figures carved into white Carrara, with brass inlaid in the grooves",
       "title" : "Marble"
     },
     {
-      "group" : "nature",
+      "categories" : [
+        "print",
+        "outdoors",
+        "handmade"
+      ],
+      "group" : "print",
       "id" : "cyanotype",
       "light" : "cyanotype",
       "tagline" : "A sun print in Prussian blue: pressed ferns and grasses as the readings",
       "title" : "Cyanotype"
     },
     {
-      "group" : "nature",
+      "categories" : [
+        "stoneAndGlass",
+        "outdoors"
+      ],
+      "group" : "stoneAndGlass",
       "id" : "basalt",
       "light" : "basalt",
       "tagline" : "Hexagonal basalt columns with lava glowing in the joints and molten readings",
       "title" : "Basalt"
     },
     {
-      "group" : "nature",
+      "categories" : [
+        "outdoors",
+        "stoneAndGlass",
+        "calm"
+      ],
+      "group" : "outdoors",
       "id" : "moss",
       "light" : "moss",
       "tagline" : "Wet river stones grown over with moss, on granite where moss and lichen spread",
       "title" : "Moss"
     },
     {
+      "categories" : [
+        "handmade",
+        "calm"
+      ],
       "dark" : "kilnDark",
-      "group" : "crafted",
+      "group" : "handmade",
       "id" : "kiln",
       "light" : "kiln",
       "tagline" : "Celadon stoneware: dishes and trays in crackled jade glaze with bare clay rims",
       "title" : "Kiln"
     },
     {
-      "group" : "futuristic",
+      "categories" : [
+        "instruments"
+      ],
+      "group" : "instruments",
       "id" : "circuit",
       "light" : "circuit",
       "tagline" : "Black epoxy chips soldered to a live board, with OLED readouts and status LEDs",
       "title" : "Circuit"
     },
     {
-      "group" : "crafted",
+      "categories" : [
+        "handmade",
+        "print",
+        "afterDark"
+      ],
+      "group" : "handmade",
       "id" : "darkroom",
       "light" : "darkroom",
       "tagline" : "Fibre prints drying under the safelight, a timer and trays on the wet bench",
       "title" : "Darkroom"
     },
     {
-      "group" : "sleek",
+      "categories" : [
+        "instruments",
+        "handmade"
+      ],
+      "group" : "instruments",
       "id" : "atelier",
       "light" : "atelier",
       "tagline" : "Watch movement: guilloché dial, moon phase, sapphire subdials and blued screws",
       "title" : "Atelier"
     },
     {
-      "group" : "crafted",
+      "categories" : [
+        "handmade",
+        "playful"
+      ],
+      "group" : "handmade",
       "id" : "bento",
       "light" : "bento",
       "tagline" : "Lacquered bento on tatami: washi, celadon and vermilion trays with gold leaf",
       "title" : "Bento"
     },
     {
-      "group" : "retro",
+      "categories" : [
+        "instruments",
+        "throwback"
+      ],
+      "group" : "instruments",
       "id" : "patchbay",
       "light" : "patchbay",
       "tagline" : "Modular synth rack: knobs, faders, scope and amber displays patched on a bus",
       "title" : "Patchbay"
     },
     {
-      "group" : "nature",
+      "categories" : [
+        "outdoors",
+        "afterDark",
+        "calm"
+      ],
+      "group" : "outdoors",
       "id" : "stillwater",
       "light" : "stillwater",
       "tagline" : "Dark glass on a moonlit lake, glowing widgets mirrored in the ripples",
       "title" : "Stillwater"
     },
     {
-      "group" : "nature",
+      "categories" : [
+        "afterDark",
+        "outdoors",
+        "handmade"
+      ],
+      "group" : "afterDark",
       "id" : "lantern",
       "light" : "lantern",
       "tagline" : "Paper lanterns adrift on a dusk river, lit by candles shining on the water",
       "title" : "Lantern"
     },
     {
-      "group" : "sleek",
+      "categories" : [
+        "afterDark",
+        "outdoors"
+      ],
+      "group" : "afterDark",
       "id" : "monsoon",
       "light" : "monsoon",
       "tagline" : "Wet glossy panes over a rainy night city, lit by street lamps and rain drops",
       "title" : "Monsoon"
     },
     {
-      "group" : "sleek",
+      "categories" : [
+        "afterDark",
+        "outdoors"
+      ],
+      "group" : "afterDark",
       "id" : "eclipse",
       "light" : "eclipse",
       "tagline" : "Black moon discs before the sun: coronas, crescents and beads of totality",
       "title" : "Eclipse"
     },
     {
-      "group" : "nature",
+      "categories" : [
+        "outdoors",
+        "calm"
+      ],
+      "group" : "outdoors",
       "id" : "saltFlat",
       "light" : "saltFlat",
       "tagline" : "Still water pans walled in salt crystal at dawn, on crisp mirror reflections",
       "title" : "Salt Flat"
     },
     {
-      "group" : "sleek",
+      "categories" : [
+        "stoneAndGlass",
+        "calm"
+      ],
+      "group" : "stoneAndGlass",
       "id" : "moonstone",
       "light" : "moonstone",
       "tagline" : "Milky stones in silver on dark satin, a blue sheen sliding under the polish",
       "title" : "Moonstone"
+    },
+    {
+      "categories" : [
+        "minimal",
+        "calm"
+      ],
+      "dark" : "toneDark",
+      "group" : "minimal",
+      "id" : "tone",
+      "light" : "tone",
+      "tagline" : "One colour in flat steps of Catppuccin Latte, each tile filling as its reading grows",
+      "title" : "Tone"
+    },
+    {
+      "categories" : [
+        "minimal",
+        "outdoors",
+        "calm"
+      ],
+      "dark" : "duneNight",
+      "group" : "minimal",
+      "id" : "dune",
+      "light" : "dune",
+      "tagline" : "Catppuccin Latte sand under one horizon through every widget, measured by one sun",
+      "title" : "Dune"
+    },
+    {
+      "categories" : [
+        "minimal",
+        "print",
+        "calm"
+      ],
+      "dark" : "maisonNoir",
+      "group" : "minimal",
+      "id" : "maison",
+      "light" : "maison",
+      "tagline" : "Catppuccin Latte cards engraved in Bodoni, all hairlines and full strokes",
+      "title" : "Maison"
+    },
+    {
+      "categories" : [
+        "minimal",
+        "instruments"
+      ],
+      "dark" : "alloyBlack",
+      "group" : "minimal",
+      "id" : "alloy",
+      "light" : "alloy",
+      "tagline" : "Catppuccin Latte aluminium, where light through drilled holes is the reading",
+      "title" : "Alloy"
+    },
+    {
+      "categories" : [
+        "stoneAndGlass",
+        "afterDark",
+        "calm"
+      ],
+      "dark" : "haloDark",
+      "group" : "stoneAndGlass",
+      "id" : "halo",
+      "light" : "halo",
+      "tagline" : "Catppuccin Latte slabs lit from behind, where light round the edge is the reading",
+      "title" : "Halo"
+    },
+    {
+      "categories" : [
+        "instruments",
+        "afterDark"
+      ],
+      "dark" : "orbitDark",
+      "group" : "instruments",
+      "id" : "orbit",
+      "light" : "orbit",
+      "tagline" : "Catppuccin Latte panels and great arcs, where a trail of light is the reading",
+      "title" : "Orbit"
+    },
+    {
+      "categories" : [
+        "stoneAndGlass",
+        "vivid",
+        "calm"
+      ],
+      "dark" : "hazeDark",
+      "group" : "stoneAndGlass",
+      "id" : "haze",
+      "light" : "haze",
+      "tagline" : "Catppuccin Latte glass with soft lights drifting behind it, and sharp type in front",
+      "title" : "Haze"
     }
   ],
   "heroThemes" : [
@@ -494,8 +883,13 @@
           "name" : "Plum"
         }
       ],
+      "categories" : [
+        "print",
+        "minimal",
+        "calm"
+      ],
       "family" : "paper",
-      "group" : "crafted",
+      "group" : "print",
       "id" : "paper",
       "kinds" : [
         {
@@ -719,8 +1113,8 @@
         "sprites" : {
           "date" : {
             "h" : 21,
-            "w" : 209,
-            "x" : 104.5,
+            "w" : 230,
+            "x" : 115,
             "y" : 4
           },
           "edition" : {
@@ -731,7 +1125,7 @@
           },
           "issue" : {
             "h" : 21,
-            "w" : 114.5,
+            "w" : 114,
             "x" : 4,
             "y" : 4
           },
@@ -771,8 +1165,13 @@
           "name" : "Orange"
         }
       ],
+      "categories" : [
+        "afterDark",
+        "throwback",
+        "vivid"
+      ],
       "family" : "neon",
-      "group" : "futuristic",
+      "group" : "afterDark",
       "id" : "neon",
       "kinds" : [
         {
@@ -1021,8 +1420,12 @@
           "name" : "Plum"
         }
       ],
+      "categories" : [
+        "vivid",
+        "print"
+      ],
       "family" : "bauhaus",
-      "group" : "bold",
+      "group" : "vivid",
       "id" : "bauhaus",
       "kinds" : [
         {
@@ -1287,8 +1690,12 @@
           "name" : "Rose"
         }
       ],
+      "categories" : [
+        "outdoors",
+        "calm"
+      ],
       "family" : "grove",
-      "group" : "nature",
+      "group" : "outdoors",
       "id" : "grove",
       "kinds" : [
         {
@@ -1513,8 +1920,12 @@
       "accents" : [
 
       ],
+      "categories" : [
+        "throwback",
+        "stoneAndGlass"
+      ],
       "family" : "aero",
-      "group" : "sleek",
+      "group" : "throwback",
       "id" : "aero",
       "kinds" : [
         {
@@ -1736,8 +2147,12 @@
       "accents" : [
 
       ],
+      "categories" : [
+        "throwback",
+        "playful"
+      ],
       "family" : "classic",
-      "group" : "retro",
+      "group" : "throwback",
       "id" : "classic",
       "kinds" : [
         {
@@ -1994,8 +2409,12 @@
           "name" : "Signal red"
         }
       ],
+      "categories" : [
+        "vivid",
+        "afterDark"
+      ],
       "family" : "overdrive",
-      "group" : "futuristic",
+      "group" : "vivid",
       "id" : "overdrive",
       "kinds" : [
         {
@@ -2252,8 +2671,12 @@
           "name" : "Violet"
         }
       ],
+      "categories" : [
+        "instruments",
+        "throwback"
+      ],
       "family" : "hifi",
-      "group" : "retro",
+      "group" : "instruments",
       "id" : "hifi",
       "kinds" : [
         {
@@ -2500,8 +2923,12 @@
           "name" : "Rose"
         }
       ],
+      "categories" : [
+        "throwback",
+        "vivid"
+      ],
       "family" : "groove",
-      "group" : "retro",
+      "group" : "throwback",
       "id" : "groove",
       "kinds" : [
         {
@@ -2752,8 +3179,12 @@
           "name" : "Rose"
         }
       ],
+      "categories" : [
+        "handmade",
+        "playful"
+      ],
       "family" : "chalk",
-      "group" : "crafted",
+      "group" : "handmade",
       "id" : "chalk",
       "kinds" : [
         {
@@ -2999,7 +3430,7 @@
           },
           "heading" : {
             "h" : 33,
-            "w" : 272.5,
+            "w" : 302.5,
             "x" : 4,
             "y" : 29
           }
@@ -3041,8 +3472,12 @@
           "name" : "Rose"
         }
       ],
+      "categories" : [
+        "playful",
+        "throwback"
+      ],
       "family" : "quest",
-      "group" : "retro",
+      "group" : "playful",
       "id" : "quest",
       "kinds" : [
         {
@@ -3247,8 +3682,8 @@
         "sprites" : {
           "banner" : {
             "h" : 28,
-            "w" : 228.5,
-            "x" : 114.25,
+            "w" : 257.5,
+            "x" : 128.75,
             "y" : 24
           },
           "hand" : {
@@ -3295,8 +3730,13 @@
           "name" : "Rose"
         }
       ],
+      "categories" : [
+        "minimal",
+        "stoneAndGlass",
+        "calm"
+      ],
       "family" : "glass",
-      "group" : "sleek",
+      "group" : "minimal",
       "id" : "glass",
       "kinds" : [
         {
@@ -3523,8 +3963,11 @@
           "name" : "White"
         }
       ],
+      "categories" : [
+        "instruments"
+      ],
       "family" : "cockpit",
-      "group" : "retro",
+      "group" : "instruments",
       "id" : "cockpit",
       "kinds" : [
         {
@@ -3763,8 +4206,13 @@
           "name" : "White"
         }
       ],
+      "categories" : [
+        "instruments",
+        "throwback",
+        "afterDark"
+      ],
       "family" : "apollo",
-      "group" : "retro",
+      "group" : "instruments",
       "id" : "apollo",
       "kinds" : [
         {
@@ -4082,8 +4530,12 @@
           "name" : "Rose"
         }
       ],
+      "categories" : [
+        "instruments",
+        "outdoors"
+      ],
       "family" : "abyss",
-      "group" : "nature",
+      "group" : "instruments",
       "id" : "abyss",
       "kinds" : [
         {
@@ -4332,8 +4784,12 @@
           "name" : "Plum"
         }
       ],
+      "categories" : [
+        "print",
+        "outdoors"
+      ],
       "family" : "atlas",
-      "group" : "crafted",
+      "group" : "print",
       "id" : "atlas",
       "kinds" : [
         {
@@ -4582,8 +5038,13 @@
           "name" : "Plum"
         }
       ],
+      "categories" : [
+        "print",
+        "handmade",
+        "calm"
+      ],
       "family" : "kyoto",
-      "group" : "crafted",
+      "group" : "print",
       "id" : "kyoto",
       "kinds" : [
         {
@@ -4832,8 +5293,12 @@
           "name" : "Plum"
         }
       ],
+      "categories" : [
+        "handmade",
+        "playful"
+      ],
       "family" : "cork",
-      "group" : "crafted",
+      "group" : "handmade",
       "id" : "cork",
       "kinds" : [
         {
@@ -5080,6 +5545,11 @@
           "name" : "Rose"
         }
       ],
+      "categories" : [
+        "minimal",
+        "outdoors",
+        "afterDark"
+      ],
       "family" : "polar",
       "group" : "minimal",
       "id" : "polar",
@@ -5309,8 +5779,13 @@
           "name" : "Rose"
         }
       ],
+      "categories" : [
+        "print",
+        "minimal",
+        "calm"
+      ],
       "family" : "paper",
-      "group" : "minimal",
+      "group" : "print",
       "id" : "mono",
       "kinds" : [
         {
@@ -5508,7 +5983,7 @@
         "sprites" : {
           "date" : {
             "h" : 21,
-            "w" : 223,
+            "w" : 246,
             "x" : 4,
             "y" : 4
           }
@@ -5519,39 +5994,35 @@
       "title" : "Mono"
     },
     {
-      "accent" : "#8585FF",
+      "accent" : "#FFA878",
       "accents" : [
         {
-          "color" : "#8585FF",
+          "color" : "#FFA878",
           "name" : "Original"
         },
         {
-          "color" : "#FFB233",
-          "name" : "Amber"
-        },
-        {
-          "color" : "#FF7366",
-          "name" : "Coral"
-        },
-        {
-          "color" : "#66F2B8",
-          "name" : "Mint"
-        },
-        {
-          "color" : "#61BFFF",
-          "name" : "Sky"
-        },
-        {
-          "color" : "#B88FFF",
-          "name" : "Violet"
-        },
-        {
-          "color" : "#FF7ABD",
+          "color" : "#FF8FAD",
           "name" : "Rose"
+        },
+        {
+          "color" : "#C2ADFF",
+          "name" : "Lilac"
+        },
+        {
+          "color" : "#85DBF5",
+          "name" : "Glacier"
+        },
+        {
+          "color" : "#E0E57A",
+          "name" : "Citron"
         }
       ],
+      "categories" : [
+        "calm",
+        "stoneAndGlass"
+      ],
       "family" : "lumen",
-      "group" : "minimal",
+      "group" : "calm",
       "id" : "slate",
       "kinds" : [
         {
@@ -5657,126 +6128,143 @@
       ],
       "layout" : [
         {
-          "h" : 170,
-          "kind" : "clock",
-          "w" : 350,
-          "x" : 275,
-          "y" : 160
+          "h" : 213,
+          "kind" : "calendar",
+          "w" : 213,
+          "x" : 56,
+          "y" : 129
         },
         {
-          "h" : 170,
-          "kind" : "weather",
-          "w" : 350,
-          "x" : 635,
-          "y" : 160
+          "h" : 350,
+          "kind" : "clock",
+          "w" : 721,
+          "x" : 288,
+          "y" : 129
         },
         {
           "h" : 170,
           "kind" : "battery",
           "w" : 170,
-          "x" : 995,
-          "y" : 160
-        },
-        {
-          "h" : 170,
-          "kind" : "cpu",
-          "w" : 170,
-          "x" : 275,
-          "y" : 340
-        },
-        {
-          "h" : 170,
-          "kind" : "memory",
-          "w" : 170,
-          "x" : 455,
-          "y" : 340
-        },
-        {
-          "h" : 170,
-          "kind" : "nowPlaying",
-          "w" : 350,
-          "x" : 635,
-          "y" : 340
-        },
-        {
-          "h" : 170,
-          "kind" : "events",
-          "w" : 170,
-          "x" : 995,
-          "y" : 340
-        },
-        {
-          "h" : 170,
-          "kind" : "network",
-          "w" : 350,
-          "x" : 275,
-          "y" : 520
-        },
-        {
-          "h" : 170,
-          "kind" : "disk",
-          "w" : 170,
-          "x" : 635,
-          "y" : 520
+          "x" : 77,
+          "y" : 361
         },
         {
           "h" : 170,
           "kind" : "downloads",
           "w" : 170,
-          "x" : 815,
-          "y" : 520
+          "x" : 77,
+          "y" : 551
         },
         {
           "h" : 170,
-          "kind" : "processes",
+          "kind" : "nowPlaying",
+          "w" : 350,
+          "x" : 288,
+          "y" : 499
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350,
+          "x" : 658,
+          "y" : 499
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
           "w" : 170,
-          "x" : 995,
-          "y" : 520
+          "x" : 1028,
+          "y" : 164
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170,
+          "x" : 1028,
+          "y" : 354
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170,
+          "x" : 1214,
+          "y" : 129
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170,
+          "x" : 1214,
+          "y" : 319
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350,
+          "x" : 1028,
+          "y" : 544
         }
       ],
       "light" : false,
       "ornament" : {
         "colors" : {
-
+          "accent" : [
+            1,
+            0.66000000000000003,
+            0.46999999999999997,
+            1
+          ],
+          "accent2" : [
+            0.69999999999999996,
+            0.68000000000000005,
+            1,
+            1
+          ],
+          "accent3" : [
+            0.83999999999999997,
+            0.80000000000000004,
+            0.88,
+            1
+          ]
         },
         "sprites" : {
 
         }
       },
-      "tagline" : "Soft dark cards on a deep, glowing desk",
+      "tagline" : "A wall of split slate after dark, its openings filled with the last colours of dusk",
       "tintsWallpaper" : false,
       "title" : "Slate"
     },
     {
-      "accent" : "#5C5CF5",
+      "accent" : "#5C4FD1",
       "accents" : [
         {
-          "color" : "#5C5CF5",
+          "color" : "#5C4FD1",
           "name" : "Original"
         },
         {
-          "color" : "#CC2626",
-          "name" : "Crimson"
+          "color" : "#D64C42",
+          "name" : "Coral"
         },
         {
-          "color" : "#1F59D9",
-          "name" : "Cobalt"
+          "color" : "#057A8C",
+          "name" : "Sea"
         },
         {
-          "color" : "#197A4C",
-          "name" : "Forest"
+          "color" : "#9E3DA8",
+          "name" : "Orchid"
         },
         {
-          "color" : "#F27314",
-          "name" : "Tangerine"
-        },
-        {
-          "color" : "#8038A6",
-          "name" : "Plum"
+          "color" : "#61731F",
+          "name" : "Olive"
         }
       ],
+      "categories" : [
+        "calm",
+        "stoneAndGlass"
+      ],
       "family" : "lumen",
-      "group" : "minimal",
+      "group" : "calm",
       "id" : "lumen",
       "kinds" : [
         {
@@ -5882,93 +6370,110 @@
       ],
       "layout" : [
         {
-          "h" : 170,
-          "kind" : "clock",
-          "w" : 350,
-          "x" : 275,
-          "y" : 160
+          "h" : 213,
+          "kind" : "calendar",
+          "w" : 213,
+          "x" : 56,
+          "y" : 129
         },
         {
-          "h" : 170,
-          "kind" : "weather",
-          "w" : 350,
-          "x" : 635,
-          "y" : 160
+          "h" : 350,
+          "kind" : "clock",
+          "w" : 721,
+          "x" : 288,
+          "y" : 129
         },
         {
           "h" : 170,
           "kind" : "battery",
           "w" : 170,
-          "x" : 995,
-          "y" : 160
-        },
-        {
-          "h" : 170,
-          "kind" : "cpu",
-          "w" : 170,
-          "x" : 275,
-          "y" : 340
-        },
-        {
-          "h" : 170,
-          "kind" : "memory",
-          "w" : 170,
-          "x" : 455,
-          "y" : 340
-        },
-        {
-          "h" : 170,
-          "kind" : "nowPlaying",
-          "w" : 350,
-          "x" : 635,
-          "y" : 340
-        },
-        {
-          "h" : 170,
-          "kind" : "events",
-          "w" : 170,
-          "x" : 995,
-          "y" : 340
-        },
-        {
-          "h" : 170,
-          "kind" : "network",
-          "w" : 350,
-          "x" : 275,
-          "y" : 520
-        },
-        {
-          "h" : 170,
-          "kind" : "disk",
-          "w" : 170,
-          "x" : 635,
-          "y" : 520
+          "x" : 77,
+          "y" : 361
         },
         {
           "h" : 170,
           "kind" : "downloads",
           "w" : 170,
-          "x" : 815,
-          "y" : 520
+          "x" : 77,
+          "y" : 551
         },
         {
           "h" : 170,
-          "kind" : "processes",
+          "kind" : "nowPlaying",
+          "w" : 350,
+          "x" : 288,
+          "y" : 499
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350,
+          "x" : 658,
+          "y" : 499
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
           "w" : 170,
-          "x" : 995,
-          "y" : 520
+          "x" : 1028,
+          "y" : 164
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170,
+          "x" : 1028,
+          "y" : 354
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170,
+          "x" : 1214,
+          "y" : 129
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170,
+          "x" : 1214,
+          "y" : 319
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350,
+          "x" : 1028,
+          "y" : 544
         }
       ],
       "light" : true,
       "ornament" : {
         "colors" : {
-
+          "accent" : [
+            1,
+            0.66000000000000003,
+            0.46999999999999997,
+            1
+          ],
+          "accent2" : [
+            0.69999999999999996,
+            0.68000000000000005,
+            1,
+            1
+          ],
+          "accent3" : [
+            0.83999999999999997,
+            0.80000000000000004,
+            0.88,
+            1
+          ]
         },
         "sprites" : {
 
         }
       },
-      "tagline" : "Soft white cards on a bright, airy desk",
+      "tagline" : "Openings cut in a white plaster wall, each filled with the colours of dawn",
       "tintsWallpaper" : false,
       "title" : "Lumen"
     },
@@ -5999,6 +6504,11 @@
           "color" : "#8038A6",
           "name" : "Plum"
         }
+      ],
+      "categories" : [
+        "minimal",
+        "instruments",
+        "calm"
       ],
       "family" : "field",
       "group" : "minimal",
@@ -6243,6 +6753,11 @@
           "name" : "Rose"
         }
       ],
+      "categories" : [
+        "minimal",
+        "instruments",
+        "calm"
+      ],
       "family" : "field",
       "group" : "minimal",
       "id" : "fieldDark",
@@ -6455,40 +6970,541 @@
       "title" : "Field Dark"
     },
     {
-      "accent" : "#52F2DB",
+      "accent" : "#F7C266",
       "accents" : [
         {
-          "color" : "#52F2DB",
+          "color" : "#F7C266",
           "name" : "Original"
         },
         {
-          "color" : "#FFB233",
-          "name" : "Amber"
+          "color" : "#D1DEEB",
+          "name" : "Silver sheen"
         },
         {
-          "color" : "#FF7366",
-          "name" : "Coral"
+          "color" : "#F07852",
+          "name" : "Mahogany"
         },
         {
-          "color" : "#66F2B8",
-          "name" : "Mint"
+          "color" : "#BD94FF",
+          "name" : "Violet sheen"
         },
         {
-          "color" : "#61BFFF",
-          "name" : "Sky"
-        },
-        {
-          "color" : "#B88FFF",
-          "name" : "Violet"
-        },
-        {
-          "color" : "#FF7ABD",
-          "name" : "Rose"
+          "color" : "#8CE59E",
+          "name" : "Green sheen"
         }
       ],
+      "categories" : [
+        "stoneAndGlass",
+        "afterDark"
+      ],
       "family" : "obsidian",
-      "group" : "sleek",
+      "group" : "stoneAndGlass",
       "id" : "obsidian",
+      "kinds" : [
+        {
+          "h" : 170,
+          "kind" : "clock",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "downloads",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "processes",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "photo",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "focus",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "reminders",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "countdown",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "sky",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "activity",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "quote",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "devices",
+          "w" : 170
+        }
+      ],
+      "layout" : [
+        {
+          "h" : 255,
+          "kind" : "clock",
+          "w" : 525,
+          "x" : 457,
+          "y" : 76
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170,
+          "x" : 56,
+          "y" : 156
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170,
+          "x" : 252,
+          "y" : 106
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170,
+          "x" : 1018,
+          "y" : 106
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170,
+          "x" : 1214,
+          "y" : 156
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350,
+          "x" : 70,
+          "y" : 360
+        },
+        {
+          "h" : 213,
+          "kind" : "calendar",
+          "w" : 213,
+          "x" : 481,
+          "y" : 371
+        },
+        {
+          "h" : 213,
+          "kind" : "events",
+          "w" : 213,
+          "x" : 747,
+          "y" : 371
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350,
+          "x" : 1020,
+          "y" : 360
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350,
+          "x" : 96,
+          "y" : 568
+        },
+        {
+          "h" : 170,
+          "kind" : "quote",
+          "w" : 350,
+          "x" : 994,
+          "y" : 568
+        },
+        {
+          "h" : 170,
+          "kind" : "downloads",
+          "w" : 170,
+          "x" : 502,
+          "y" : 603
+        },
+        {
+          "h" : 170,
+          "kind" : "processes",
+          "w" : 170,
+          "x" : 768,
+          "y" : 603
+        }
+      ],
+      "light" : false,
+      "ornament" : {
+        "colors" : {
+          "accent" : [
+            0.96999999999999997,
+            0.76000000000000001,
+            0.40000000000000002,
+            1
+          ],
+          "accent2" : [
+            0.59999999999999998,
+            0.64000000000000001,
+            0.80000000000000004,
+            1
+          ],
+          "accent3" : [
+            0.76000000000000001,
+            0.755,
+            0.81000000000000005,
+            1
+          ]
+        },
+        "sprites" : {
+
+        }
+      },
+      "tagline" : "Slabs of struck volcanic glass, rippled and razor-edged, with a gold sheen",
+      "tintsWallpaper" : true,
+      "title" : "Obsidian"
+    },
+    {
+      "accent" : "#F5CF80",
+      "accents" : [
+        {
+          "color" : "#F5CF80",
+          "name" : "Original"
+        },
+        {
+          "color" : "#D6E3F5",
+          "name" : "Silver"
+        },
+        {
+          "color" : "#FF9975",
+          "name" : "Mars"
+        },
+        {
+          "color" : "#80C7FF",
+          "name" : "Neptune"
+        },
+        {
+          "color" : "#8AEDC2",
+          "name" : "Aurora"
+        }
+      ],
+      "categories" : [
+        "afterDark",
+        "instruments"
+      ],
+      "family" : "midnight",
+      "group" : "afterDark",
+      "id" : "midnight",
+      "kinds" : [
+        {
+          "h" : 170,
+          "kind" : "clock",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "downloads",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "processes",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "photo",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "focus",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "reminders",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "countdown",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "sky",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "activity",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "quote",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "devices",
+          "w" : 170
+        }
+      ],
+      "layout" : [
+        {
+          "h" : 250,
+          "kind" : "clock",
+          "w" : 514,
+          "x" : 463,
+          "y" : 292
+        },
+        {
+          "h" : 166,
+          "kind" : "calendar",
+          "w" : 166,
+          "x" : 636,
+          "y" : 106
+        },
+        {
+          "h" : 166,
+          "kind" : "weather",
+          "w" : 343,
+          "x" : 70,
+          "y" : 55
+        },
+        {
+          "h" : 166,
+          "kind" : "cpu",
+          "w" : 166,
+          "x" : 96,
+          "y" : 246
+        },
+        {
+          "h" : 166,
+          "kind" : "memory",
+          "w" : 166,
+          "x" : 135,
+          "y" : 437
+        },
+        {
+          "h" : 166,
+          "kind" : "nowPlaying",
+          "w" : 343,
+          "x" : 70,
+          "y" : 628
+        },
+        {
+          "h" : 166,
+          "kind" : "network",
+          "w" : 343,
+          "x" : 1027,
+          "y" : 55
+        },
+        {
+          "h" : 166,
+          "kind" : "disk",
+          "w" : 166,
+          "x" : 1139,
+          "y" : 246
+        },
+        {
+          "h" : 166,
+          "kind" : "battery",
+          "w" : 166,
+          "x" : 1178,
+          "y" : 437
+        },
+        {
+          "h" : 166,
+          "kind" : "sky",
+          "w" : 166,
+          "x" : 1008,
+          "y" : 628
+        },
+        {
+          "h" : 166,
+          "kind" : "processes",
+          "w" : 166,
+          "x" : 1204,
+          "y" : 628
+        },
+        {
+          "h" : 166,
+          "kind" : "events",
+          "w" : 166,
+          "x" : 636,
+          "y" : 561
+        }
+      ],
+      "light" : false,
+      "ornament" : {
+        "colors" : {
+          "accent" : [
+            0.95999999999999996,
+            0.81000000000000005,
+            0.5,
+            1
+          ],
+          "accent2" : [
+            0.66000000000000003,
+            0.82999999999999996,
+            1,
+            1
+          ],
+          "accent3" : [
+            0.73999999999999999,
+            0.79000000000000004,
+            0.92000000000000004,
+            1
+          ]
+        },
+        "sprites" : {
+
+        }
+      },
+      "tagline" : "A celestial atlas in midnight enamel and gilt, joined star to star",
+      "tintsWallpaper" : true,
+      "title" : "Midnight"
+    },
+    {
+      "accent" : "#FF4C66",
+      "accents" : [
+        {
+          "color" : "#FF4C66",
+          "name" : "Original"
+        },
+        {
+          "color" : "#FF703D",
+          "name" : "Texas Red"
+        },
+        {
+          "color" : "#FFB23D",
+          "name" : "Orange"
+        },
+        {
+          "color" : "#FF5CD6",
+          "name" : "Magenta"
+        },
+        {
+          "color" : "#B280FF",
+          "name" : "Violet"
+        }
+      ],
+      "categories" : [
+        "vivid",
+        "afterDark"
+      ],
+      "family" : "pulse",
+      "group" : "vivid",
+      "id" : "pulse",
       "kinds" : [
         {
           "h" : 170,
@@ -6596,677 +7612,155 @@
           "h" : 213,
           "kind" : "clock",
           "w" : 438,
-          "x" : 165,
-          "y" : 90
+          "x" : 126,
+          "y" : 94
         },
         {
           "h" : 170,
           "kind" : "weather",
           "w" : 350,
-          "x" : 625,
+          "x" : 601,
+          "y" : 128
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170,
+          "x" : 991,
+          "y" : 94
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170,
+          "x" : 1200,
           "y" : 140
         },
         {
           "h" : 170,
-          "kind" : "battery",
-          "w" : 170,
-          "x" : 995,
-          "y" : 170
-        },
-        {
-          "h" : 170,
-          "kind" : "cpu",
-          "w" : 170,
-          "x" : 165,
-          "y" : 330
+          "kind" : "nowPlaying",
+          "w" : 350,
+          "x" : 1034,
+          "y" : 346
         },
         {
           "h" : 170,
           "kind" : "memory",
           "w" : 170,
-          "x" : 355,
-          "y" : 360
-        },
-        {
-          "h" : 170,
-          "kind" : "disk",
-          "w" : 170,
-          "x" : 545,
-          "y" : 390
+          "x" : 828,
+          "y" : 368
         },
         {
           "h" : 170,
           "kind" : "network",
           "w" : 350,
-          "x" : 735,
-          "y" : 360
+          "x" : 442,
+          "y" : 340
         },
         {
           "h" : 170,
-          "kind" : "calendar",
+          "kind" : "disk",
           "w" : 170,
-          "x" : 1105,
-          "y" : 380
+          "x" : 234,
+          "y" : 364
         },
         {
           "h" : 170,
-          "kind" : "nowPlaying",
-          "w" : 350,
-          "x" : 165,
+          "kind" : "downloads",
+          "w" : 170,
+          "x" : 56,
+          "y" : 556
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 170,
+          "x" : 266,
+          "y" : 586
+        },
+        {
+          "h" : 170,
+          "kind" : "focus",
+          "w" : 170,
+          "x" : 476,
           "y" : 550
         },
         {
           "h" : 170,
-          "kind" : "events",
-          "w" : 170,
-          "x" : 535,
-          "y" : 590
-        }
-      ],
-      "light" : false,
-      "ornament" : {
-        "colors" : {
-          "accent" : [
-            0.32000000000000001,
-            0.94999999999999996,
-            0.85999999999999999,
-            1
-          ],
-          "accent2" : [
-            0.64000000000000001,
-            0.46999999999999997,
-            1,
-            1
-          ],
-          "accent3" : [
-            1,
-            0.46999999999999997,
-            0.69999999999999996,
-            1
-          ],
-          "gradient" : [
-            [
-              0.32000000000000001,
-              0.94999999999999996,
-              0.85999999999999999,
-              1
-            ],
-            [
-              0.64000000000000001,
-              0.46999999999999997,
-              1,
-              1
-            ],
-            [
-              1,
-              0.46999999999999997,
-              0.69999999999999996,
-              1
-            ]
-          ]
-        },
-        "sprites" : {
-
-        }
-      },
-      "tagline" : "Black glass with iridescent edges and hairline numerals",
-      "tintsWallpaper" : false,
-      "title" : "Obsidian"
-    },
-    {
-      "accent" : "#5C8FFF",
-      "accents" : [
-        {
-          "color" : "#5C8FFF",
-          "name" : "Original"
-        },
-        {
-          "color" : "#FFB233",
-          "name" : "Amber"
-        },
-        {
-          "color" : "#FF7366",
-          "name" : "Coral"
-        },
-        {
-          "color" : "#66F2B8",
-          "name" : "Mint"
-        },
-        {
-          "color" : "#61BFFF",
-          "name" : "Sky"
-        },
-        {
-          "color" : "#B88FFF",
-          "name" : "Violet"
-        },
-        {
-          "color" : "#FF7ABD",
-          "name" : "Rose"
-        }
-      ],
-      "family" : "midnight",
-      "group" : "futuristic",
-      "id" : "midnight",
-      "kinds" : [
-        {
-          "h" : 170,
-          "kind" : "clock",
-          "w" : 350
-        },
-        {
-          "h" : 170,
-          "kind" : "calendar",
-          "w" : 170
-        },
-        {
-          "h" : 170,
-          "kind" : "cpu",
-          "w" : 170
-        },
-        {
-          "h" : 170,
-          "kind" : "memory",
-          "w" : 170
-        },
-        {
-          "h" : 170,
-          "kind" : "disk",
-          "w" : 170
-        },
-        {
-          "h" : 170,
           "kind" : "battery",
-          "w" : 170
-        },
-        {
-          "h" : 170,
-          "kind" : "network",
-          "w" : 350
-        },
-        {
-          "h" : 170,
-          "kind" : "downloads",
-          "w" : 170
-        },
-        {
-          "h" : 170,
-          "kind" : "processes",
-          "w" : 170
-        },
-        {
-          "h" : 170,
-          "kind" : "weather",
-          "w" : 350
-        },
-        {
-          "h" : 170,
-          "kind" : "events",
-          "w" : 170
-        },
-        {
-          "h" : 170,
-          "kind" : "nowPlaying",
-          "w" : 350
-        },
-        {
-          "h" : 170,
-          "kind" : "photo",
-          "w" : 170
-        },
-        {
-          "h" : 170,
-          "kind" : "focus",
-          "w" : 170
-        },
-        {
-          "h" : 170,
-          "kind" : "reminders",
-          "w" : 170
-        },
-        {
-          "h" : 170,
-          "kind" : "countdown",
-          "w" : 170
+          "w" : 170,
+          "x" : 686,
+          "y" : 584
         },
         {
           "h" : 170,
           "kind" : "sky",
-          "w" : 170
-        },
-        {
-          "h" : 170,
-          "kind" : "activity",
-          "w" : 170
-        },
-        {
-          "h" : 170,
-          "kind" : "quote",
-          "w" : 350
-        },
-        {
-          "h" : 170,
-          "kind" : "devices",
-          "w" : 170
-        }
-      ],
-      "layout" : [
-        {
-          "h" : 170,
-          "kind" : "cpu",
           "w" : 170,
-          "x" : 80,
-          "y" : 105
-        },
-        {
-          "h" : 170,
-          "kind" : "memory",
-          "w" : 170,
-          "x" : 80,
-          "y" : 315
-        },
-        {
-          "h" : 170,
-          "kind" : "disk",
-          "w" : 170,
-          "x" : 80,
-          "y" : 525
-        },
-        {
-          "h" : 170,
-          "kind" : "network",
-          "w" : 350,
-          "x" : 330,
-          "y" : 155
-        },
-        {
-          "h" : 170,
-          "kind" : "processes",
-          "w" : 170,
-          "x" : 330,
-          "y" : 365
-        },
-        {
-          "h" : 170,
-          "kind" : "battery",
-          "w" : 170,
-          "x" : 330,
-          "y" : 575
-        },
-        {
-          "h" : 170,
-          "kind" : "clock",
-          "w" : 350,
-          "x" : 760,
-          "y" : 105
-        },
-        {
-          "h" : 170,
-          "kind" : "weather",
-          "w" : 350,
-          "x" : 760,
-          "y" : 315
-        },
-        {
-          "h" : 170,
-          "kind" : "nowPlaying",
-          "w" : 350,
-          "x" : 760,
-          "y" : 525
-        },
-        {
-          "h" : 170,
-          "kind" : "calendar",
-          "w" : 170,
-          "x" : 1190,
-          "y" : 155
-        },
-        {
-          "h" : 170,
-          "kind" : "events",
-          "w" : 170,
-          "x" : 1190,
-          "y" : 365
-        },
-        {
-          "h" : 170,
-          "kind" : "downloads",
-          "w" : 170,
-          "x" : 1190,
-          "y" : 575
+          "x" : 898,
+          "y" : 562
         }
       ],
       "light" : false,
       "ornament" : {
         "colors" : {
           "accent" : [
-            0.35999999999999999,
-            0.56000000000000005,
             1,
-            1
-          ],
-          "accent2" : [
-            0.69999999999999996,
-            0.44,
-            1,
-            1
-          ],
-          "accent3" : [
             0.29999999999999999,
-            0.90000000000000002,
-            0.84999999999999998,
-            1
-          ],
-          "gradient" : [
-            [
-              0.35999999999999999,
-              0.56000000000000005,
-              1,
-              1
-            ],
-            [
-              0.69999999999999996,
-              0.44,
-              1,
-              1
-            ]
-          ]
-        },
-        "sprites" : {
-
-        }
-      },
-      "tagline" : "A deep-navy dashboard with glowing gradient charts",
-      "tintsWallpaper" : false,
-      "title" : "Midnight"
-    },
-    {
-      "accent" : "#FF335C",
-      "accents" : [
-        {
-          "color" : "#FF335C",
-          "name" : "Original"
-        },
-        {
-          "color" : "#FFB233",
-          "name" : "Amber"
-        },
-        {
-          "color" : "#FF7366",
-          "name" : "Coral"
-        },
-        {
-          "color" : "#66F2B8",
-          "name" : "Mint"
-        },
-        {
-          "color" : "#61BFFF",
-          "name" : "Sky"
-        },
-        {
-          "color" : "#B88FFF",
-          "name" : "Violet"
-        },
-        {
-          "color" : "#FF7ABD",
-          "name" : "Rose"
-        }
-      ],
-      "family" : "pulse",
-      "group" : "sleek",
-      "id" : "pulse",
-      "kinds" : [
-        {
-          "h" : 170,
-          "kind" : "clock",
-          "w" : 350
-        },
-        {
-          "h" : 170,
-          "kind" : "calendar",
-          "w" : 170
-        },
-        {
-          "h" : 170,
-          "kind" : "cpu",
-          "w" : 170
-        },
-        {
-          "h" : 170,
-          "kind" : "memory",
-          "w" : 170
-        },
-        {
-          "h" : 170,
-          "kind" : "disk",
-          "w" : 170
-        },
-        {
-          "h" : 170,
-          "kind" : "battery",
-          "w" : 170
-        },
-        {
-          "h" : 170,
-          "kind" : "network",
-          "w" : 350
-        },
-        {
-          "h" : 170,
-          "kind" : "downloads",
-          "w" : 170
-        },
-        {
-          "h" : 170,
-          "kind" : "processes",
-          "w" : 170
-        },
-        {
-          "h" : 170,
-          "kind" : "weather",
-          "w" : 350
-        },
-        {
-          "h" : 170,
-          "kind" : "events",
-          "w" : 170
-        },
-        {
-          "h" : 170,
-          "kind" : "nowPlaying",
-          "w" : 350
-        },
-        {
-          "h" : 170,
-          "kind" : "photo",
-          "w" : 170
-        },
-        {
-          "h" : 170,
-          "kind" : "focus",
-          "w" : 170
-        },
-        {
-          "h" : 170,
-          "kind" : "reminders",
-          "w" : 170
-        },
-        {
-          "h" : 170,
-          "kind" : "countdown",
-          "w" : 170
-        },
-        {
-          "h" : 170,
-          "kind" : "sky",
-          "w" : 170
-        },
-        {
-          "h" : 170,
-          "kind" : "activity",
-          "w" : 170
-        },
-        {
-          "h" : 170,
-          "kind" : "quote",
-          "w" : 350
-        },
-        {
-          "h" : 170,
-          "kind" : "devices",
-          "w" : 170
-        }
-      ],
-      "layout" : [
-        {
-          "h" : 170,
-          "kind" : "clock",
-          "w" : 350,
-          "x" : 545,
-          "y" : 85
-        },
-        {
-          "h" : 170,
-          "kind" : "cpu",
-          "w" : 170,
-          "x" : 125,
-          "y" : 372
-        },
-        {
-          "h" : 170,
-          "kind" : "memory",
-          "w" : 170,
-          "x" : 327,
-          "y" : 314
-        },
-        {
-          "h" : 170,
-          "kind" : "disk",
-          "w" : 170,
-          "x" : 534,
-          "y" : 284
-        },
-        {
-          "h" : 170,
-          "kind" : "downloads",
-          "w" : 170,
-          "x" : 736,
-          "y" : 284
-        },
-        {
-          "h" : 170,
-          "kind" : "battery",
-          "w" : 170,
-          "x" : 943,
-          "y" : 314
-        },
-        {
-          "h" : 170,
-          "kind" : "focus",
-          "w" : 170,
-          "x" : 1145,
-          "y" : 372
-        },
-        {
-          "h" : 170,
-          "kind" : "weather",
-          "w" : 350,
-          "x" : 150,
-          "y" : 595
-        },
-        {
-          "h" : 170,
-          "kind" : "nowPlaying",
-          "w" : 350,
-          "x" : 545,
-          "y" : 595
-        },
-        {
-          "h" : 170,
-          "kind" : "network",
-          "w" : 350,
-          "x" : 940,
-          "y" : 595
-        }
-      ],
-      "light" : false,
-      "ornament" : {
-        "colors" : {
-          "accent" : [
-            1,
-            0.20000000000000001,
-            0.35999999999999999,
+            0.40000000000000002,
             1
           ],
           "accent2" : [
-            0.62,
-            1,
-            0.17999999999999999,
-            1
-          ],
-          "accent3" : [
-            0.17999999999999999,
+            0.35999999999999999,
             0.85999999999999999,
             1,
             1
           ],
-          "gradient" : [
-            [
-              1,
-              0.20000000000000001,
-              0.35999999999999999,
-              1
-            ],
-            [
-              1,
-              0.20000000000000001,
-              0.35999999999999999,
-              1
-            ]
+          "accent3" : [
+            0.77000000000000002,
+            0.78000000000000003,
+            0.85999999999999999,
+            1
           ]
         },
         "sprites" : {
 
         }
       },
-      "tagline" : "Activity rings and a heartbeat in red, green and cyan",
+      "tagline" : "Living cells under a fluorescence microscope, joined by coursing blood vessels",
       "tintsWallpaper" : true,
       "title" : "Pulse"
     },
     {
-      "accent" : "#BD99FF",
+      "accent" : "#B2EBFF",
       "accents" : [
         {
-          "color" : "#BD99FF",
+          "color" : "#B2EBFF",
           "name" : "Original"
         },
         {
-          "color" : "#FFB233",
-          "name" : "Amber"
+          "color" : "#FF6B5C",
+          "name" : "Helium-neon"
         },
         {
-          "color" : "#FF7366",
-          "name" : "Coral"
+          "color" : "#FFC752",
+          "name" : "Sodium"
         },
         {
-          "color" : "#66F2B8",
-          "name" : "Mint"
+          "color" : "#73FF8C",
+          "name" : "Doubled YAG"
         },
         {
-          "color" : "#61BFFF",
-          "name" : "Sky"
-        },
-        {
-          "color" : "#B88FFF",
-          "name" : "Violet"
-        },
-        {
-          "color" : "#FF7ABD",
-          "name" : "Rose"
+          "color" : "#75A8FF",
+          "name" : "Argon"
         }
       ],
+      "categories" : [
+        "stoneAndGlass",
+        "instruments",
+        "vivid"
+      ],
       "family" : "prism",
-      "group" : "sleek",
+      "group" : "stoneAndGlass",
       "id" : "prism",
       "kinds" : [
         {
@@ -7372,137 +7866,125 @@
       ],
       "layout" : [
         {
-          "h" : 170,
+          "h" : 213,
           "kind" : "clock",
-          "w" : 350,
-          "x" : 70,
-          "y" : 100
-        },
-        {
-          "h" : 170,
-          "kind" : "cpu",
-          "w" : 170,
-          "x" : 440,
-          "y" : 150
-        },
-        {
-          "h" : 170,
-          "kind" : "memory",
-          "w" : 170,
-          "x" : 630,
-          "y" : 190
-        },
-        {
-          "h" : 170,
-          "kind" : "nowPlaying",
-          "w" : 350,
-          "x" : 820,
-          "y" : 230
+          "w" : 438,
+          "x" : 56,
+          "y" : 321
         },
         {
           "h" : 170,
           "kind" : "weather",
           "w" : 350,
-          "x" : 70,
-          "y" : 330
+          "x" : 126,
+          "y" : 111
         },
         {
           "h" : 170,
-          "kind" : "disk",
-          "w" : 170,
-          "x" : 450,
-          "y" : 370
+          "kind" : "nowPlaying",
+          "w" : 350,
+          "x" : 126,
+          "y" : 573
         },
         {
           "h" : 170,
-          "kind" : "battery",
+          "kind" : "cpu",
           "w" : 170,
-          "x" : 640,
-          "y" : 410
+          "x" : 542,
+          "y" : 71
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170,
+          "x" : 622,
+          "y" : 253
         },
         {
           "h" : 170,
           "kind" : "events",
           "w" : 170,
-          "x" : 830,
-          "y" : 440
+          "x" : 622,
+          "y" : 441
         },
         {
           "h" : 170,
-          "kind" : "quote",
-          "w" : 350,
-          "x" : 1020,
-          "y" : 480
+          "kind" : "memory",
+          "w" : 170,
+          "x" : 542,
+          "y" : 623
         },
         {
           "h" : 170,
           "kind" : "network",
           "w" : 350,
-          "x" : 70,
-          "y" : 540
+          "x" : 762,
+          "y" : 57
         },
         {
           "h" : 170,
-          "kind" : "photo",
+          "kind" : "quote",
+          "w" : 350,
+          "x" : 846,
+          "y" : 341
+        },
+        {
+          "h" : 170,
+          "kind" : "processes",
           "w" : 170,
-          "x" : 440,
-          "y" : 580
+          "x" : 852,
+          "y" : 623
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170,
+          "x" : 1160,
+          "y" : 141
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170,
+          "x" : 1214,
+          "y" : 341
+        },
+        {
+          "h" : 170,
+          "kind" : "downloads",
+          "w" : 170,
+          "x" : 1160,
+          "y" : 541
         }
       ],
       "light" : false,
       "ornament" : {
         "colors" : {
           "accent" : [
-            0.73999999999999999,
-            0.59999999999999998,
+            0.69999999999999996,
+            0.92000000000000004,
             1,
             1
           ],
           "accent2" : [
             1,
-            0.62,
-            0.45000000000000001,
+            0.36799999999999999,
+            0.20999999999999999,
             1
           ],
           "accent3" : [
-            0.40000000000000002,
-            0.80000000000000004,
-            1,
+            0.71999999999999997,
+            0.76000000000000001,
+            0.84999999999999998,
             1
-          ],
-          "gradient" : [
-            [
-              0.34999999999999998,
-              0.75,
-              1,
-              1
-            ],
-            [
-              0.69999999999999996,
-              0.5,
-              1,
-              1
-            ],
-            [
-              1,
-              0.45000000000000001,
-              0.59999999999999998,
-              1
-            ],
-            [
-              1,
-              0.75,
-              0.34999999999999998,
-              1
-            ]
           ]
         },
         "sprites" : {
 
         }
       },
-      "tagline" : "Dark frosted glass that splits the light into colour",
-      "tintsWallpaper" : false,
+      "tagline" : "Blocks of optical glass on a laser bench, splitting one white beam into colour",
+      "tintsWallpaper" : true,
       "title" : "Prism"
     },
     {
@@ -7537,8 +8019,12 @@
           "name" : "Rose"
         }
       ],
+      "categories" : [
+        "instruments",
+        "afterDark"
+      ],
       "family" : "carbon",
-      "group" : "futuristic",
+      "group" : "instruments",
       "id" : "carbon",
       "kinds" : [
         {
@@ -7790,8 +8276,12 @@
           "name" : "Rose"
         }
       ],
+      "categories" : [
+        "afterDark",
+        "calm"
+      ],
       "family" : "velvet",
-      "group" : "sleek",
+      "group" : "afterDark",
       "id" : "velvet",
       "kinds" : [
         {
@@ -8043,8 +8533,12 @@
           "name" : "Rose"
         }
       ],
+      "categories" : [
+        "print",
+        "instruments"
+      ],
       "family" : "blueprint",
-      "group" : "crafted",
+      "group" : "print",
       "id" : "blueprint",
       "kinds" : [
         {
@@ -8275,8 +8769,12 @@
           "name" : "Yellow"
         }
       ],
+      "categories" : [
+        "playful",
+        "throwback"
+      ],
       "family" : "pocketLCD",
-      "group" : "retro",
+      "group" : "playful",
       "id" : "pocketLCD",
       "kinds" : [
         {
@@ -8508,8 +9006,12 @@
           "name" : "Rose"
         }
       ],
+      "categories" : [
+        "throwback",
+        "afterDark"
+      ],
       "family" : "crt",
-      "group" : "retro",
+      "group" : "throwback",
       "id" : "crt",
       "kinds" : [
         {
@@ -8722,31 +9224,35 @@
       "title" : "CRT Terminal"
     },
     {
-      "accent" : "#7D8CFF",
+      "accent" : "#6B75E0",
       "accents" : [
         {
-          "color" : "#7D8CFF",
+          "color" : "#6B75E0",
           "name" : "Original"
         },
         {
-          "color" : "#4CC7A6",
-          "name" : "Mint"
+          "color" : "#3D947A",
+          "name" : "Spruce"
         },
         {
-          "color" : "#FF8073",
-          "name" : "Coral"
+          "color" : "#D16199",
+          "name" : "Foxglove"
         },
         {
-          "color" : "#B880F2",
-          "name" : "Lilac"
+          "color" : "#E0942E",
+          "name" : "Marigold"
         },
         {
-          "color" : "#4CA6FF",
-          "name" : "Sky"
+          "color" : "#388FC7",
+          "name" : "Loch"
         }
       ],
+      "categories" : [
+        "handmade",
+        "calm"
+      ],
       "family" : "soft",
-      "group" : "minimal",
+      "group" : "handmade",
       "id" : "soft",
       "kinds" : [
         {
@@ -8853,93 +9359,101 @@
       "layout" : [
         {
           "h" : 213,
-          "kind" : "clock",
-          "w" : 438,
-          "x" : 501,
-          "y" : 108
-        },
-        {
-          "h" : 170,
           "kind" : "calendar",
-          "w" : 170,
-          "x" : 291,
-          "y" : 129
+          "w" : 213,
+          "x" : 113,
+          "y" : 107
         },
         {
-          "h" : 170,
-          "kind" : "events",
-          "w" : 170,
-          "x" : 979,
-          "y" : 129
+          "h" : 255,
+          "kind" : "clock",
+          "w" : 525,
+          "x" : 345,
+          "y" : 107
         },
         {
-          "h" : 170,
-          "kind" : "memory",
-          "w" : 170,
-          "x" : 320,
-          "y" : 361
+          "h" : 213,
+          "kind" : "weather",
+          "w" : 438,
+          "x" : 890,
+          "y" : 107
         },
         {
           "h" : 170,
           "kind" : "cpu",
           "w" : 170,
-          "x" : 530,
-          "y" : 361
-        },
-        {
-          "h" : 170,
-          "kind" : "battery",
-          "w" : 170,
-          "x" : 740,
-          "y" : 361
-        },
-        {
-          "h" : 170,
-          "kind" : "disk",
-          "w" : 170,
-          "x" : 950,
-          "y" : 361
-        },
-        {
-          "h" : 170,
-          "kind" : "weather",
-          "w" : 350,
-          "x" : 350,
-          "y" : 571
+          "x" : 155,
+          "y" : 339
         },
         {
           "h" : 170,
           "kind" : "nowPlaying",
           "w" : 350,
-          "x" : 740,
-          "y" : 571
+          "x" : 345,
+          "y" : 382
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170,
+          "x" : 715,
+          "y" : 382
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 170,
+          "x" : 905,
+          "y" : 339
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170,
+          "x" : 1095,
+          "y" : 339
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170,
+          "x" : 155,
+          "y" : 529
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350,
+          "x" : 345,
+          "y" : 572
+        },
+        {
+          "h" : 170,
+          "kind" : "downloads",
+          "w" : 170,
+          "x" : 715,
+          "y" : 572
         }
       ],
       "light" : true,
       "ornament" : {
         "colors" : {
-          "accent" : [
-            0.48999999999999999,
-            0.54900000000000004,
-            1,
+          "thread" : [
+            0.80000000000000004,
+            0.35999999999999999,
+            0.33000000000000002,
             1
           ],
-          "dark" : [
-            0.76500000000000001,
-            0.78800000000000003,
-            0.82699999999999996,
+          "wool" : [
+            0.98999999999999999,
+            0.96999999999999997,
+            0.93000000000000005,
             1
           ],
-          "light" : [
-            1,
-            1,
-            1,
-            1
-          ],
-          "surface" : [
-            0.89000000000000001,
-            0.91000000000000003,
-            0.93700000000000006,
+          "yarn" : [
+            0.41999999999999998,
+            0.46000000000000002,
+            0.88,
             1
           ]
         },
@@ -8947,8 +9461,8 @@
 
         }
       },
-      "tagline" : "Soft UI: panels pressed out of one pale surface, inset dials, one periwinkle accent",
-      "tintsWallpaper" : false,
+      "tagline" : "Felt patches on a hand-knitted blanket, with embroidered figures and yarn gauges",
+      "tintsWallpaper" : true,
       "title" : "Soft"
     },
     {
@@ -8975,8 +9489,12 @@
           "name" : "Black"
         }
       ],
+      "categories" : [
+        "print",
+        "handmade"
+      ],
       "family" : "scholar",
-      "group" : "crafted",
+      "group" : "print",
       "id" : "scholar",
       "kinds" : [
         {
@@ -9201,8 +9719,12 @@
           "name" : "Teal"
         }
       ],
+      "categories" : [
+        "playful",
+        "vivid"
+      ],
       "family" : "bricks",
-      "group" : "bold",
+      "group" : "playful",
       "id" : "bricks",
       "kinds" : [
         {
@@ -9436,8 +9958,13 @@
           "name" : "Purple"
         }
       ],
+      "categories" : [
+        "playful",
+        "print",
+        "vivid"
+      ],
       "family" : "comic",
-      "group" : "bold",
+      "group" : "playful",
       "id" : "comic",
       "kinds" : [
         {
@@ -9661,8 +10188,12 @@
           "name" : "Pink"
         }
       ],
+      "categories" : [
+        "throwback",
+        "playful"
+      ],
       "family" : "atomic",
-      "group" : "retro",
+      "group" : "throwback",
       "id" : "atomic",
       "kinds" : [
         {
@@ -9893,8 +10424,13 @@
           "name" : "Black"
         }
       ],
+      "categories" : [
+        "minimal",
+        "print",
+        "vivid"
+      ],
       "family" : "swiss",
-      "group" : "bold",
+      "group" : "minimal",
       "id" : "swiss",
       "kinds" : [
         {
@@ -10127,8 +10663,13 @@
           "name" : "Rose"
         }
       ],
+      "categories" : [
+        "stoneAndGlass",
+        "handmade",
+        "vivid"
+      ],
       "family" : "stainedGlass",
-      "group" : "crafted",
+      "group" : "stoneAndGlass",
       "id" : "stainedGlass",
       "kinds" : [
         {
@@ -10348,6 +10889,11 @@
           "name" : "Ochre"
         }
       ],
+      "categories" : [
+        "minimal",
+        "print",
+        "calm"
+      ],
       "family" : "eink",
       "group" : "minimal",
       "id" : "eink",
@@ -10458,64 +11004,57 @@
           "h" : 213,
           "kind" : "clock",
           "w" : 438,
-          "x" : 291,
-          "y" : 76
+          "x" : 252,
+          "y" : 93
         },
         {
-          "h" : 170,
+          "h" : 213,
           "kind" : "weather",
-          "w" : 350,
-          "x" : 291,
-          "y" : 319
+          "w" : 438,
+          "x" : 252,
+          "y" : 318
         },
         {
-          "h" : 170,
+          "h" : 213,
           "kind" : "events",
-          "w" : 350,
-          "x" : 291,
-          "y" : 509
+          "w" : 438,
+          "x" : 252,
+          "y" : 543
         },
         {
-          "h" : 170,
+          "h" : 213,
           "kind" : "calendar",
-          "w" : 170,
-          "x" : 789,
-          "y" : 76
+          "w" : 213,
+          "x" : 750,
+          "y" : 93
         },
         {
-          "h" : 170,
+          "h" : 213,
           "kind" : "battery",
-          "w" : 170,
-          "x" : 979,
-          "y" : 76
+          "w" : 213,
+          "x" : 975,
+          "y" : 93
         },
         {
-          "h" : 170,
+          "h" : 213,
           "kind" : "cpu",
-          "w" : 170,
-          "x" : 789,
-          "y" : 266
+          "w" : 213,
+          "x" : 750,
+          "y" : 318
         },
         {
-          "h" : 170,
+          "h" : 213,
           "kind" : "memory",
-          "w" : 170,
-          "x" : 979,
-          "y" : 266
+          "w" : 213,
+          "x" : 975,
+          "y" : 318
         },
         {
-          "h" : 170,
+          "h" : 213,
           "kind" : "nowPlaying",
-          "w" : 350,
-          "x" : 789,
-          "y" : 456
-        },
-        {
-          "h" : 128,
-          "kind" : "network",
-          "w" : 263,
-          "x" : 789,
-          "y" : 646
+          "w" : 438,
+          "x" : 750,
+          "y" : 543
         }
       ],
       "light" : true,
@@ -10560,8 +11099,11 @@
           "name" : "Green"
         }
       ],
+      "categories" : [
+        "stoneAndGlass"
+      ],
       "family" : "brutalist",
-      "group" : "bold",
+      "group" : "stoneAndGlass",
       "id" : "brutalist",
       "kinds" : [
         {
@@ -10790,8 +11332,13 @@
           "name" : "Plum"
         }
       ],
+      "categories" : [
+        "outdoors",
+        "print",
+        "handmade"
+      ],
       "family" : "botanical",
-      "group" : "nature",
+      "group" : "outdoors",
       "id" : "botanical",
       "kinds" : [
         {
@@ -11029,8 +11576,12 @@
           "name" : "Blue"
         }
       ],
+      "categories" : [
+        "print",
+        "vivid"
+      ],
       "family" : "riso",
-      "group" : "crafted",
+      "group" : "print",
       "id" : "riso",
       "kinds" : [
         {
@@ -11266,6 +11817,11 @@
           "name" : "Ochre"
         }
       ],
+      "categories" : [
+        "minimal",
+        "print",
+        "calm"
+      ],
       "family" : "eink",
       "group" : "minimal",
       "id" : "einkDark",
@@ -11376,64 +11932,57 @@
           "h" : 213,
           "kind" : "clock",
           "w" : 438,
-          "x" : 291,
-          "y" : 76
+          "x" : 252,
+          "y" : 93
         },
         {
-          "h" : 170,
+          "h" : 213,
           "kind" : "weather",
-          "w" : 350,
-          "x" : 291,
-          "y" : 319
+          "w" : 438,
+          "x" : 252,
+          "y" : 318
         },
         {
-          "h" : 170,
+          "h" : 213,
           "kind" : "events",
-          "w" : 350,
-          "x" : 291,
-          "y" : 509
+          "w" : 438,
+          "x" : 252,
+          "y" : 543
         },
         {
-          "h" : 170,
+          "h" : 213,
           "kind" : "calendar",
-          "w" : 170,
-          "x" : 789,
-          "y" : 76
+          "w" : 213,
+          "x" : 750,
+          "y" : 93
         },
         {
-          "h" : 170,
+          "h" : 213,
           "kind" : "battery",
-          "w" : 170,
-          "x" : 979,
-          "y" : 76
+          "w" : 213,
+          "x" : 975,
+          "y" : 93
         },
         {
-          "h" : 170,
+          "h" : 213,
           "kind" : "cpu",
-          "w" : 170,
-          "x" : 789,
-          "y" : 266
+          "w" : 213,
+          "x" : 750,
+          "y" : 318
         },
         {
-          "h" : 170,
+          "h" : 213,
           "kind" : "memory",
-          "w" : 170,
-          "x" : 979,
-          "y" : 266
+          "w" : 213,
+          "x" : 975,
+          "y" : 318
         },
         {
-          "h" : 170,
+          "h" : 213,
           "kind" : "nowPlaying",
-          "w" : 350,
-          "x" : 789,
-          "y" : 456
-        },
-        {
-          "h" : 128,
-          "kind" : "network",
-          "w" : 263,
-          "x" : 789,
-          "y" : 646
+          "w" : 438,
+          "x" : 750,
+          "y" : 543
         }
       ],
       "light" : false,
@@ -11478,8 +12027,11 @@
           "name" : "Green"
         }
       ],
+      "categories" : [
+        "stoneAndGlass"
+      ],
       "family" : "brutalist",
-      "group" : "bold",
+      "group" : "stoneAndGlass",
       "id" : "brutalistDark",
       "kinds" : [
         {
@@ -11704,8 +12256,12 @@
           "name" : "Blue"
         }
       ],
+      "categories" : [
+        "print",
+        "vivid"
+      ],
       "family" : "riso",
-      "group" : "crafted",
+      "group" : "print",
       "id" : "risoDark",
       "kinds" : [
         {
@@ -11918,31 +12474,35 @@
       "title" : "Risograph Dark"
     },
     {
-      "accent" : "#7D8CFF",
+      "accent" : "#6B75E0",
       "accents" : [
         {
-          "color" : "#7D8CFF",
+          "color" : "#6B75E0",
           "name" : "Original"
         },
         {
-          "color" : "#4CC7A6",
-          "name" : "Mint"
+          "color" : "#3D947A",
+          "name" : "Spruce"
         },
         {
-          "color" : "#FF8073",
-          "name" : "Coral"
+          "color" : "#D16199",
+          "name" : "Foxglove"
         },
         {
-          "color" : "#B880F2",
-          "name" : "Lilac"
+          "color" : "#E0942E",
+          "name" : "Marigold"
         },
         {
-          "color" : "#4CA6FF",
-          "name" : "Sky"
+          "color" : "#388FC7",
+          "name" : "Loch"
         }
       ],
+      "categories" : [
+        "handmade",
+        "calm"
+      ],
       "family" : "soft",
-      "group" : "minimal",
+      "group" : "handmade",
       "id" : "softDark",
       "kinds" : [
         {
@@ -12049,93 +12609,101 @@
       "layout" : [
         {
           "h" : 213,
-          "kind" : "clock",
-          "w" : 438,
-          "x" : 501,
-          "y" : 108
-        },
-        {
-          "h" : 170,
           "kind" : "calendar",
-          "w" : 170,
-          "x" : 291,
-          "y" : 129
+          "w" : 213,
+          "x" : 113,
+          "y" : 107
         },
         {
-          "h" : 170,
-          "kind" : "events",
-          "w" : 170,
-          "x" : 979,
-          "y" : 129
+          "h" : 255,
+          "kind" : "clock",
+          "w" : 525,
+          "x" : 345,
+          "y" : 107
         },
         {
-          "h" : 170,
-          "kind" : "memory",
-          "w" : 170,
-          "x" : 320,
-          "y" : 361
+          "h" : 213,
+          "kind" : "weather",
+          "w" : 438,
+          "x" : 890,
+          "y" : 107
         },
         {
           "h" : 170,
           "kind" : "cpu",
           "w" : 170,
-          "x" : 530,
-          "y" : 361
-        },
-        {
-          "h" : 170,
-          "kind" : "battery",
-          "w" : 170,
-          "x" : 740,
-          "y" : 361
-        },
-        {
-          "h" : 170,
-          "kind" : "disk",
-          "w" : 170,
-          "x" : 950,
-          "y" : 361
-        },
-        {
-          "h" : 170,
-          "kind" : "weather",
-          "w" : 350,
-          "x" : 350,
-          "y" : 571
+          "x" : 155,
+          "y" : 339
         },
         {
           "h" : 170,
           "kind" : "nowPlaying",
           "w" : 350,
-          "x" : 740,
-          "y" : 571
+          "x" : 345,
+          "y" : 382
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170,
+          "x" : 715,
+          "y" : 382
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 170,
+          "x" : 905,
+          "y" : 339
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170,
+          "x" : 1095,
+          "y" : 339
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170,
+          "x" : 155,
+          "y" : 529
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350,
+          "x" : 345,
+          "y" : 572
+        },
+        {
+          "h" : 170,
+          "kind" : "downloads",
+          "w" : 170,
+          "x" : 715,
+          "y" : 572
         }
       ],
       "light" : false,
       "ornament" : {
         "colors" : {
-          "accent" : [
-            0.48999999999999999,
-            0.54900000000000004,
+          "thread" : [
             1,
+            0.62,
+            0.56000000000000005,
             1
           ],
-          "dark" : [
-            0.098000000000000004,
-            0.106,
-            0.122,
+          "wool" : [
+            0.81999999999999995,
+            0.81000000000000005,
+            0.82999999999999996,
             1
           ],
-          "light" : [
-            0.23499999999999999,
-            0.25,
-            0.28199999999999997,
-            1
-          ],
-          "surface" : [
-            0.16500000000000001,
-            0.17599999999999999,
-            0.20000000000000001,
+          "yarn" : [
+            0.59999999999999998,
+            0.64000000000000001,
+            1,
             1
           ]
         },
@@ -12143,8 +12711,8 @@
 
         }
       },
-      "tagline" : "Soft UI in the dark: panels pressed out of graphite, one periwinkle accent",
-      "tintsWallpaper" : false,
+      "tagline" : "Charcoal wool by lamplight: felt patches, stitched figures and periwinkle yarn",
+      "tintsWallpaper" : true,
       "title" : "Soft Dark"
     },
     {
@@ -12171,8 +12739,13 @@
           "name" : "Verdigris"
         }
       ],
+      "categories" : [
+        "stoneAndGlass",
+        "minimal",
+        "calm"
+      ],
       "family" : "marble",
-      "group" : "crafted",
+      "group" : "stoneAndGlass",
       "id" : "marble",
       "kinds" : [
         {
@@ -12371,8 +12944,13 @@
           "name" : "Verdigris"
         }
       ],
+      "categories" : [
+        "stoneAndGlass",
+        "minimal",
+        "calm"
+      ],
       "family" : "marble",
-      "group" : "crafted",
+      "group" : "stoneAndGlass",
       "id" : "marbleDark",
       "kinds" : [
         {
@@ -12579,8 +13157,13 @@
           "name" : "Rose"
         }
       ],
+      "categories" : [
+        "print",
+        "outdoors",
+        "handmade"
+      ],
       "family" : "cyanotype",
-      "group" : "nature",
+      "group" : "print",
       "id" : "cyanotype",
       "kinds" : [
         {
@@ -12779,8 +13362,12 @@
           "name" : "Jade"
         }
       ],
+      "categories" : [
+        "stoneAndGlass",
+        "outdoors"
+      ],
       "family" : "basalt",
-      "group" : "nature",
+      "group" : "stoneAndGlass",
       "id" : "basalt",
       "kinds" : [
         {
@@ -12993,8 +13580,13 @@
           "name" : "Frost"
         }
       ],
+      "categories" : [
+        "outdoors",
+        "stoneAndGlass",
+        "calm"
+      ],
       "family" : "moss",
-      "group" : "nature",
+      "group" : "outdoors",
       "id" : "moss",
       "kinds" : [
         {
@@ -13207,8 +13799,12 @@
           "name" : "Ochre"
         }
       ],
+      "categories" : [
+        "handmade",
+        "calm"
+      ],
       "family" : "kiln",
-      "group" : "crafted",
+      "group" : "handmade",
       "id" : "kiln",
       "kinds" : [
         {
@@ -13421,8 +14017,12 @@
           "name" : "Ochre"
         }
       ],
+      "categories" : [
+        "handmade",
+        "calm"
+      ],
       "family" : "kiln",
-      "group" : "crafted",
+      "group" : "handmade",
       "id" : "kilnDark",
       "kinds" : [
         {
@@ -13635,8 +14235,11 @@
           "name" : "White"
         }
       ],
+      "categories" : [
+        "instruments"
+      ],
       "family" : "circuit",
-      "group" : "futuristic",
+      "group" : "instruments",
       "id" : "circuit",
       "kinds" : [
         {
@@ -13856,8 +14459,13 @@
           "name" : "Green"
         }
       ],
+      "categories" : [
+        "handmade",
+        "print",
+        "afterDark"
+      ],
       "family" : "darkroom",
-      "group" : "crafted",
+      "group" : "handmade",
       "id" : "darkroom",
       "kinds" : [
         {
@@ -14070,8 +14678,12 @@
           "name" : "Champagne"
         }
       ],
+      "categories" : [
+        "instruments",
+        "handmade"
+      ],
       "family" : "atelier",
-      "group" : "sleek",
+      "group" : "instruments",
       "id" : "atelier",
       "kinds" : [
         {
@@ -14277,8 +14889,12 @@
           "name" : "Plum"
         }
       ],
+      "categories" : [
+        "handmade",
+        "playful"
+      ],
       "family" : "bento",
-      "group" : "crafted",
+      "group" : "handmade",
       "id" : "bento",
       "kinds" : [
         {
@@ -14498,8 +15114,12 @@
           "name" : "White"
         }
       ],
+      "categories" : [
+        "instruments",
+        "throwback"
+      ],
       "family" : "patchbay",
-      "group" : "retro",
+      "group" : "instruments",
       "id" : "patchbay",
       "kinds" : [
         {
@@ -14712,8 +15332,13 @@
           "name" : "Harvest"
         }
       ],
+      "categories" : [
+        "outdoors",
+        "afterDark",
+        "calm"
+      ],
       "family" : "stillwater",
-      "group" : "nature",
+      "group" : "outdoors",
       "id" : "stillwater",
       "kinds" : [
         {
@@ -14919,8 +15544,13 @@
           "name" : "Jade"
         }
       ],
+      "categories" : [
+        "afterDark",
+        "outdoors",
+        "handmade"
+      ],
       "family" : "lantern",
-      "group" : "nature",
+      "group" : "afterDark",
       "id" : "lantern",
       "kinds" : [
         {
@@ -15126,8 +15756,12 @@
           "name" : "Headlight"
         }
       ],
+      "categories" : [
+        "afterDark",
+        "outdoors"
+      ],
       "family" : "monsoon",
-      "group" : "sleek",
+      "group" : "afterDark",
       "id" : "monsoon",
       "kinds" : [
         {
@@ -15354,8 +15988,12 @@
           "name" : "Ice"
         }
       ],
+      "categories" : [
+        "afterDark",
+        "outdoors"
+      ],
       "family" : "eclipse",
-      "group" : "sleek",
+      "group" : "afterDark",
       "id" : "eclipse",
       "kinds" : [
         {
@@ -15561,8 +16199,12 @@
           "name" : "Sulphur"
         }
       ],
+      "categories" : [
+        "outdoors",
+        "calm"
+      ],
       "family" : "saltFlat",
-      "group" : "nature",
+      "group" : "outdoors",
       "id" : "saltFlat",
       "kinds" : [
         {
@@ -15768,8 +16410,12 @@
           "name" : "Silver"
         }
       ],
+      "categories" : [
+        "stoneAndGlass",
+        "calm"
+      ],
       "family" : "moonstone",
-      "group" : "sleek",
+      "group" : "stoneAndGlass",
       "id" : "moonstone",
       "kinds" : [
         {
@@ -15957,9 +16603,3083 @@
       "tagline" : "Milky stones in silver on dark satin, a blue sheen sliding under the polish",
       "tintsWallpaper" : false,
       "title" : "Moonstone"
+    },
+    {
+      "accent" : "#179299",
+      "accents" : [
+        {
+          "color" : "#179299",
+          "name" : "Original"
+        },
+        {
+          "color" : "#40A02B",
+          "name" : "Green"
+        },
+        {
+          "color" : "#1E66F5",
+          "name" : "Blue"
+        },
+        {
+          "color" : "#8839EF",
+          "name" : "Mauve"
+        },
+        {
+          "color" : "#FE640B",
+          "name" : "Peach"
+        }
+      ],
+      "categories" : [
+        "minimal",
+        "calm"
+      ],
+      "family" : "tone",
+      "group" : "minimal",
+      "id" : "tone",
+      "kinds" : [
+        {
+          "h" : 170,
+          "kind" : "clock",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "downloads",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "processes",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "photo",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "focus",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "reminders",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "countdown",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "sky",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "activity",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "quote",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "devices",
+          "w" : 170
+        }
+      ],
+      "layout" : [
+        {
+          "h" : 350,
+          "kind" : "clock",
+          "w" : 721,
+          "x" : 646,
+          "y" : 154
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170,
+          "x" : 455,
+          "y" : 334
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170,
+          "x" : 74,
+          "y" : 525
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170,
+          "x" : 264,
+          "y" : 525
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170,
+          "x" : 455,
+          "y" : 525
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350,
+          "x" : 646,
+          "y" : 525
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350,
+          "x" : 1016,
+          "y" : 525
+        }
+      ],
+      "light" : true,
+      "ornament" : {
+        "colors" : {
+          "accent" : [
+            0.50600000000000001,
+            0.78400000000000003,
+            0.745,
+            1
+          ],
+          "accent2" : [
+            0.34100000000000003,
+            0.48299999999999998,
+            0.5,
+            1
+          ],
+          "accent3" : [
+            0.70999999999999996,
+            0.749,
+            0.88600000000000001,
+            1
+          ]
+        },
+        "sprites" : {
+
+        }
+      },
+      "tagline" : "One colour in flat steps of Catppuccin Latte, each tile filling as its reading grows",
+      "tintsWallpaper" : true,
+      "title" : "Tone"
+    },
+    {
+      "accent" : "#81C8BE",
+      "accents" : [
+        {
+          "color" : "#81C8BE",
+          "name" : "Original"
+        },
+        {
+          "color" : "#A6D189",
+          "name" : "Green"
+        },
+        {
+          "color" : "#8CAAEE",
+          "name" : "Blue"
+        },
+        {
+          "color" : "#CA9EE6",
+          "name" : "Mauve"
+        },
+        {
+          "color" : "#EF9F76",
+          "name" : "Peach"
+        }
+      ],
+      "categories" : [
+        "minimal",
+        "calm"
+      ],
+      "family" : "tone",
+      "group" : "minimal",
+      "id" : "toneDark",
+      "kinds" : [
+        {
+          "h" : 170,
+          "kind" : "clock",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "downloads",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "processes",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "photo",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "focus",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "reminders",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "countdown",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "sky",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "activity",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "quote",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "devices",
+          "w" : 170
+        }
+      ],
+      "layout" : [
+        {
+          "h" : 350,
+          "kind" : "clock",
+          "w" : 721,
+          "x" : 646,
+          "y" : 154
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170,
+          "x" : 455,
+          "y" : 334
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170,
+          "x" : 74,
+          "y" : 525
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170,
+          "x" : 264,
+          "y" : 525
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170,
+          "x" : 455,
+          "y" : 525
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350,
+          "x" : 646,
+          "y" : 525
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350,
+          "x" : 1016,
+          "y" : 525
+        }
+      ],
+      "light" : false,
+      "ornament" : {
+        "colors" : {
+          "accent" : [
+            0.50600000000000001,
+            0.78400000000000003,
+            0.745,
+            1
+          ],
+          "accent2" : [
+            0.34100000000000003,
+            0.48299999999999998,
+            0.5,
+            1
+          ],
+          "accent3" : [
+            0.70999999999999996,
+            0.749,
+            0.88600000000000001,
+            1
+          ]
+        },
+        "sprites" : {
+
+        }
+      },
+      "tagline" : "One colour in flat steps of Catppuccin Frappé: each tile fills with its reading",
+      "tintsWallpaper" : true,
+      "title" : "Tone Dark"
+    },
+    {
+      "accent" : "#FE640B",
+      "accents" : [
+        {
+          "color" : "#FE640B",
+          "name" : "Original"
+        },
+        {
+          "color" : "#E64553",
+          "name" : "Maroon"
+        },
+        {
+          "color" : "#DF8E1D",
+          "name" : "Yellow"
+        },
+        {
+          "color" : "#8839EF",
+          "name" : "Mauve"
+        },
+        {
+          "color" : "#179299",
+          "name" : "Teal"
+        }
+      ],
+      "categories" : [
+        "minimal",
+        "outdoors",
+        "calm"
+      ],
+      "family" : "dune",
+      "group" : "minimal",
+      "id" : "dune",
+      "kinds" : [
+        {
+          "h" : 170,
+          "kind" : "clock",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "downloads",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "processes",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "photo",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "focus",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "reminders",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "countdown",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "sky",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "activity",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "quote",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "devices",
+          "w" : 170
+        }
+      ],
+      "layout" : [
+        {
+          "h" : 350,
+          "kind" : "clock",
+          "w" : 721,
+          "x" : 84,
+          "y" : 157
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350,
+          "x" : 820,
+          "y" : 265
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170,
+          "x" : 1186,
+          "y" : 265
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350,
+          "x" : 820,
+          "y" : 450
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170,
+          "x" : 1186,
+          "y" : 450
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170,
+          "x" : 84,
+          "y" : 522
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350,
+          "x" : 270,
+          "y" : 522
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170,
+          "x" : 635,
+          "y" : 522
+        }
+      ],
+      "light" : true,
+      "ornament" : {
+        "colors" : {
+          "accent" : [
+            0.93300000000000005,
+            0.83099999999999996,
+            0.624,
+            1
+          ],
+          "accent2" : [
+            0.47399999999999998,
+            0.495,
+            0.61599999999999999,
+            1
+          ],
+          "accent3" : [
+            0.72199999999999998,
+            0.753,
+            0.878,
+            1
+          ]
+        },
+        "sprites" : {
+
+        }
+      },
+      "tagline" : "Catppuccin Latte sand under one horizon through every widget, measured by one sun",
+      "tintsWallpaper" : false,
+      "title" : "Dune"
+    },
+    {
+      "accent" : "#E64553",
+      "accents" : [
+        {
+          "color" : "#E64553",
+          "name" : "Original"
+        },
+        {
+          "color" : "#8839EF",
+          "name" : "Mauve"
+        },
+        {
+          "color" : "#209FB5",
+          "name" : "Sapphire"
+        },
+        {
+          "color" : "#40A02B",
+          "name" : "Green"
+        },
+        {
+          "color" : "#FE640B",
+          "name" : "Peach"
+        }
+      ],
+      "categories" : [
+        "minimal",
+        "print",
+        "calm"
+      ],
+      "family" : "maison",
+      "group" : "minimal",
+      "id" : "maison",
+      "kinds" : [
+        {
+          "h" : 170,
+          "kind" : "clock",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "downloads",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "processes",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "photo",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "focus",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "reminders",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "countdown",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "sky",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "activity",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "quote",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "devices",
+          "w" : 170
+        }
+      ],
+      "layout" : [
+        {
+          "h" : 255,
+          "kind" : "clock",
+          "w" : 525,
+          "x" : 458,
+          "y" : 158
+        },
+        {
+          "h" : 255,
+          "kind" : "weather",
+          "w" : 525,
+          "x" : 458,
+          "y" : 437
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170,
+          "x" : 264,
+          "y" : 158
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170,
+          "x" : 264,
+          "y" : 340
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170,
+          "x" : 264,
+          "y" : 522
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 170,
+          "x" : 1007,
+          "y" : 158
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170,
+          "x" : 1007,
+          "y" : 340
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170,
+          "x" : 1007,
+          "y" : 522
+        }
+      ],
+      "light" : true,
+      "ornament" : {
+        "colors" : {
+          "accent" : [
+            0.94899999999999995,
+            0.80400000000000005,
+            0.80400000000000005,
+            1
+          ],
+          "accent2" : [
+            0.72899999999999998,
+            0.76100000000000001,
+            0.871,
+            1
+          ],
+          "accent3" : [
+            0.72899999999999998,
+            0.76100000000000001,
+            0.871,
+            1
+          ]
+        },
+        "sprites" : {
+
+        }
+      },
+      "tagline" : "Catppuccin Latte cards engraved in Bodoni, all hairlines and full strokes",
+      "tintsWallpaper" : false,
+      "title" : "Maison"
+    },
+    {
+      "accent" : "#F2CDCD",
+      "accents" : [
+        {
+          "color" : "#F2CDCD",
+          "name" : "Original"
+        },
+        {
+          "color" : "#CBA6F7",
+          "name" : "Mauve"
+        },
+        {
+          "color" : "#74C7EC",
+          "name" : "Sapphire"
+        },
+        {
+          "color" : "#A6E3A1",
+          "name" : "Green"
+        },
+        {
+          "color" : "#FAB387",
+          "name" : "Peach"
+        }
+      ],
+      "categories" : [
+        "minimal",
+        "print",
+        "calm"
+      ],
+      "family" : "maison",
+      "group" : "minimal",
+      "id" : "maisonNoir",
+      "kinds" : [
+        {
+          "h" : 170,
+          "kind" : "clock",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "downloads",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "processes",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "photo",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "focus",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "reminders",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "countdown",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "sky",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "activity",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "quote",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "devices",
+          "w" : 170
+        }
+      ],
+      "layout" : [
+        {
+          "h" : 255,
+          "kind" : "clock",
+          "w" : 525,
+          "x" : 458,
+          "y" : 158
+        },
+        {
+          "h" : 255,
+          "kind" : "weather",
+          "w" : 525,
+          "x" : 458,
+          "y" : 437
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170,
+          "x" : 264,
+          "y" : 158
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170,
+          "x" : 264,
+          "y" : 340
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170,
+          "x" : 264,
+          "y" : 522
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 170,
+          "x" : 1007,
+          "y" : 158
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170,
+          "x" : 1007,
+          "y" : 340
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170,
+          "x" : 1007,
+          "y" : 522
+        }
+      ],
+      "light" : false,
+      "ornament" : {
+        "colors" : {
+          "accent" : [
+            0.94899999999999995,
+            0.80400000000000005,
+            0.80400000000000005,
+            1
+          ],
+          "accent2" : [
+            0.72899999999999998,
+            0.76100000000000001,
+            0.871,
+            1
+          ],
+          "accent3" : [
+            0.72899999999999998,
+            0.76100000000000001,
+            0.871,
+            1
+          ]
+        },
+        "sprites" : {
+
+        }
+      },
+      "tagline" : "Catppuccin Mocha cards on a dark panelled wall, engraved in pale Bodoni",
+      "tintsWallpaper" : false,
+      "title" : "Maison Noir"
+    },
+    {
+      "accent" : "#1E66F5",
+      "accents" : [
+        {
+          "color" : "#1E66F5",
+          "name" : "Original"
+        },
+        {
+          "color" : "#FE640B",
+          "name" : "Peach"
+        },
+        {
+          "color" : "#40A02B",
+          "name" : "Green"
+        },
+        {
+          "color" : "#8839EF",
+          "name" : "Mauve"
+        },
+        {
+          "color" : "#EA76CB",
+          "name" : "Pink"
+        }
+      ],
+      "categories" : [
+        "minimal",
+        "instruments"
+      ],
+      "family" : "alloy",
+      "group" : "minimal",
+      "id" : "alloy",
+      "kinds" : [
+        {
+          "h" : 170,
+          "kind" : "clock",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "downloads",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "processes",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "photo",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "focus",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "reminders",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "countdown",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "sky",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "activity",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "quote",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "devices",
+          "w" : 170
+        }
+      ],
+      "layout" : [
+        {
+          "h" : 350,
+          "kind" : "clock",
+          "w" : 721,
+          "x" : 360,
+          "y" : 65
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350,
+          "x" : 360,
+          "y" : 430
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350,
+          "x" : 730,
+          "y" : 430
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170,
+          "x" : 360,
+          "y" : 615
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170,
+          "x" : 540,
+          "y" : 615
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170,
+          "x" : 730,
+          "y" : 615
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170,
+          "x" : 910,
+          "y" : 615
+        }
+      ],
+      "light" : true,
+      "ornament" : {
+        "colors" : {
+          "accent" : [
+            0.45500000000000002,
+            0.78000000000000003,
+            0.92500000000000004,
+            1
+          ],
+          "accent2" : [
+            0.72899999999999998,
+            0.76100000000000001,
+            0.871,
+            1
+          ],
+          "accent3" : [
+            0.72899999999999998,
+            0.76100000000000001,
+            0.871,
+            1
+          ]
+        },
+        "sprites" : {
+
+        }
+      },
+      "tagline" : "Catppuccin Latte aluminium, where light through drilled holes is the reading",
+      "tintsWallpaper" : false,
+      "title" : "Alloy"
+    },
+    {
+      "accent" : "#EED49F",
+      "accents" : [
+        {
+          "color" : "#EED49F",
+          "name" : "Original"
+        },
+        {
+          "color" : "#F5A97F",
+          "name" : "Peach"
+        },
+        {
+          "color" : "#F5BDE6",
+          "name" : "Pink"
+        },
+        {
+          "color" : "#C6A0F6",
+          "name" : "Mauve"
+        },
+        {
+          "color" : "#8BD5CA",
+          "name" : "Teal"
+        }
+      ],
+      "categories" : [
+        "minimal",
+        "outdoors",
+        "calm"
+      ],
+      "family" : "dune",
+      "group" : "minimal",
+      "id" : "duneNight",
+      "kinds" : [
+        {
+          "h" : 170,
+          "kind" : "clock",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "downloads",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "processes",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "photo",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "focus",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "reminders",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "countdown",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "sky",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "activity",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "quote",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "devices",
+          "w" : 170
+        }
+      ],
+      "layout" : [
+        {
+          "h" : 350,
+          "kind" : "clock",
+          "w" : 721,
+          "x" : 84,
+          "y" : 157
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350,
+          "x" : 820,
+          "y" : 265
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170,
+          "x" : 1186,
+          "y" : 265
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350,
+          "x" : 820,
+          "y" : 450
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170,
+          "x" : 1186,
+          "y" : 450
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170,
+          "x" : 84,
+          "y" : 522
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350,
+          "x" : 270,
+          "y" : 522
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170,
+          "x" : 635,
+          "y" : 522
+        }
+      ],
+      "light" : false,
+      "ornament" : {
+        "colors" : {
+          "accent" : [
+            0.93300000000000005,
+            0.83099999999999996,
+            0.624,
+            1
+          ],
+          "accent2" : [
+            0.47399999999999998,
+            0.495,
+            0.61599999999999999,
+            1
+          ],
+          "accent3" : [
+            0.72199999999999998,
+            0.753,
+            0.878,
+            1
+          ]
+        },
+        "sprites" : {
+
+        }
+      },
+      "tagline" : "Catppuccin Macchiato dunes under one horizon, measured by one glowing moon",
+      "tintsWallpaper" : false,
+      "title" : "Dune Night"
+    },
+    {
+      "accent" : "#74C7EC",
+      "accents" : [
+        {
+          "color" : "#74C7EC",
+          "name" : "Original"
+        },
+        {
+          "color" : "#FAB387",
+          "name" : "Peach"
+        },
+        {
+          "color" : "#A6E3A1",
+          "name" : "Green"
+        },
+        {
+          "color" : "#CBA6F7",
+          "name" : "Mauve"
+        },
+        {
+          "color" : "#F5C2E7",
+          "name" : "Pink"
+        }
+      ],
+      "categories" : [
+        "minimal",
+        "instruments"
+      ],
+      "family" : "alloy",
+      "group" : "minimal",
+      "id" : "alloyBlack",
+      "kinds" : [
+        {
+          "h" : 170,
+          "kind" : "clock",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "downloads",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "processes",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "photo",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "focus",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "reminders",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "countdown",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "sky",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "activity",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "quote",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "devices",
+          "w" : 170
+        }
+      ],
+      "layout" : [
+        {
+          "h" : 350,
+          "kind" : "clock",
+          "w" : 721,
+          "x" : 360,
+          "y" : 65
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350,
+          "x" : 360,
+          "y" : 430
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350,
+          "x" : 730,
+          "y" : 430
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170,
+          "x" : 360,
+          "y" : 615
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170,
+          "x" : 540,
+          "y" : 615
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170,
+          "x" : 730,
+          "y" : 615
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170,
+          "x" : 910,
+          "y" : 615
+        }
+      ],
+      "light" : false,
+      "ornament" : {
+        "colors" : {
+          "accent" : [
+            0.45500000000000002,
+            0.78000000000000003,
+            0.92500000000000004,
+            1
+          ],
+          "accent2" : [
+            0.72899999999999998,
+            0.76100000000000001,
+            0.871,
+            1
+          ],
+          "accent3" : [
+            0.72899999999999998,
+            0.76100000000000001,
+            0.871,
+            1
+          ]
+        },
+        "sprites" : {
+
+        }
+      },
+      "tagline" : "Catppuccin Mocha aluminium, with readings glowing through drilled holes",
+      "tintsWallpaper" : false,
+      "title" : "Alloy Black"
+    },
+    {
+      "accent" : "#8839EF",
+      "accents" : [
+        {
+          "color" : "#8839EF",
+          "name" : "Original"
+        },
+        {
+          "color" : "#FE640B",
+          "name" : "Peach"
+        },
+        {
+          "color" : "#40A02B",
+          "name" : "Green"
+        },
+        {
+          "color" : "#209FB5",
+          "name" : "Sapphire"
+        },
+        {
+          "color" : "#E64553",
+          "name" : "Maroon"
+        }
+      ],
+      "categories" : [
+        "stoneAndGlass",
+        "afterDark",
+        "calm"
+      ],
+      "family" : "halo",
+      "group" : "stoneAndGlass",
+      "id" : "halo",
+      "kinds" : [
+        {
+          "h" : 170,
+          "kind" : "clock",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "downloads",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "processes",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "photo",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "focus",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "reminders",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "countdown",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "sky",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "activity",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "quote",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "devices",
+          "w" : 170
+        }
+      ],
+      "layout" : [
+        {
+          "h" : 255,
+          "kind" : "clock",
+          "w" : 525,
+          "x" : 458,
+          "y" : 297
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170,
+          "x" : 443,
+          "y" : 93
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350,
+          "x" : 647,
+          "y" : 93
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170,
+          "x" : 254,
+          "y" : 340
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170,
+          "x" : 1017,
+          "y" : 340
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350,
+          "x" : 443,
+          "y" : 586
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170,
+          "x" : 827,
+          "y" : 586
+        }
+      ],
+      "light" : true,
+      "ornament" : {
+        "colors" : {
+          "accent" : [
+            0.77600000000000002,
+            0.627,
+            0.96499999999999997,
+            1
+          ],
+          "accent2" : [
+            0.72199999999999998,
+            0.753,
+            0.878,
+            1
+          ],
+          "accent3" : [
+            0.72199999999999998,
+            0.753,
+            0.878,
+            1
+          ]
+        },
+        "sprites" : {
+
+        }
+      },
+      "tagline" : "Catppuccin Latte slabs lit from behind, where light round the edge is the reading",
+      "tintsWallpaper" : true,
+      "title" : "Halo"
+    },
+    {
+      "accent" : "#C6A0F6",
+      "accents" : [
+        {
+          "color" : "#C6A0F6",
+          "name" : "Original"
+        },
+        {
+          "color" : "#F5A97F",
+          "name" : "Peach"
+        },
+        {
+          "color" : "#A6DA95",
+          "name" : "Green"
+        },
+        {
+          "color" : "#7DC4E4",
+          "name" : "Sapphire"
+        },
+        {
+          "color" : "#EE99A0",
+          "name" : "Maroon"
+        }
+      ],
+      "categories" : [
+        "stoneAndGlass",
+        "afterDark",
+        "calm"
+      ],
+      "family" : "halo",
+      "group" : "stoneAndGlass",
+      "id" : "haloDark",
+      "kinds" : [
+        {
+          "h" : 170,
+          "kind" : "clock",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "downloads",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "processes",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "photo",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "focus",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "reminders",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "countdown",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "sky",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "activity",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "quote",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "devices",
+          "w" : 170
+        }
+      ],
+      "layout" : [
+        {
+          "h" : 255,
+          "kind" : "clock",
+          "w" : 525,
+          "x" : 458,
+          "y" : 297
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170,
+          "x" : 443,
+          "y" : 93
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350,
+          "x" : 647,
+          "y" : 93
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170,
+          "x" : 254,
+          "y" : 340
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170,
+          "x" : 1017,
+          "y" : 340
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350,
+          "x" : 443,
+          "y" : 586
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170,
+          "x" : 827,
+          "y" : 586
+        }
+      ],
+      "light" : false,
+      "ornament" : {
+        "colors" : {
+          "accent" : [
+            0.77600000000000002,
+            0.627,
+            0.96499999999999997,
+            1
+          ],
+          "accent2" : [
+            0.72199999999999998,
+            0.753,
+            0.878,
+            1
+          ],
+          "accent3" : [
+            0.72199999999999998,
+            0.753,
+            0.878,
+            1
+          ]
+        },
+        "sprites" : {
+
+        }
+      },
+      "tagline" : "Catppuccin Macchiato slabs, lit round the edge as far as the reading goes",
+      "tintsWallpaper" : true,
+      "title" : "Halo Dark"
+    },
+    {
+      "accent" : "#04A5E5",
+      "accents" : [
+        {
+          "color" : "#04A5E5",
+          "name" : "Original"
+        },
+        {
+          "color" : "#FE640B",
+          "name" : "Peach"
+        },
+        {
+          "color" : "#40A02B",
+          "name" : "Green"
+        },
+        {
+          "color" : "#EA76CB",
+          "name" : "Pink"
+        },
+        {
+          "color" : "#7287FD",
+          "name" : "Lavender"
+        }
+      ],
+      "categories" : [
+        "instruments",
+        "afterDark"
+      ],
+      "family" : "orbit",
+      "group" : "instruments",
+      "id" : "orbit",
+      "kinds" : [
+        {
+          "h" : 170,
+          "kind" : "clock",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "downloads",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "processes",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "photo",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "focus",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "reminders",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "countdown",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "sky",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "activity",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "quote",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "devices",
+          "w" : 170
+        }
+      ],
+      "layout" : [
+        {
+          "h" : 213,
+          "kind" : "clock",
+          "w" : 438,
+          "x" : 56,
+          "y" : 207
+        },
+        {
+          "h" : 213,
+          "kind" : "weather",
+          "w" : 438,
+          "x" : 56,
+          "y" : 429
+        },
+        {
+          "h" : 213,
+          "kind" : "cpu",
+          "w" : 213,
+          "x" : 503,
+          "y" : 207
+        },
+        {
+          "h" : 213,
+          "kind" : "memory",
+          "w" : 213,
+          "x" : 724,
+          "y" : 207
+        },
+        {
+          "h" : 213,
+          "kind" : "disk",
+          "w" : 213,
+          "x" : 503,
+          "y" : 429
+        },
+        {
+          "h" : 213,
+          "kind" : "battery",
+          "w" : 213,
+          "x" : 724,
+          "y" : 429
+        },
+        {
+          "h" : 213,
+          "kind" : "nowPlaying",
+          "w" : 438,
+          "x" : 946,
+          "y" : 207
+        },
+        {
+          "h" : 213,
+          "kind" : "network",
+          "w" : 438,
+          "x" : 946,
+          "y" : 429
+        }
+      ],
+      "light" : true,
+      "ornament" : {
+        "colors" : {
+          "accent" : [
+            0.53700000000000003,
+            0.86299999999999999,
+            0.92200000000000004,
+            1
+          ],
+          "accent2" : [
+            0.72899999999999998,
+            0.76100000000000001,
+            0.871,
+            1
+          ],
+          "accent3" : [
+            0.72899999999999998,
+            0.76100000000000001,
+            0.871,
+            1
+          ]
+        },
+        "sprites" : {
+
+        }
+      },
+      "tagline" : "Catppuccin Latte panels and great arcs, where a trail of light is the reading",
+      "tintsWallpaper" : true,
+      "title" : "Orbit"
+    },
+    {
+      "accent" : "#89DCEB",
+      "accents" : [
+        {
+          "color" : "#89DCEB",
+          "name" : "Original"
+        },
+        {
+          "color" : "#FAB387",
+          "name" : "Peach"
+        },
+        {
+          "color" : "#A6E3A1",
+          "name" : "Green"
+        },
+        {
+          "color" : "#F5C2E7",
+          "name" : "Pink"
+        },
+        {
+          "color" : "#B4BEFE",
+          "name" : "Lavender"
+        }
+      ],
+      "categories" : [
+        "instruments",
+        "afterDark"
+      ],
+      "family" : "orbit",
+      "group" : "instruments",
+      "id" : "orbitDark",
+      "kinds" : [
+        {
+          "h" : 170,
+          "kind" : "clock",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "downloads",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "processes",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "photo",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "focus",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "reminders",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "countdown",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "sky",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "activity",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "quote",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "devices",
+          "w" : 170
+        }
+      ],
+      "layout" : [
+        {
+          "h" : 213,
+          "kind" : "clock",
+          "w" : 438,
+          "x" : 56,
+          "y" : 207
+        },
+        {
+          "h" : 213,
+          "kind" : "weather",
+          "w" : 438,
+          "x" : 56,
+          "y" : 429
+        },
+        {
+          "h" : 213,
+          "kind" : "cpu",
+          "w" : 213,
+          "x" : 503,
+          "y" : 207
+        },
+        {
+          "h" : 213,
+          "kind" : "memory",
+          "w" : 213,
+          "x" : 724,
+          "y" : 207
+        },
+        {
+          "h" : 213,
+          "kind" : "disk",
+          "w" : 213,
+          "x" : 503,
+          "y" : 429
+        },
+        {
+          "h" : 213,
+          "kind" : "battery",
+          "w" : 213,
+          "x" : 724,
+          "y" : 429
+        },
+        {
+          "h" : 213,
+          "kind" : "nowPlaying",
+          "w" : 438,
+          "x" : 946,
+          "y" : 207
+        },
+        {
+          "h" : 213,
+          "kind" : "network",
+          "w" : 438,
+          "x" : 946,
+          "y" : 429
+        }
+      ],
+      "light" : false,
+      "ornament" : {
+        "colors" : {
+          "accent" : [
+            0.53700000000000003,
+            0.86299999999999999,
+            0.92200000000000004,
+            1
+          ],
+          "accent2" : [
+            0.72899999999999998,
+            0.76100000000000001,
+            0.871,
+            1
+          ],
+          "accent3" : [
+            0.72899999999999998,
+            0.76100000000000001,
+            0.871,
+            1
+          ]
+        },
+        "sprites" : {
+
+        }
+      },
+      "tagline" : "Catppuccin Mocha panels and great arcs, where a trail of light is the reading",
+      "tintsWallpaper" : true,
+      "title" : "Orbit Dark"
+    },
+    {
+      "accent" : "#EA76CB",
+      "accents" : [
+        {
+          "color" : "#EA76CB",
+          "name" : "Original"
+        },
+        {
+          "color" : "#209FB5",
+          "name" : "Sapphire"
+        },
+        {
+          "color" : "#7287FD",
+          "name" : "Lavender"
+        },
+        {
+          "color" : "#40A02B",
+          "name" : "Green"
+        },
+        {
+          "color" : "#FE640B",
+          "name" : "Peach"
+        }
+      ],
+      "categories" : [
+        "stoneAndGlass",
+        "vivid",
+        "calm"
+      ],
+      "family" : "haze",
+      "group" : "stoneAndGlass",
+      "id" : "haze",
+      "kinds" : [
+        {
+          "h" : 170,
+          "kind" : "clock",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "downloads",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "processes",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "photo",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "focus",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "reminders",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "countdown",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "sky",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "activity",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "quote",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "devices",
+          "w" : 170
+        }
+      ],
+      "layout" : [
+        {
+          "h" : 213,
+          "kind" : "clock",
+          "w" : 438,
+          "x" : 273,
+          "y" : 90
+        },
+        {
+          "h" : 213,
+          "kind" : "memory",
+          "w" : 213,
+          "x" : 726,
+          "y" : 90
+        },
+        {
+          "h" : 213,
+          "kind" : "battery",
+          "w" : 213,
+          "x" : 955,
+          "y" : 90
+        },
+        {
+          "h" : 213,
+          "kind" : "cpu",
+          "w" : 213,
+          "x" : 273,
+          "y" : 318
+        },
+        {
+          "h" : 213,
+          "kind" : "weather",
+          "w" : 438,
+          "x" : 501,
+          "y" : 318
+        },
+        {
+          "h" : 213,
+          "kind" : "calendar",
+          "w" : 213,
+          "x" : 955,
+          "y" : 318
+        },
+        {
+          "h" : 213,
+          "kind" : "disk",
+          "w" : 213,
+          "x" : 273,
+          "y" : 547
+        },
+        {
+          "h" : 213,
+          "kind" : "events",
+          "w" : 213,
+          "x" : 501,
+          "y" : 547
+        },
+        {
+          "h" : 213,
+          "kind" : "nowPlaying",
+          "w" : 438,
+          "x" : 730,
+          "y" : 547
+        }
+      ],
+      "light" : true,
+      "ornament" : {
+        "colors" : {
+          "accent" : [
+            0.95699999999999996,
+            0.72199999999999998,
+            0.89400000000000002,
+            1
+          ],
+          "accent2" : [
+            0.70999999999999996,
+            0.749,
+            0.88600000000000001,
+            1
+          ],
+          "accent3" : [
+            0.70999999999999996,
+            0.749,
+            0.88600000000000001,
+            1
+          ]
+        },
+        "sprites" : {
+
+        }
+      },
+      "tagline" : "Catppuccin Latte glass with soft lights drifting behind it, and sharp type in front",
+      "tintsWallpaper" : true,
+      "title" : "Haze"
+    },
+    {
+      "accent" : "#F4B8E4",
+      "accents" : [
+        {
+          "color" : "#F4B8E4",
+          "name" : "Original"
+        },
+        {
+          "color" : "#85C1DC",
+          "name" : "Sapphire"
+        },
+        {
+          "color" : "#BABBF1",
+          "name" : "Lavender"
+        },
+        {
+          "color" : "#A6D189",
+          "name" : "Green"
+        },
+        {
+          "color" : "#EF9F76",
+          "name" : "Peach"
+        }
+      ],
+      "categories" : [
+        "stoneAndGlass",
+        "vivid",
+        "calm"
+      ],
+      "family" : "haze",
+      "group" : "stoneAndGlass",
+      "id" : "hazeDark",
+      "kinds" : [
+        {
+          "h" : 170,
+          "kind" : "clock",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "calendar",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "cpu",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "memory",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "disk",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "battery",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "network",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "downloads",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "processes",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "weather",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "events",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "nowPlaying",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "photo",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "focus",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "reminders",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "countdown",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "sky",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "activity",
+          "w" : 170
+        },
+        {
+          "h" : 170,
+          "kind" : "quote",
+          "w" : 350
+        },
+        {
+          "h" : 170,
+          "kind" : "devices",
+          "w" : 170
+        }
+      ],
+      "layout" : [
+        {
+          "h" : 213,
+          "kind" : "clock",
+          "w" : 438,
+          "x" : 273,
+          "y" : 90
+        },
+        {
+          "h" : 213,
+          "kind" : "memory",
+          "w" : 213,
+          "x" : 726,
+          "y" : 90
+        },
+        {
+          "h" : 213,
+          "kind" : "battery",
+          "w" : 213,
+          "x" : 955,
+          "y" : 90
+        },
+        {
+          "h" : 213,
+          "kind" : "cpu",
+          "w" : 213,
+          "x" : 273,
+          "y" : 318
+        },
+        {
+          "h" : 213,
+          "kind" : "weather",
+          "w" : 438,
+          "x" : 501,
+          "y" : 318
+        },
+        {
+          "h" : 213,
+          "kind" : "calendar",
+          "w" : 213,
+          "x" : 955,
+          "y" : 318
+        },
+        {
+          "h" : 213,
+          "kind" : "disk",
+          "w" : 213,
+          "x" : 273,
+          "y" : 547
+        },
+        {
+          "h" : 213,
+          "kind" : "events",
+          "w" : 213,
+          "x" : 501,
+          "y" : 547
+        },
+        {
+          "h" : 213,
+          "kind" : "nowPlaying",
+          "w" : 438,
+          "x" : 730,
+          "y" : 547
+        }
+      ],
+      "light" : false,
+      "ornament" : {
+        "colors" : {
+          "accent" : [
+            0.95699999999999996,
+            0.72199999999999998,
+            0.89400000000000002,
+            1
+          ],
+          "accent2" : [
+            0.70999999999999996,
+            0.749,
+            0.88600000000000001,
+            1
+          ],
+          "accent3" : [
+            0.70999999999999996,
+            0.749,
+            0.88600000000000001,
+            1
+          ]
+        },
+        "sprites" : {
+
+        }
+      },
+      "tagline" : "Catppuccin Frappé glass with soft lights behind it, and sharp type in front",
+      "tintsWallpaper" : true,
+      "title" : "Haze Dark"
     }
   ],
-  "version" : "1.13.0",
+  "version" : "1.14.0",
   "widgets" : [
     {
       "blurb" : "Time and date, or another city's time",

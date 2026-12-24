@@ -663,15 +663,15 @@ window.Ornament = (() => {
     },
 
     soft(p, items, theme) {
-      // A groove pressed into the surface beneath the panels.
-      const b = union(items), ctx = p.ctx, c = p.colors, groove = { x: b.x + 40, y: maxY(b) + 18, w: b.w - 80, h: 10 };
-      p.roundRect(groove.x, groove.y, groove.w, groove.h, 5); p.fill(rgba(c.surface));
-      ctx.save();
-      p.roundRect(groove.x, groove.y, groove.w, groove.h, 5); ctx.clip();
-      p.roundRect(groove.x + 2, groove.y + 2, groove.w, groove.h, 5); p.stroke(rgba(c.dark), 5);
-      p.roundRect(groove.x - 2, groove.y - 2, groove.w, groove.h, 5); p.stroke(rgba(c.light), 4);
-      ctx.restore();
-      p.ellipse(midX(b) - 11, maxY(b) + 12, 22, 22); p.fill(rgba(c.accent));
+      // Stitched yarn cord lacing between the felt patches.
+      const points = snake(items).map(center), ctx = p.ctx, c = p.colors;
+      if (points.length < 2) return;
+      const yarn = p.accent || c.yarn || c.accent || [0.55, 0.60, 0.92];
+      const thread = c.thread || c.wool || [0.80, 0.36, 0.33];
+      p.blurred(2, rgba(yarn, 0.25), () => { smooth(ctx, points); p.stroke(rgba(yarn, 0.7), 3, { cap: "round" }); });
+      smooth(ctx, points);
+      p.stroke(rgba(thread, 0.55), 1.4, { dash: [6, 6], cap: "round" });
+      ctx.setLineDash([]);
     },
 
     // Pipes between related panes, the banner above them, the status bar and the log under them.
@@ -760,9 +760,10 @@ window.Ornament = (() => {
 
     obsidian(p, items) {
       const points = snake(items).map(center), b = union(items), c = p.colors;
-      if (points.length < 2) return;
-      const shading = p.linear({ x: b.x, y: b.y }, { x: maxX(b), y: maxY(b) }, c.gradient.map((g) => rgba(g)));
-      p.blurred(3, rgba(c.gradient[1]), () => { smooth(p.ctx, points); p.stroke(shading, 2.5); });
+      const grad = c.gradient || [c.accent, c.accent2, c.accent3].filter(Boolean);
+      if (points.length < 2 || grad.length < 2) return;
+      const shading = p.linear({ x: b.x, y: b.y }, { x: maxX(b), y: maxY(b) }, grad.map((g) => rgba(g)));
+      p.blurred(3, rgba(grad[1]), () => { smooth(p.ctx, points); p.stroke(shading, 2.5); });
       smooth(p.ctx, points);
       p.stroke(shading, 0.9);
       samples(points, 120).forEach((s, index) => index % 2 === 0 && p.dot(s, 2, "#fff", 6));
@@ -825,13 +826,15 @@ window.Ornament = (() => {
 
     prism(p, items) {
       const b = inset(union(items), -80, -60), c = p.colors;
+      const grad = c.gradient || [c.accent, c.accent2, c.accent3].filter(Boolean);
+      if (grad.length < 2) return;
       const start = { x: b.x, y: b.y + b.h * 0.15 }, end = { x: maxX(b), y: maxY(b) - b.h * 0.1 };
-      p.blurred(26, rgba(c.gradient[1], 0.22), () => {
+      p.blurred(26, rgba(grad[1], 0.22), () => {
         p.line(start, end);
-        p.stroke(p.linear(start, end, c.gradient.map((g) => rgba(g, 0.22))), 90);
+        p.stroke(p.linear(start, end, grad.map((g) => rgba(g, 0.22))), 90);
       });
       [-14, -5, 4, 13].forEach((offset, index) => {
-        const color = c.gradient[index];
+        const color = grad[index];
         if (!color) return;
         p.shadowed(rgba(color), 4, () => {
           p.line({ x: start.x, y: start.y + offset }, { x: end.x, y: end.y + offset * 2.4 });

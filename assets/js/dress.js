@@ -5,16 +5,16 @@
   "use strict";
 
   const COLOURS = {
-    abyss: "#2AA79A", aero: "#5AB1F0", apollo: "#6BFF7A", atelier: "#D6B265", atlas: "#C9A66B", atomic: "#2F9C95",
+    abyss: "#2AA79A", aero: "#5AB1F0", alloy: "#74C7EC", apollo: "#6BFF7A", atelier: "#D6B265", atlas: "#C9A66B", atomic: "#2F9C95",
     basalt: "#FF9A52", bauhaus: "#F5B81C", bento: "#D94D3A", blueprint: "#4C86DA", botanical: "#A9B86A", bricks: "#E0473F",
     brutalist: "#FF6A3A", carbon: "#E8483F", chalk: "#A8C4A0", circuit: "#40F2A6", classic: "#A6A6A6",
     cockpit: "#FFB219", comic: "#FFD93B", cork: "#D0975A", crt: "#FFB545", cyanotype: "#6FA3E0",
-    darkroom: "#E04338", eclipse: "#E8B85C", eink: "#B9B4A6", field: "#FF6A2A", glass: "#4B8CF0", groove: "#EBB83D", grove: "#B9A766",
-    hifi: "#F47B20", kiln: "#C4935F", kyoto: "#D9523E", lantern: "#F2A541", lumen: "#7A7AF0", marble: "#C9A05A",
-    midnight: "#6F8FF5", monsoon: "#4FD1E8", moonstone: "#94B8F0", moss: "#A9CB5E", neon: "#FF45CF", obsidian: "#7FD9CC", overdrive: "#FCEB0D",
+    darkroom: "#E04338", dune: "#EED49F", eclipse: "#E8B85C", eink: "#B9B4A6", field: "#FF6A2A", glass: "#4B8CF0", groove: "#EBB83D", grove: "#B9A766",
+    halo: "#C6A0F6", haze: "#F4B8E4", hifi: "#F47B20", kiln: "#C4935F", kyoto: "#D9523E", lantern: "#F2A541", lumen: "#7A7AF0", maison: "#F2CDCD", marble: "#C9A05A",
+    midnight: "#6F8FF5", monsoon: "#4FD1E8", moonstone: "#94B8F0", moss: "#A9CB5E", neon: "#FF45CF", obsidian: "#7FD9CC", orbit: "#89DCEB", overdrive: "#FCEB0D",
     paper: "#C9AE7C", patchbay: "#E8A43C", pocketLCD: "#9BBC0F", polar: "#5FD0AE", prism: "#B79BFA", pulse: "#FF5C7A",
     quest: "#8A78E6", riso: "#FF62B2", saltFlat: "#D98A6C", scholar: "#C98A5E", soft: "#8E9BEE", stainedGlass: "#E2A21B",
-    stillwater: "#5CD6E8", swiss: "#E8483F", velvet: "#C98AB4",
+    stillwater: "#5CD6E8", swiss: "#E8483F", tone: "#81C8BE", velvet: "#C98AB4",
   };
 
   const linear = (v) => (v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4);

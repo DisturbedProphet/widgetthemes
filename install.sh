@@ -1,7 +1,7 @@
 #!/bin/bash
 # WidgetThemes installer.
 #
-# This script downloads WidgetThemes 1.13.0, checks it against the checksum below,
+# This script downloads WidgetThemes 1.14.0, checks it against the checksum below,
 # moves it into your Applications folder and opens it. That's all it does: it doesn't
 # need your password, change any settings, or install anything else.
 #
@@ -10,9 +10,9 @@
 # To uninstall, quit WidgetThemes from its menu bar icon and move it to the Trash.
 set -euo pipefail
 
-VERSION="1.13.0"
-URL="https://widgetthemes.com/downloads/WidgetThemes-1.13.0.zip"
-SHA256="7341c4cda8f967b39358d2ee58cdd284564a360cdeb3f1eef708d4c410d4159a"
+VERSION="1.14.0"
+URL="https://widgetthemes.com/downloads/WidgetThemes-1.14.0.zip"
+SHA256="91c6476839a93152eb73860c65ed2b12ee32b2bf329832e96fc4447716a3d714"
 
 fail() { printf '\n\033[31mError:\033[0m %s\n' "$1" >&2; exit 1; }
 

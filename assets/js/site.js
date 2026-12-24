@@ -87,7 +87,7 @@
       $("#playground").scrollIntoView(instant ? { behavior: "instant" } : undefined);
     };
     hero(data, byId, lights, families, open);
-    gallery(lights, families);
+    gallery(lights, families, data.categories || []);
     // The site wears whatever theme is on the desk being arranged.
     let desk = null;
     const playground = Playground.create(data, catalog, {
@@ -163,9 +163,9 @@
   // doesn't know yet go at the end.
   const NIGHT_TO_DAY = [
     "paper", "eclipse", "darkroom", "crt", "stillwater", "pulse", "velvet", "obsidian", "stainedGlass", "atelier",
-    "midnight", "monsoon", "kiln", "grove", "bento", "abyss", "moonstone", "lantern", "patchbay",
-    "field", "carbon", "eink", "scholar", "marble", "basalt", "lumen", "neon", "apollo", "moss",
-    "soft", "brutalist", "prism", "circuit", "botanical", "overdrive", "glass", "blueprint", "polar", "chalk",
+    "maison", "alloy", "orbit", "midnight", "monsoon", "kiln", "grove", "bento", "abyss", "moonstone", "lantern", "patchbay",
+    "dune", "halo", "field", "carbon", "eink", "scholar", "marble", "basalt", "lumen", "neon", "apollo", "moss",
+    "tone", "haze", "soft", "brutalist", "prism", "circuit", "botanical", "overdrive", "glass", "blueprint", "polar", "chalk",
     "riso", "hifi", "cyanotype", "groove", "classic", "cork", "pocketLCD", "quest", "cockpit", "aero",
     "bricks", "kyoto", "comic", "atlas", "bauhaus", "swiss", "atomic", "saltFlat",
   ];
@@ -508,10 +508,11 @@
 
   const STAR = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2l2.4 5.1 5.6.7-4.1 3.9 1 5.5L10 14.5l-4.9 2.7 1-5.5L2 7.8l5.6-.7z"/></svg>';
 
-  function gallery(lights, families) {
+  function gallery(lights, families, categories = []) {
     // Hung from night to day.
     const place = (theme) => (NIGHT_TO_DAY.includes(theme.family) ? NIGHT_TO_DAY.indexOf(theme.family) : NIGHT_TO_DAY.length);
     lights = [...lights].sort((a, b) => place(a) - place(b));
+    const categoryNames = Object.fromEntries(categories.map((c) => [c.id, c.title]));
     const grid = $("#theme-grid"), search = $("#theme-search"), more = $("#theme-show-all"), results = $("#theme-results");
     const mobile = matchMedia("(max-width: 600px)");
     const filters = $$("[data-filter]");
@@ -520,7 +521,8 @@
     const inFilter = (theme, name) => {
       if (name === "favourites") return localThemes.get("favourites").includes(theme.family);
       if (name === "recent") return localThemes.get("recent").includes(theme.family);
-      return name === "all" || theme.group === name || (name === "light" && (theme.light || Boolean(families[theme.family].dark)));
+      const cats = theme.categories || [theme.group];
+      return name === "all" || cats.includes(name) || (name === "light" && (theme.light || Boolean(families[theme.family].dark)));
     };
 
     // Each theme's place in the gallery is made once and kept, so filtering moves it rather than
@@ -614,7 +616,10 @@
     function render() {
       const favourites = localThemes.get("favourites"), recent = localThemes.get("recent");
       const query = search.value.trim().toLowerCase().slice(0, 80);
-      const matches = lights.filter((t) => inFilter(t, filter) && `${t.familyTitle} ${t.tagline} ${t.group}`.toLowerCase().includes(query));
+      const matches = lights.filter((t) => {
+        const cats = (t.categories || [t.group]).map((c) => `${c} ${categoryNames[c] || ""}`).join(" ");
+        return inFilter(t, filter) && `${t.familyTitle} ${t.tagline} ${cats}`.toLowerCase().includes(query);
+      });
       if (filter === "recent") matches.sort((a, b) => recent.indexOf(a.family) - recent.indexOf(b.family));
       const compact = mobile.matches && !expanded && filter === "all" && !query;
       const next = (compact ? matches.slice(0, 6) : matches).map(entry);
