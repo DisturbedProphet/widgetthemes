@@ -1,7 +1,7 @@
 #!/bin/bash
 # WidgetThemes installer.
 #
-# This script downloads WidgetThemes 1.14.2, checks it against the checksum below,
+# This script downloads WidgetThemes 1.14.3, checks it against the checksum below,
 # moves it into your Applications folder and opens it. That's all it does: it doesn't
 # need your password, change any settings, or install anything else.
 #
@@ -10,9 +10,9 @@
 # To uninstall, quit WidgetThemes from its menu bar icon and move it to the Trash.
 set -euo pipefail
 
-VERSION="1.14.2"
-URL="https://github.com/DisturbedProphet/widgetthemes/releases/download/v1.14.2-mac/WidgetThemes-1.14.2.zip"
-SHA256="2347f6fdc4812d244d605a6f6f4600c00f6082446a347a8f367408f6bc1af7a2"
+VERSION="1.14.3"
+URL="https://github.com/DisturbedProphet/widgetthemes/releases/download/v1.14.3-mac/WidgetThemes-1.14.3.zip"
+SHA256="4ccdfb1c9e156b8b572dd65d223d344002ded274aed2137591674027e5a6fd47"
 
 fail() { printf '\n\033[31mError:\033[0m %s\n' "$1" >&2; exit 1; }
 
